@@ -32,7 +32,8 @@
       "timeline": "Niên biểu lịch sử",
       "readOnline": "Đọc trên Academia",
       "pdf": "Đọc toàn văn (PDF)",
-      "backToText": "Về lại chỗ chú thích", "timelinePdf": "Tải niên biểu (PDF)",
+      "backToText": "Về lại chỗ chú thích",
+      "timelinePdf": "Tải niên biểu (PDF)",
       "viewTimeline": "Xem niên biểu",
       "founded": "Nhóm thành lập năm này:",
       "skip": "Tới nội dung chính",
@@ -45,7 +46,8 @@
       "date": "Thời gian",
       "organisers": "Tổ chức",
       "artists": "Nghệ sĩ",
-      "taking": "Các nhóm nghệ sĩ tham gia", "takingOne": "Nhóm nghệ sĩ tham gia",
+      "taking": "Các nhóm nghệ sĩ tham gia",
+      "takingOne": "Nhóm nghệ sĩ tham gia",
       "aboutGroup": "Về nhóm nghệ sĩ",
       "closeProject": "Đóng, về danh sách dự án",
       "prevProject": "Dự án trước",
@@ -161,7 +163,7 @@
           {
             "name": "Tinh thần bằng hữu: Chuỗi toạ đàm",
             "when": "04/11/2017, 10:00 – 18:00",
-            "text": "Chuỗi toạ đàm nằm trong chương trình cộng đồng của triển lãm Tinh thần bằng hữu. Nghệ sĩ, giám tuyển, chủ phòng tranh và người làm văn hoá cùng nhìn lại nghệ thuật thử nghiệm ở Việt Nam từ sau năm 1975, và những khó khăn khi làm nghề trong điều kiện còn thiếu hạ tầng hỗ trợ. Ngày toạ đàm gồm bốn phiên và khép lại bằng phần tổng kết của Lee Weng-Choy.",
+            "text": "Chuỗi toạ đàm nằm trong chương trình cộng đồng của triển lãm Tinh thần bằng hữu, nhìn lại nghệ thuật thử nghiệm ở Việt Nam từ sau năm 1975. Nghệ sĩ, chủ phòng tranh, nhà sưu tập và người làm văn hoá từ nhiều nơi trong nước chia sẻ kinh nghiệm, động lực làm nghề, và những khó khăn kéo dài khi hạ tầng hỗ trợ văn hoá còn thiếu. Ngày toạ đàm gồm bốn phiên và khép lại bằng phần tổng kết của Lee Weng-Choy.",
             "id": "talk-fest",
             "photos": "talk-fest",
             "talks": [
@@ -169,25 +171,29 @@
                 "name": "Việt Nam cuối những năm 1990: Khai phá chất liệu mới, cơ thể mới, không gian mới",
                 "when": "04/11/2017, 10:00 – 11:30",
                 "people": "Diễn giả: Trần Thị Huỳnh Nga, Ly Hoàng Ly, Richard Streitmatter-Trần. Điều phối: Bill Nguyễn",
-                "url": "https://www.youtube.com/watch?v=uPMZMCl5df0"
+                "url": "https://www.youtube.com/watch?v=uPMZMCl5df0",
+                "text": "Phiên mở đầu nhìn lại đời sống nghệ thuật ở miền Nam Việt Nam cuối những năm 1990: điều gì thôi thúc nghệ sĩ nghĩ theo hướng thử nghiệm, và họ đã nâng đỡ nhau ra sao để làm việc với chất liệu mới, với chính cơ thể mình, và để có không gian cho những thực hành ấy. Từ đó, các diễn giả đặt câu hỏi cho hiện tại: cộng đồng nghệ thuật nay đã cởi mở và có tư duy phê bình hơn chưa, và còn thiếu điều gì?"
               },
               {
                 "name": "Tôi là nghệ sĩ và tôi giám tuyển",
                 "when": "04/11/2017, 11:45 – 13:15",
                 "people": "Diễn giả: Trần Lương, Trương Quế Chi, Nguyễn Mạnh Hùng. Điều phối: Arlette Quỳnh-Anh Trần",
-                "url": "https://www.youtube.com/watch?v=Wk1TCC7k3pc"
+                "url": "https://www.youtube.com/watch?v=Wk1TCC7k3pc",
+                "text": "Ở miền Bắc, khái niệm giám tuyển thành hình phần lớn từ hoạt động của Nhà Sàn, nơi nghệ sĩ Hà Nội cùng nhau dựng nên những sự kiện thử nghiệm với người làm nghệ thuật từ nhiều lĩnh vực. Khi Nhà Sàn Studio trở thành Nhà Sàn Collective, một thế hệ kế tiếp đã tiếp quản công việc này. Phiên toạ đàm bàn về khác biệt giữa hai thế hệ, về lý do nghệ sĩ thấy cần giám tuyển, và liệu giám tuyển có thể được xem là một chất liệu như điêu khắc hay hội hoạ."
               },
               {
                 "name": "Thương mại nghệ thuật giúp gì cho thử nghiệm nghệ thuật?",
                 "when": "04/11/2017, 14:30 – 16:00",
                 "people": "Diễn giả: Suzanne Lecht, Quỳnh Phạm, Tuấn Andrew Nguyễn. Điều phối: Zoe Butt",
-                "url": "https://www.youtube.com/watch?v=UzjNT8-RGEs"
+                "url": "https://www.youtube.com/watch?v=UzjNT8-RGEs",
+                "text": "Thị trường đã tác động tích cực đến sự phát triển của nghệ thuật ở Việt Nam hay chưa? Phiên này bàn về trách nhiệm của người kinh doanh nghệ thuật đối với quá trình thử nghiệm của nghệ sĩ, và những tình thế khó mà họ gặp khi hỗ trợ nghệ sĩ trong điều kiện hạ tầng văn hoá còn thiếu."
               },
               {
                 "name": "Việt Nam có quan tâm đến khán giả nghệ thuật?",
                 "when": "04/11/2017, 16:15 – 17:30",
                 "people": "Diễn giả: Trần Lương, Natasha Kraevskaia, Nguyễn Thế Thanh. Điều phối: Zoe Butt",
-                "url": "https://www.youtube.com/watch?v=oiz__gc8krg"
+                "url": "https://www.youtube.com/watch?v=oiz__gc8krg",
+                "text": "Nghệ sĩ có bận tâm đến việc tác phẩm của mình có người xem? Phiên cuối đặt câu hỏi về sự cần thiết của triển lãm, về những cách khác để nghệ sĩ được nhìn thấy, và về vai trò của các không gian văn hoá lâu dài trong xã hội đương đại. Các diễn giả cũng nhìn lại những tình bạn đã dựng nên các tổ chức độc lập, nối được khu vực công và tư trong nghệ thuật."
               }
             ]
           }
@@ -215,7 +221,9 @@
         "place": "The Factory, Thành phố Hồ Chí Minh",
         "dates": "20/07 – 09/09/2018",
         "slug": "gang-of-five-chancing-modern",
-        "groups": ["gang-of-five"],
+        "groups": [
+          "gang-of-five"
+        ],
         "organisers": "The Factory (Thành phố Hồ Chí Minh) và Art Vietnam (Hà Nội)",
         "artists": "Hồng Việt Dũng, Hà Trí Hiếu, Đặng Xuân Hoà, Trần Lương, Phạm Quang Vinh",
         "text": [
@@ -317,7 +325,8 @@
       "timeline": "Historical timeline",
       "readOnline": "Read on Academia",
       "pdf": "Read the full text (PDF)",
-      "backToText": "Back to reference", "timelinePdf": "Download the timeline (PDF)",
+      "backToText": "Back to reference",
+      "timelinePdf": "Download the timeline (PDF)",
       "viewTimeline": "View the timeline",
       "founded": "Groups founded this year:",
       "skip": "Skip to main content",
@@ -330,7 +339,8 @@
       "date": "Date",
       "organisers": "Organised by",
       "artists": "Artists",
-      "taking": "Participating artist groups", "takingOne": "Participating artist group",
+      "taking": "Participating artist groups",
+      "takingOne": "Participating artist group",
       "aboutGroup": "About the group",
       "closeProject": "Close, back to projects",
       "prevProject": "Previous project",
@@ -446,7 +456,7 @@
           {
             "name": "Spirit of Friendship: A Talk-Fest",
             "when": "4 November 2017, 10am – 6pm",
-            "text": "The talks were part of the public programme of the Spirit of Friendship exhibition. Artists, curators, gallerists and cultural workers looked back at experimental art in Vietnam since 1975, and at the difficulty of working with little supporting infrastructure. The day was made up of four panels and closed with a summary by Lee Weng-Choy.",
+            "text": "Part of the public programme of the Spirit of Friendship exhibition, the talks looked at experimental art in Vietnam since 1975. Artists, gallerists, collectors and cultural workers from across the country shared their experience, what drives them, and the lasting difficulty of working with little supporting infrastructure. The day was made up of four panels and closed with a summary by Lee Weng-Choy.",
             "id": "talk-fest",
             "photos": "talk-fest",
             "talks": [
@@ -454,25 +464,29 @@
                 "name": "Vietnam in the late 1990s: Discovering new media, new bodies, new space",
                 "when": "4 November 2017, 10:00 – 11:30",
                 "people": "Speakers: Trần Thị Huỳnh Nga, Ly Hoàng Ly, Richard Streitmatter-Trần. Moderator: Bill Nguyễn",
-                "url": "https://www.youtube.com/watch?v=uPMZMCl5df0"
+                "url": "https://www.youtube.com/watch?v=uPMZMCl5df0",
+                "text": "The opening panel returned to the art scene of southern Vietnam in the late 1990s: what pushed artists to think experimentally, and how they backed one another in working with new media, with their own bodies, and in making space for such art. It then turned to the present, asking whether the artistic community has become more open and more critical, and what it still lacks."
               },
               {
                 "name": "I’m an artist and I curate",
                 "when": "4 November 2017, 11:45 – 13:15",
                 "people": "Speakers: Trần Lương, Trương Quế Chi, Nguyễn Mạnh Hùng. Moderator: Arlette Quỳnh-Anh Trần",
-                "url": "https://www.youtube.com/watch?v=Wk1TCC7k3pc"
+                "url": "https://www.youtube.com/watch?v=Wk1TCC7k3pc",
+                "text": "In the north, the idea of curating took shape largely through Nhà Sàn, where Hanoi artists worked together on experimental events with peers from many fields. When Nhà Sàn Studio became Nhà Sàn Collective, a second generation took over. The panel discussed how the two generations differ, why artists felt the need to curate, and whether curating can be a medium for artists, as sculpture or painting is."
               },
               {
                 "name": "Can commercialism support experimentation?",
                 "when": "4 November 2017, 14:30 – 16:00",
                 "people": "Speakers: Suzanne Lecht, Quỳnh Phạm, Tuấn Andrew Nguyễn. Moderator: Zoe Butt",
-                "url": "https://www.youtube.com/watch?v=UzjNT8-RGEs"
+                "url": "https://www.youtube.com/watch?v=UzjNT8-RGEs",
+                "text": "Has the market been good for the development of art in Vietnam? This panel looked at what dealers owe to artists who experiment, and at the dilemmas they face in supporting artists where cultural infrastructure is thin."
               },
               {
                 "name": "Does Vietnam care about audiences for art?",
                 "when": "4 November 2017, 16:15 – 17:30",
                 "people": "Speakers: Trần Lương, Natasha Kraevskaia, Nguyễn Thế Thanh. Moderator: Zoe Butt",
-                "url": "https://www.youtube.com/watch?v=oiz__gc8krg"
+                "url": "https://www.youtube.com/watch?v=oiz__gc8krg",
+                "text": "Do artists mind whether their work has an audience? The last panel asked if exhibitions are necessary or if artists can become visible in other ways, and how much established cultural spaces matter to contemporary society. It also looked at friendships that gave rise to independent organisations and bridged the public and private sides of art."
               }
             ]
           }
@@ -500,7 +514,9 @@
         "place": "The Factory, Ho Chi Minh City",
         "dates": "20 July – 9 September 2018",
         "slug": "gang-of-five-chancing-modern",
-        "groups": ["gang-of-five"],
+        "groups": [
+          "gang-of-five"
+        ],
         "organisers": "The Factory (Ho Chi Minh City) and Art Vietnam (Hanoi)",
         "artists": "Hồng Việt Dũng, Hà Trí Hiếu, Đặng Xuân Hoà, Trần Lương, Phạm Quang Vinh",
         "text": [
