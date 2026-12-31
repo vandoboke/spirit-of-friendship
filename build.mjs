@@ -244,7 +244,7 @@ function timelinePage(lang) {
   const t = site[lang], L = t.labels, years = timeline[lang];
   const founded = (y) => {
     const list = groups.filter((g) => g.year === y);
-    return list.length ? `<div class="founded"><p>${L.founded}</p><ul>${list.map((g) => `<li><a href="groups/${g.slug}.html"><img src="../assets/images/${g.images[0].file}-t.webp" width="320" height="320" alt="" loading="lazy"><span>${esc(g[lang].name)}</span></a></li>`).join('')}</ul></div>` : '';
+    return list.length ? `<div class="event"><div class="founded"><p>${L.founded}</p><ul>${list.map((g) => `<li><a href="groups/${g.slug}.html"><img src="../assets/images/${g.images[0].file}-t.webp" width="320" height="320" alt="" loading="lazy"><span>${esc(g[lang].name)}</span></a></li>`).join('')}</ul></div></div>` : '';
   };
   let count = 0;
   const entries = (items) => {

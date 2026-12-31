@@ -198,7 +198,7 @@ a.lead { display: block; }
   .notes { margin: 6px 0 0; }
 }
 .events p { overflow-wrap: anywhere; }
-.founded { background: var(--cream); padding: 14px; margin-top: 1.2em; }
+.founded { background: var(--cream); padding: 14px; margin-top: 4px; }
 .founded ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 14px; margin-top: 10px; }
 .founded a { display: block; text-decoration: none; font: 900 14px/1.25 var(--display); }
 .founded a:hover span { text-decoration: underline; }
