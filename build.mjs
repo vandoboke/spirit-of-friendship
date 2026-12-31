@@ -127,7 +127,7 @@ function group(g, i, lang) {
 <p class="side" aria-hidden="true">${esc(d.name)}</p>
 <div class="slide first">${fig(g.images[0], 0, true)}
 <div class="text" tabindex="0"><h1>${esc(d.title)}</h1>
-<dl class="facts">${[['location', d.location], ['established', [d.established]], ['members', d.members], ['status', d.status ? [d.status] : []]].filter(([, v]) => v.length).map(([k, v]) => `<div><dt>${L[k]}:</dt> ${v.map((x) => `<dd>${esc(x)}</dd>`).join(' ')}</div>`).join('')}</dl>
+<dl class="facts">${[['location', d.location], ['established', [d.established]], ['members', d.members], ['status', d.status ? [d.status].flat() : []]].filter(([, v]) => v.length).map(([k, v]) => `<div><dt>${L[k]}:</dt> ${v.map((x) => `<dd>${esc(x)}</dd>`).join(' ')}</div>`).join('')}</dl>
 ${d.notes.length ? `<div class="info">${d.notes.map((n) => `<p>${esc(n)}</p>`).join('')}</div>` : ''}
 ${quotes}</div></div>
 ${g.images.slice(1).map((im, n) => `<div class="slide photo">${fig(im, n + 1)}</div>`).join('\n')}
