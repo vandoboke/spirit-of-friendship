@@ -114,7 +114,6 @@ img, svg { display: block; }
 .tile { display: block; aspect-ratio: 3 / 2; overflow: hidden; background: var(--cream); }
 .tile img { width: 100%; height: 100%; object-fit: cover; }
 .entry .tile { align-self: start; }
-.entry .poster img { object-fit: contain; background: #fefefe; }
 .entry:hover .tile { outline: 3px solid var(--dot); }
 
 /* Project page */

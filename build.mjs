@@ -140,7 +140,7 @@ ${g.images.slice(1).map((im, n) => `<div class="slide photo">${fig(im, n + 1)}</
 
 function projectList(lang) {
   const t = site[lang];
-  const thumb = (p) => `<span class="tile${p.poster ? ' poster' : ''}"><img src="../assets/images/projects/${p.slug}-${p.poster ? 'poster' : '01'}-t.webp" width="600" height="400" alt=""></span>`;
+  const thumb = (p) => `<span class="tile"><img src="../assets/images/projects/${p.slug}-${p.thumb || '01'}-t.webp" width="600" height="400" alt=""></span>`;
   const projects = `<ol class="projects">${t.projects.map((p, n) => `<li class="entry"><div class="when"><p class="y">${p.year}</p><p>${esc(p.dates.replace(/[/ ]\d{4}$/, ''))}</p></div><span class="dot" aria-hidden="true"></span><div class="about"><h2><a href="projects/${p.slug}.html?v=${version}">${esc(p.name)}</a></h2><p>${esc(p.about)}</p><p class="at">${esc(p.place)}</p></div>${thumb(p)}</li>`).join('')}</ol>`;
   return page({ lang, file: 'projects.html', title: t.menu.projects, active: 'projects', cls: 'list', body: `<h1 class="vh">${t.menu.projects}</h1>\n${projects}`, image: `projects/${t.projects[0].slug}-01` });
 }
