@@ -69,6 +69,17 @@ img, svg { display: block; }
 .menu a, .tabs a { color: var(--ink); text-decoration: none; }
 .menu a:hover, .tabs a:hover, .menu [aria-current], .tabs [aria-current] { color: var(--red); }
 .menu li { padding: 1px 0; }
+/* Footnote that drops down from the asterisk, over the list of groups */
+.home .top { position: relative; z-index: 6; }
+.criteria { display: inline-block; }
+.criteria summary { position: relative; display: block; margin-left: 7px; list-style: none; cursor: pointer; }
+.criteria summary::-webkit-details-marker { display: none; }
+.criteria summary::after { content: ''; position: absolute; inset: -6px -12px; }
+.criteria summary:hover, .criteria[open] summary { color: var(--red); }
+.criteria > div { position: absolute; left: var(--side); top: calc(100% + 12px); width: min(600px, 100% - 2 * var(--side)); padding: 12px 16px 14px; border: 1px solid var(--rule); background: var(--paper); font: 300 13px/1.5 'SOF Text', 'Lexend', 'Helvetica Neue', Arial, sans-serif; letter-spacing: 0; text-transform: none; color: #444; }
+.criteria h2 { font: inherit; font-weight: 600; letter-spacing: 0; text-transform: none; margin: 0; }
+.criteria ul { list-style: disc; margin: 6px 0 0; padding-left: 16px; }
+.criteria li { padding: 0; margin-top: 3px; }
 .tools { display: flex; align-items: center; gap: 11px; }
 .search { position: relative; display: flex; align-items: center; gap: 10px; }
 .search svg { width: 24px; fill: none; stroke: var(--ink); stroke-width: 1.6; }
@@ -117,12 +128,6 @@ img, svg { display: block; }
 .tile img { width: 100%; height: 100%; object-fit: cover; }
 .entry .tile { align-self: start; }
 .entry:hover .tile { outline: 3px solid var(--dot); }
-
-/* Footnote to the list of groups */
-.criteria > div { max-width: 1000px; margin: 0 auto; padding: 14px var(--side) 40px; font-size: 12.5px; line-height: 1.5; color: #555; }
-.criteria h2 { font-family: inherit; font-size: inherit; font-weight: 600; line-height: inherit; letter-spacing: 0; text-transform: none; margin: 0; }
-.criteria ul { list-style: disc; margin: 8px 0 0; padding-left: 16px; }
-.criteria li { break-inside: avoid; margin-bottom: 4px; }
 
 /* Project page */
 .work { position: relative; width: 100%; max-width: 1130px; margin: 0 auto; padding: 44px var(--side) 40px; }
@@ -283,10 +288,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .programs > li > div > .play img, .programs .tile img { position: absolute; inset: 0; }
   .programs > li > div > .time { margin-top: -5px; }
   .list main { padding: 34px var(--side) 70px; }
-  .home main { justify-content: flex-end; padding: 20px var(--side) 26px; }
-  /* Only its title shows in the first window, in the space under the tabs; the rest is a scroll away */
-  .criteria { height: 44px; flex: none; }
-  .criteria ul { columns: 2; column-gap: 40px; }
+  .home main { justify-content: flex-end; padding: 20px var(--side) 70px; }
   .views { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; }
   .tabs { gap: clamp(30px, 5vw, 70px); font-size: 19px; margin-top: 36px; }
   .cols { display: flex; justify-content: center; gap: clamp(8px, 1.5vw, 21px); }
@@ -373,6 +375,9 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .langs svg { width: 32px; height: 32px; }
   .menu { display: grid; grid-template-columns: repeat(2, max-content); column-gap: 34px; font-size: 18px; }
   .menu a { display: block; padding: 11px 0 8px; }
+  .menu li:has(.criteria) { display: flex; }
+  .criteria summary { padding: 11px 0 8px; }
+  .criteria summary::after { inset: 0 -14px 0 -7px; }
   .home main { flex-direction: column-reverse; justify-content: flex-end; }
   .tabs { position: sticky; top: 0; z-index: 4; background: var(--paper); border-bottom: 1px solid var(--rule); margin-top: 6px; justify-content: flex-start; gap: clamp(12px, 5vw, 26px); overflow-x: auto; scrollbar-width: none; padding: 0 var(--side); font-size: min(15px, 3.3vw); letter-spacing: .02em; white-space: nowrap; }
   [lang=vi] .tabs { font-size: min(15px, 4vw); }
@@ -464,12 +469,12 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Tìm nhóm hoặc nghệ sĩ" placeholder="Tìm nhóm hoặc nghệ sĩ" autocomplete="off" data-root="../" data-empty="Không tìm thấy nhóm nào.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/projects/trans-southeast-asia-triennial.html?v=44a4f2d4" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/projects/trans-southeast-asia-triennial.html?v=44a4f2d4" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/projects/trans-southeast-asia-triennial.html?v=1c4ea736" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/projects/trans-southeast-asia-triennial.html?v=1c4ea736" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
 <article class="work">
-<a class="close" href="../projects.html?v=44a4f2d4" aria-label="Đóng, về danh sách dự án" title="Đóng, về danh sách dự án"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
+<a class="close" href="../projects.html?v=1c4ea736" aria-label="Đóng, về danh sách dự án" title="Đóng, về danh sách dự án"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
 <header><p class="year">2021</p><h1>Tinh thần bằng hữu tại Triển lãm tam niên Xuyên-Đông Nam Á lần thứ nhất</h1></header>
 <div class="sheet"><div><dl><dt>Thời gian</dt><dd>08/03 – 10/05/2021</dd><dt>Địa điểm</dt><dd>Bảo tàng Nghệ thuật, Đại học Nghệ thuật Quảng Châu, Trung Quốc</dd><dt>Giám tuyển</dt><dd>Biljana Ciric</dd><dt>Tổ chức</dt><dd>Bảo tàng Nghệ thuật và Trung tâm Nghiên cứu về Bảo tàng cho các ngành Nghệ thuật mới, Đại học Nghệ thuật Quảng Châu</dd></dl>
 <div class="story"><p>Năm 2021, Tinh thần bằng hữu được giới thiệu trong ‘Lặp lại để lắng nghe sâu sắc’, triển lãm mở màn của Triển lãm tam niên Xuyên-Đông Nam Á lần thứ nhất, do giám tuyển Biljana Ciric xây dựng.</p><p>Thay vì xem Đông Nam Á là một khu vực thống nhất, triển lãm tìm đến những mối quan hệ đã làm nên đời sống nghệ thuật ở từng nơi, và coi nghệ thuật là một phần của đời sống hơn là một hệ thống. Biljana Ciric dựa trên nhiều thập kỷ nghiên cứu và kết bạn của chính mình trong vùng. Ở những nơi thiếu thể chế và sự hỗ trợ, tình bạn mở ra chỗ cho nghiên cứu, trò chuyện và lắng nghe.</p><p>Ra đời giữa đại dịch, dự án còn đặt câu hỏi triển lãm tạo ra tri thức thế nào khi con người phải xa cách, và làm sao để chăm sóc nhau từ xa. Lặp lại ở đây là một lựa chọn chủ động: dựng lại những triển lãm và sự kiện quan trọng để đọc lại chúng trong hiện tại, cùng với cộng đồng đã làm nên chúng.</p><p>Hai dự án được trình bày cạnh nhau. Womanifesto là sự kiện nghệ thuật quốc tế dành cho phụ nữ, do một nhóm nữ nghệ sĩ lập ra ở Thái Lan năm 1995.</p></div></div>
@@ -483,7 +488,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 </article>
 <dialog class="viewer" aria-label="Ảnh"><img alt=""><button type="button" class="shut" aria-label="Đóng ảnh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></button><div class="arrows"><button type="button" class="prev" aria-label="Ảnh trước"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="Ảnh sau"></button></div></dialog>
 </main>
-<script src="../../assets/search-vi.js?v=44a4f2d4" defer></script>
-<script src="../../assets/app.js?v=44a4f2d4" defer></script>
+<script src="../../assets/search-vi.js?v=1c4ea736" defer></script>
+<script src="../../assets/app.js?v=1c4ea736" defer></script>
 </body>
 </html>

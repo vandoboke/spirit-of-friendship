@@ -16,6 +16,9 @@
       });
       document.querySelectorAll('.langs a').forEach((a) => { a.hash = id === 'time' ? '' : id; });
     };
+    const note = document.querySelector('.criteria');
+    document.addEventListener('click', (e) => { if (!note.contains(e.target)) note.open = false; });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && note.open) { note.open = false; note.firstElementChild.focus(); } });
     document.querySelector('.tabs').addEventListener('click', (e) => {
       const a = e.target.closest('a');
       if (!a) return;
