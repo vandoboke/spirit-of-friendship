@@ -219,7 +219,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 .info p + p { margin-top: .5em; }
 .text blockquote { margin: 1.6em 0 0; }
 .text blockquote p + p { margin-top: 1em; }
-.text footer { margin-top: 1em; font-weight: 700; }
+.text footer { margin-top: 1em; }
 .arrows button { width: 0; height: 0; padding: 0; background: none; border: 13px solid transparent; border-radius: 0; cursor: pointer; }
 .arrows .prev { border-right: 14px solid var(--ink); border-left: 0; }
 .arrows .next { border-left: 14px solid var(--dot); border-right: 0; }
