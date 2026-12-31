@@ -85,12 +85,12 @@ ${body}
 const bySlug = (s) => groups.find((g) => g.slug === s);
 const videoId = (url) => new URL(url).searchParams.get('v');
 const frame = (url) => { const u = `https://i.ytimg.com/vi/${videoId(url)}/`; return `<img src="${u}mqdefault.jpg" srcset="${u}mqdefault.jpg 320w, ${u}maxresdefault.jpg 1280w" sizes="(min-width: 900px) 340px, 90vw" width="320" height="180" alt="" referrerpolicy="no-referrer">`; };
-const square = (g, lang) => {
+const square = (g, lang, year) => {
   const t = g[lang];
-  return `<li><a class="sq" href="groups/${g.slug}.html"><span class="sq-name">${esc(t.name)}</span><img src="../assets/images/${g.images[0].file}-t.webp" data-big="${big(g.images[0])}" width="320" height="320" alt=""></a></li>`;
+  return `<li><a class="sq" href="groups/${g.slug}.html"><span class="sq-name">${year ? `<small>${year}</small> ` : ''}${esc(t.name)}</span><img src="../assets/images/${g.images[0].file}-t.webp" data-big="${big(g.images[0])}" width="320" height="320" alt=""></a></li>`;
 };
-const columns = (entries, lang) => `<div class="cols">${entries.map(([k, list]) =>
-  `<section class="col"><h3>${k}</h3><ul>${list.map((g) => square(g, lang)).join('')}</ul></section>`).join('')}</div>`;
+const columns = (entries, lang, years) => `<div class="cols">${entries.map(([k, list]) =>
+  `<section class="col"><h3>${k}</h3><ul>${list.map((g) => square(g, lang, years && k)).join('')}</ul></section>`).join('')}</div>`;
 
 function home(lang) {
   const t = site[lang];
@@ -101,7 +101,7 @@ function home(lang) {
   const byLetter = [...by(sorted, letter)].sort((a, b) => a[0].localeCompare(b[0]));
   const city = (c) => `<section class="city ${c}"><h3>${t.cities[c]}</h3><ul>${groups.filter((g) => g.cities.includes(c)).map((g) => square(g, lang)).join('')}</ul></section>`;
   const map = `<svg class="map" viewBox="750 165 280 595" aria-hidden="true">${mapDots.map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r ? 11.500 : 5.700}"${r ? ' class="hot"' : ''}/>`).join('')}</svg>`;
-  const views = { time: columns(byYear, lang), alpha: columns(byLetter, lang), geo: `<div class="geo">${city('hanoi')}${map}${city('hue')}${city('hcmc')}</div>` };
+  const views = { time: columns(byYear, lang, true), alpha: columns(byLetter, lang), geo: `<div class="geo">${city('hanoi')}${map}${city('hue')}${city('hcmc')}</div>` };
   const body = `<h1 class="vh">${t.siteName}: ${t.menu.groups}</h1>
 <div class="views">
 ${Object.entries(views).map(([k, html]) => `<section class="view" id="${k}" aria-labelledby="tab-${k}"><h2 class="view-title">${t.tabs[k]}</h2>${html}</section>`).join('\n')}
@@ -283,7 +283,7 @@ ${styles('')}
 <body class="landing">
 <main>
 <h1 class="vh">Tinh thần bằng hữu | Spirit of Friendship</h1>
-<img src="assets/images/landing-2400.webp" srcset="assets/images/landing-1200.webp 1200w, assets/images/landing-2400.webp 2400w" sizes="100vw" width="2400" height="1600" fetchpriority="high" alt="Khai mạc triển lãm Tinh thần bằng hữu, 29/09/2017">
+<img src="assets/images/landing-2400.webp" srcset="assets/images/landing-1200.webp 1200w, assets/images/landing-2400.webp 2400w" sizes="(max-aspect-ratio: 1/1) 150vh, 100vw" width="2400" height="1600" fetchpriority="high" alt="Khai mạc triển lãm Tinh thần bằng hữu, 29/09/2017">
 <nav><a href="vi/index.html" lang="vi">Tiếng Việt</a><a href="en/index.html" lang="en">English</a></nav>
 </main>
 </body>

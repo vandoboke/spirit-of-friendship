@@ -55,13 +55,12 @@ img, svg { display: block; }
 .landing nav { position: absolute; left: 0; right: 0; bottom: 34px; display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; }
 .landing nav a { background: var(--paper); border: 2px solid var(--ink); color: var(--ink); text-decoration: none; min-width: 190px; padding: 15px 20px 12px; text-align: center; font-size: 18px; }
 .landing nav a:hover { background: var(--red); border-color: var(--red); color: #fff; }
-/* On upright screens the whole photo shows, with the links below it */
+/* On upright screens the photo is cropped to the middle of the group */
 @media (max-aspect-ratio: 1/1) {
-  .landing main { justify-content: center; gap: 30px; }
-  .landing main > img, .landing nav { position: static; height: auto; }
-  .landing main > img { width: 100%; }
-  .landing nav { padding: 0 20px; gap: 14px; }
-  .landing nav a { flex: 1; min-width: 130px; }
+  .landing { min-height: 100svh; }
+  .landing main > img { width: 100%; object-position: 53% 50%; }
+  .landing nav { flex-wrap: nowrap; gap: 12px; padding: 0 20px; bottom: max(28px, env(safe-area-inset-bottom)); }
+  .landing nav a { flex: 1; max-width: 240px; min-width: 0; padding: 17px 8px 14px; font-size: 17px; }
 }
 
 /* Header */
@@ -85,7 +84,7 @@ img, svg { display: block; }
 .langs svg { width: 26px; height: 26px; }
 
 /* Home */
-.view-title { display: none; }
+.view-title, .sq-name small { display: none; }
 .view { scroll-margin-top: 100vh; }
 .js .view { display: none; }
 .js .view.on { display: block; }
@@ -336,21 +335,26 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .tools { width: 100%; }
   .search { flex: 1; }
   .search input { width: 100%; height: 40px; font-size: 16px; }
+  .search input::placeholder { font-size: 14px; }
   .langs svg { width: 32px; height: 32px; }
-  .menu a { display: block; padding: 5px 0 2px; }
+  .menu { display: grid; grid-template-columns: repeat(2, max-content); column-gap: 34px; font-size: 18px; }
+  .menu a { display: block; padding: 11px 0 8px; }
   .home main { flex-direction: column-reverse; justify-content: flex-end; }
-  .tabs { position: sticky; top: 0; z-index: 4; background: var(--paper); border-bottom: 2px solid var(--ink); margin-top: 16px; justify-content: flex-start; gap: 20px; overflow-x: auto; padding: 0 var(--side); font-size: 15px; white-space: nowrap; }
-  .tabs a { padding: 15px 0 11px; }
+  .tabs { position: sticky; top: 0; z-index: 4; background: var(--paper); border-bottom: 1px solid var(--rule); margin-top: 6px; justify-content: flex-start; gap: clamp(12px, 5vw, 26px); overflow-x: auto; scrollbar-width: none; padding: 0 var(--side); font-size: min(15px, 3.3vw); letter-spacing: .02em; white-space: nowrap; }
+  [lang=vi] .tabs { font-size: min(15px, 4vw); }
+  .tabs a { padding: 15px 0 12px; }
   .views { padding: 0 var(--side) 50px; }
   .list main { padding: 28px var(--side) 50px; }
-  .col, .city { display: grid; grid-template-columns: 62px 1fr; gap: 12px; padding: 16px 0; border-bottom: 1px solid var(--khaki); }
-  .city { grid-template-columns: 1fr; }
-  .col h3 { padding-top: 21px; }
-  .city h3 { color: var(--red); font-size: 20px; }
-  .col ul, .city ul { display: grid; gap: 10px; }
-  .sq { display: flex; flex-direction: row-reverse; justify-content: flex-end; align-items: center; gap: 14px; }
-  .sq img { width: 60px; height: 60px; background: var(--cream); flex: none; }
-  .sq-name { font-size: 16px; }
+  /* One even grid of photos: by year each name carries its year, by letter the names speak for themselves */
+  .cols, .city ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(98px, 1fr)); gap: 20px 12px; }
+  .col, .col ul { display: contents; }
+  .col h3 { display: none; }
+  .city + .city, .map + .city { margin-top: 34px; }
+  .city h3 { color: var(--red); font-size: 20px; margin-bottom: 12px; }
+  .sq { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 8px; height: 100%; }
+  .sq img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; background: var(--cream); }
+  .sq-name { font-size: min(11.5px, 2.9vw); letter-spacing: 0; overflow-wrap: anywhere; }
+  .sq-name small { display: block; font-size: 13px; color: var(--red); letter-spacing: .05em; }
   .map { display: none; }
   .views { padding-top: 22px; }
   .entry { grid-template-columns: 16px minmax(0, 1fr) 92px; gap: 6px 14px; padding-bottom: 32px; }
@@ -387,12 +391,20 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .essays { grid-template-columns: 1fr; margin-top: 32px; gap: 28px; }
   .events section { grid-template-columns: 1fr; gap: 12px; }
   .events h2 { position: static; }
-  .panel { margin: 20px var(--side) 0; border-top: 2px solid var(--ink); padding-top: 16px; }
+  /* A group reads name, photo, facts, text, then the other photos */
   .close { display: block; width: 44px; margin: 0 0 8px auto; padding: 7px; }
-  .slide { margin-bottom: 30px; }
-  .text { margin-top: 24px; }
+  .panel { position: relative; display: flex; flex-direction: column; margin: 14px var(--side) 40px; border-top: 1px solid var(--rule); padding-top: 18px; }
+  .panel .close { position: absolute; top: 10px; right: -7px; margin: 0; }
+  .first, .text { display: contents; }
+  .text h1 { padding-right: 48px; margin-bottom: 14px; }
+  .first figure { order: 1; margin-bottom: 20px; }
+  .text > * { order: 2; }
+  .text h1 { order: 0; }
+  .photo { order: 3; margin-top: 30px; }
+  .hold { max-width: calc(82vh * var(--ratio)); }
   .side, .panel .arrows { display: none; }
 }
+@media (min-width: 600px) and (max-width: 899px) { .menu { grid-template-columns: repeat(4, max-content); } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .sq { transition: none; } }
 </style>
 <script>document.documentElement.classList.add('js')</script>
@@ -413,7 +425,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Tìm nhóm hoặc nghệ sĩ" placeholder="Tìm nhóm hoặc nghệ sĩ" autocomplete="off" data-root="../" data-empty="Không tìm thấy nhóm nào.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/groups/mogas-station.html?v=e3766e85" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/mogas-station.html?v=e3766e85" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/groups/mogas-station.html?v=4a328dce" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/mogas-station.html?v=4a328dce" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
@@ -430,7 +442,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <div class="arrows"><button type="button" class="prev" aria-label="Trước"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="Tiếp"></button></div>
 </article>
 </main>
-<script src="../../assets/search-vi.js?v=e3766e85" defer></script>
-<script src="../../assets/app.js?v=e3766e85" defer></script>
+<script src="../../assets/search-vi.js?v=4a328dce" defer></script>
+<script src="../../assets/app.js?v=4a328dce" defer></script>
 </body>
 </html>
