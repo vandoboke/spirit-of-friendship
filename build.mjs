@@ -127,7 +127,7 @@ function group(g, i, lang) {
 <p class="side" aria-hidden="true">${esc(d.name)}</p>
 <div class="slide first">${fig(g.images[0], 0, true)}
 <div class="text" tabindex="0"><h1>${esc(d.title)}</h1>
-<dl class="facts">${[['location', d.location], ['established', [d.established]], ['members', d.members], ['status', d.status ? [d.status].flat() : []]].filter(([, v]) => v.length).map(([k, v]) => `<div><dt>${L[k]}:</dt> ${v.map((x) => `<dd>${esc(x)}</dd>`).join(' ')}</div>`).join('')}</dl>
+<dl class="facts">${[['location', d.location], ['established', [d.established]], ['members', d.members], ['status', d.status ? [d.status].flat() : []]].filter(([, v]) => v.length).map(([k, v]) => `<div><dt>${L[k]}:</dt> ${v.map((x) => `<dd${x[0] === '*' ? ' class="part"' : ''}>${esc(x).replace(/\*(.+?)\*/g, '<em>$1</em>')}</dd>`).join(' ')}</div>`).join('')}</dl>
 ${d.notes.length ? `<div class="info">${d.notes.map((n) => `<p>${esc(n)}</p>`).join('')}</div>` : ''}
 ${quotes}</div></div>
 ${g.images.slice(1).map((im, n) => `<div class="slide photo">${fig(im, n + 1)}</div>`).join('\n')}
@@ -311,7 +311,7 @@ for (const lang of ['vi', 'en']) {
   urls.push(`${lang}/`, ...['about', 'projects', 'resource', 'timeline'].map((p) => `${lang}/${p}.html`), ...site[lang].projects.map((p) => `${lang}/projects/${p.slug}.html`), ...groups.map((g) => `${lang}/groups/${g.slug}.html`));
   const index = groups.map((g) => ({
     n: g[lang].name, u: `groups/${g.slug}.html`, i: `${g.year}, ${g.cities.map((c) => site[lang].cities[c]).join(' + ')}`,
-    k: [g.vi.name, g.en.name, g.vi.title, ...g.vi.location, ...g.vi.members, ...g.vi.notes, ...g.en.members, ...g.en.notes, ...g[lang].quotes.map((q) => q.author), ...(g.cities.includes('hcmc') ? ['Thành phố Hồ Chí Minh, TP. HCM, TPHCM, HCMC, Ho Chi Minh City'] : [])].join(' '),
+    k: [g.vi.name, g.en.name, g.vi.title, ...g.vi.location, ...g.vi.members.map((m) => m.replaceAll('*', '')), ...g.vi.notes, ...g.en.members.map((m) => m.replaceAll('*', '')), ...g.en.notes, ...g[lang].quotes.map((q) => q.author), ...(g.cities.includes('hcmc') ? ['Thành phố Hồ Chí Minh, TP. HCM, TPHCM, HCMC, Ho Chi Minh City'] : [])].join(' '),
   }));
   write(`assets/search-${lang}.js`, `window.SOF_INDEX=${JSON.stringify(index)};\n`);
 }
