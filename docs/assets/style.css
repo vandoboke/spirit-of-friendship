@@ -68,6 +68,8 @@ img, svg { display: block; }
 .card strong { display: block; color: var(--red); font-size: 17px; margin-bottom: 8px; }
 .card strong a:not(:hover) { text-decoration-thickness: 1px; }
 .card p + p { margin-top: 6px; }
+.card ol { margin: 4px 0 6px; padding-left: 1.3em; }
+.card ol li { width: auto; height: auto; padding: 2px 0; }
 .more a { display: block; width: fit-content; padding: 2px 0; }
 
 /* About, resource, timeline */
@@ -123,13 +125,13 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .cols { display: flex; justify-content: center; gap: clamp(8px, 1.5vw, 21px); }
   .col { display: flex; flex-direction: column-reverse; align-items: center; gap: 34px; }
   .col ul { display: flex; flex-direction: column-reverse; gap: clamp(12px, 2.6vh, 25px); }
-  .col li, .city li { width: clamp(42px, 3.5vw, 50px); height: clamp(42px, 3.5vw, 50px); }
+  .col li, .city li { width: clamp(42px, 4vw, 58px); height: clamp(42px, 4vw, 58px); }
   .sq { width: 100%; height: 100%; background: var(--cream); }
-  .sq img { width: 100%; height: 100%; object-fit: cover; opacity: 0; }
+  .sq img { width: 100%; height: 100%; object-fit: cover; }
   .sq-name { position: absolute; left: 0; right: 0; bottom: 100%; opacity: 0; pointer-events: none; background: #fff; border: .5px solid var(--ink); font-size: 5.500px; text-align: center; padding: 2.500px 2px 1.500px; }
   .sq { transition: transform .15s; }
   .sq:hover, .sq:focus-visible { transform: scale(2.25); z-index: 5; background: var(--khaki); outline: none; }
-  .sq:hover img, .sq:focus-visible img, .sq:hover .sq-name, .sq:focus-visible .sq-name { opacity: 1; }
+  .sq:hover .sq-name, .sq:focus-visible .sq-name { opacity: 1; }
   .proj { justify-content: flex-start; }
   .proj ul { flex-direction: column; }
   .proj .card { width: clamp(230px, 25vw, 330px); height: auto; }
