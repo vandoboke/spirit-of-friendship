@@ -28,7 +28,7 @@ const by = (list, key) => Map.groupBy(list, key);
 const flagVi = '<svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg>';
 const flagEn = '<svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg>';
 
-function page({ lang, file, title, active, body, cls = '', image, up = '../' }) {
+function page({ lang, file, title, active, body, cls = '', image, up = '../', after = '' }) {
   const t = site[lang];
   const other = lang === 'vi' ? 'en' : 'vi';
   const inner = file.includes('/') ? '../' : '';
@@ -75,7 +75,7 @@ ${nav('projects', 'projects.html')}
 <main id="main">
 ${body}
 </main>
-<script src="${up}assets/search-${lang}.js?v=${version}" defer></script>
+${after}<script src="${up}assets/search-${lang}.js?v=${version}" defer></script>
 <script src="${up}assets/app.js?v=${version}" defer></script>
 </body>
 </html>
@@ -107,7 +107,7 @@ function home(lang) {
 ${Object.entries(views).map(([k, html]) => `<section class="view" id="${k}" aria-labelledby="tab-${k}"><h2 class="view-title">${t.tabs[k]}</h2>${html}</section>`).join('\n')}
 </div>
 <nav class="tabs" aria-label="${t.menu.groups}">${Object.entries(t.tabs).map(([k, n]) => `<a id="tab-${k}" href="#${k}">${n}</a>`).join('')}</nav>`;
-  return page({ lang, file: 'index.html', active: 'groups', cls: 'home', body });
+  return page({ lang, file: 'index.html', active: 'groups', cls: 'home', body, after: `<aside class="criteria"><div><h2>${esc(t.criteria.title)}</h2><ul>${t.criteria.items.map((c) => `<li>${esc(c)}</li>`).join('')}</ul></div></aside>\n` });
 }
 
 const caption = (text) => {

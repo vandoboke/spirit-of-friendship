@@ -168,7 +168,7 @@
             "text": "Chuỗi toạ đàm nằm trong chương trình cộng đồng của triển lãm Tinh thần bằng hữu, nhìn lại nghệ thuật thử nghiệm ở Việt Nam từ sau năm 1975. Nghệ sĩ, chủ phòng tranh, nhà sưu tập và người làm văn hoá từ nhiều nơi trong nước chia sẻ kinh nghiệm, động lực làm nghề, và những khó khăn kéo dài khi hạ tầng hỗ trợ văn hoá còn thiếu. Ngày toạ đàm gồm bốn phiên và khép lại bằng phần tổng kết của Lee Weng-Choy.",
             "id": "talk-fest",
             "photos": "talk-fest",
-          "motion": "talk-fest",
+            "motion": "talk-fest",
             "talks": [
               {
                 "name": "Việt Nam cuối những năm 1990: Khai phá chất liệu mới, cơ thể mới, không gian mới",
@@ -294,7 +294,19 @@
           "height": 690
         }
       }
-    ]
+    ],
+    "criteria": {
+      "title": "Tiêu chí lựa chọn nhóm nghệ sĩ",
+      "items": [
+        "Các nghệ sĩ cùng chia sẻ thời gian và không gian để suy nghĩ về các ý tưởng nghệ thuật, và được cộng đồng của mình biết đến như một nhóm cùng làm việc, vui chơi và suy nghĩ",
+        "Tình bạn giữa các nghệ sĩ, vừa là cách khởi xướng hoạt động nghệ thuật dưới một danh tính chung, vừa duy trì sự tồn tại của nhóm",
+        "Thúc đẩy ngôn ngữ thử nghiệm trong thực hành nghệ thuật đương đại",
+        "Cùng nhau thực hiện các dự án cụ thể, hữu hình (hơn một lần)",
+        "Tập trung vào nghệ thuật thị giác",
+        "Tập trung vào giai đoạn sau 1975",
+        "Hoạt động ít nhất hai năm"
+      ]
+    }
   },
   "en": {
     "siteName": "Spirit of Friendship",
@@ -464,7 +476,7 @@
             "text": "Part of the public programme of the Spirit of Friendship exhibition, the talks looked at experimental art in Vietnam since 1975. Artists, gallerists, collectors and cultural workers from across the country shared their experience, what drives them, and the lasting difficulty of working with little supporting infrastructure. The day was made up of four panels and closed with a summary by Lee Weng-Choy.",
             "id": "talk-fest",
             "photos": "talk-fest",
-          "motion": "talk-fest",
+            "motion": "talk-fest",
             "talks": [
               {
                 "name": "Vietnam in the late 1990s: Discovering new media, new bodies, new space",
@@ -590,6 +602,18 @@
           "height": 690
         }
       }
-    ]
+    ],
+    "criteria": {
+      "title": "Criteria For Artist Group Inclusion",
+      "items": [
+        "Artists who share time and space in the mutual thinking of artistic ideas, and known by their community as a group who work, play and think together",
+        "Friendship between artists, as a means of initiating artistic activity under one identity, but also sustaining the group’s existence",
+        "Pushing the language of experimentation in contemporary art practice",
+        "Creation of physical projects together (more than once)",
+        "Focus on the visual arts",
+        "Focus on post-1975",
+        "Active for at least two years"
+      ]
+    }
   }
 }
