@@ -40,7 +40,11 @@
       "source": "Xem trên trang The Factory",
       "program": "Giới thiệu dự án",
       "essays": "Đọc các bài viết",
-      "videos": "Video các phiên toạ đàm (YouTube)"
+      "videos": "Xem lại các phiên toạ đàm",
+      "curators": "Giám tuyển",
+      "curator": "Giám tuyển",
+      "minutes": "phút",
+      "place": "Địa điểm"
     },
     "about": [
       "Được kiến tạo trên ‘tinh thần bằng hữu’, trang web song ngữ này mong muốn hoạt động như một kho lưu trữ mang tính lịch sử - biên khảo vẫn đang được tiếp diễn, nhằm ghi chép lại và vinh danh vai trò cũng như đóng góp của tình bạn giữa các nghệ sĩ như là chất dẫn đã và vẫn đang tiếp tục thúc đẩy sự phát triển của ngôn ngữ nghệ thuật thử nghiệm ở Việt Nam.",
@@ -88,11 +92,11 @@
       {
         "year": 2017,
         "name": "Tinh thần bằng hữu",
-        "text": [
-          "Triển lãm mở đầu dự án, giới thiệu hoạt động của các nhóm nghệ sĩ Việt Nam từ năm 1975.",
-          "Giám tuyển: Zoe Butt, Bill Nguyễn, Lê Thiên Bảo",
-          "The Factory, TP. Hồ Chí Minh, 29/09 - 26/11/2017"
-        ],
+        "about": "Triển lãm mở đầu dự án, giới thiệu hoạt động của các nhóm nghệ sĩ Việt Nam từ năm 1975.",
+        "curators": "Zoe Butt, Bill Nguyễn, Lê Thiên Bảo",
+        "place": "The Factory, TP. Hồ Chí Minh",
+        "dates": "29/09 – 26/11/2017",
+        "visual": "groups",
         "links": [
           [
             "source",
@@ -111,10 +115,9 @@
       {
         "year": 2017,
         "name": "Tinh thần bằng hữu: Chuỗi toạ đàm",
-        "text": [
-          "Một ngày toạ đàm cùng nghệ sĩ, giám tuyển và chủ phòng tranh về nghệ thuật thử nghiệm ở Việt Nam, trong khuôn khổ triển lãm Tinh thần bằng hữu.",
-          "The Factory, TP. Hồ Chí Minh, 04/11/2017"
-        ],
+        "about": "Một ngày toạ đàm cùng nghệ sĩ, giám tuyển và chủ phòng tranh về nghệ thuật thử nghiệm ở Việt Nam, trong khuôn khổ triển lãm Tinh thần bằng hữu.",
+        "place": "The Factory, TP. Hồ Chí Minh",
+        "dates": "04/11/2017",
         "links": [
           [
             "source",
@@ -124,30 +127,34 @@
         "videos": [
           {
             "title": "Việt Nam cuối những năm 1990: Khai phá chất liệu mới, cơ thể mới, không gian mới",
-            "url": "https://www.youtube.com/watch?v=uPMZMCl5df0"
+            "url": "https://www.youtube.com/watch?v=uPMZMCl5df0",
+            "minutes": 93
           },
           {
             "title": "Tôi là nghệ sĩ và tôi giám tuyển",
-            "url": "https://www.youtube.com/watch?v=Wk1TCC7k3pc"
+            "url": "https://www.youtube.com/watch?v=Wk1TCC7k3pc",
+            "minutes": 100
           },
           {
             "title": "Thương mại nghệ thuật giúp gì cho thử nghiệm nghệ thuật?",
-            "url": "https://www.youtube.com/watch?v=UzjNT8-RGEs"
+            "url": "https://www.youtube.com/watch?v=UzjNT8-RGEs",
+            "minutes": 87
           },
           {
             "title": "Việt Nam có quan tâm đến khán giả nghệ thuật?",
-            "url": "https://www.youtube.com/watch?v=oiz__gc8krg"
+            "url": "https://www.youtube.com/watch?v=oiz__gc8krg",
+            "minutes": 112
           }
         ]
       },
       {
         "year": 2018,
         "name": "Gang of Five Lạc bước tân kỳ",
-        "text": [
-          "Triển lãm nhìn lại hơn ba thập kỷ sáng tác của năm hoạ sĩ, phối hợp cùng Art Vietnam (Hà Nội).",
-          "Giám tuyển: Lê Thuận Uyên",
-          "The Factory, TP. Hồ Chí Minh, 20/07 - 09/09/2018"
-        ],
+        "about": "Triển lãm nhìn lại hơn ba thập kỷ sáng tác của năm hoạ sĩ, phối hợp cùng Art Vietnam (Hà Nội).",
+        "curators": "Lê Thuận Uyên",
+        "place": "The Factory, TP. Hồ Chí Minh",
+        "dates": "20/07 – 09/09/2018",
+        "visual": "group",
         "group": "gang-of-five",
         "links": [
           [
@@ -159,11 +166,11 @@
       {
         "year": 2021,
         "name": "Tinh thần bằng hữu tại Triển lãm tam niên Xuyên-Đông Nam Á lần thứ nhất",
-        "text": [
-          "Dự án được giới thiệu trong triển lãm ‘Lặp lại để lắng nghe sâu sắc’.",
-          "Giám tuyển: Biljana Ciric",
-          "Bảo tàng Nghệ thuật, ĐH Nghệ thuật Quảng Châu, Trung Quốc, 08/03 - 10/05/2021"
-        ],
+        "about": "Dự án được giới thiệu trong triển lãm ‘Lặp lại để lắng nghe sâu sắc’.",
+        "curators": "Biljana Ciric",
+        "place": "Bảo tàng Nghệ thuật, ĐH Nghệ thuật Quảng Châu, Trung Quốc",
+        "dates": "08/03 – 10/05/2021",
+        "visual": "logo",
         "links": [
           [
             "source",
@@ -213,7 +220,11 @@
       "source": "View on The Factory website",
       "program": "About the project",
       "essays": "Read the essays",
-      "videos": "Panel videos (YouTube)"
+      "videos": "Watch the panels",
+      "curators": "Curators",
+      "curator": "Curator",
+      "minutes": "min",
+      "place": "Venue"
     },
     "about": [
       "This website is created in the ‘spirit of friendship’, endeavoring to be an ongoing historical archive documenting the role and contribution of artist friendships in furthering the development of experimental languages in Vietnam.",
@@ -264,11 +275,11 @@
       {
         "year": 2017,
         "name": "Spirit of Friendship",
-        "text": [
-          "The project’s opening exhibition, introducing the work of artist groups across Vietnam since 1975.",
-          "Curators: Zoe Butt, Bill Nguyễn, Lê Thiên Bảo",
-          "The Factory, Ho Chi Minh City, 29 September - 26 November 2017"
-        ],
+        "about": "The project’s opening exhibition, introducing the work of artist groups across Vietnam since 1975.",
+        "curators": "Zoe Butt, Bill Nguyễn, Lê Thiên Bảo",
+        "place": "The Factory, Ho Chi Minh City",
+        "dates": "29 September – 26 November 2017",
+        "visual": "groups",
         "links": [
           [
             "source",
@@ -287,10 +298,9 @@
       {
         "year": 2017,
         "name": "Spirit of Friendship: A Talk-Fest",
-        "text": [
-          "A day of panels with artists, curators and gallerists on experimental art in Vietnam, held alongside the Spirit of Friendship exhibition.",
-          "The Factory, Ho Chi Minh City, 4 November 2017"
-        ],
+        "about": "A day of panels with artists, curators and gallerists on experimental art in Vietnam, held alongside the Spirit of Friendship exhibition.",
+        "place": "The Factory, Ho Chi Minh City",
+        "dates": "4 November 2017",
         "links": [
           [
             "source",
@@ -300,30 +310,34 @@
         "videos": [
           {
             "title": "Vietnam in the late 1990s: Discovering new media, new bodies, new space",
-            "url": "https://www.youtube.com/watch?v=uPMZMCl5df0"
+            "url": "https://www.youtube.com/watch?v=uPMZMCl5df0",
+            "minutes": 93
           },
           {
             "title": "I’m an artist and I curate",
-            "url": "https://www.youtube.com/watch?v=Wk1TCC7k3pc"
+            "url": "https://www.youtube.com/watch?v=Wk1TCC7k3pc",
+            "minutes": 100
           },
           {
             "title": "Can commercialism support experimentation?",
-            "url": "https://www.youtube.com/watch?v=UzjNT8-RGEs"
+            "url": "https://www.youtube.com/watch?v=UzjNT8-RGEs",
+            "minutes": 87
           },
           {
             "title": "Does Vietnam care about audiences for art?",
-            "url": "https://www.youtube.com/watch?v=oiz__gc8krg"
+            "url": "https://www.youtube.com/watch?v=oiz__gc8krg",
+            "minutes": 112
           }
         ]
       },
       {
         "year": 2018,
         "name": "Gang of Five Chancing Modern",
-        "text": [
-          "An exhibition looking back on more than three decades of work by the five painters, co-presented with Art Vietnam (Hanoi).",
-          "Curator: Lê Thuận Uyên",
-          "The Factory, Ho Chi Minh City, 20 July - 9 September 2018"
-        ],
+        "about": "An exhibition looking back on more than three decades of work by the five painters, co-presented with Art Vietnam (Hanoi).",
+        "curators": "Lê Thuận Uyên",
+        "place": "The Factory, Ho Chi Minh City",
+        "dates": "20 July – 9 September 2018",
+        "visual": "group",
         "group": "gang-of-five",
         "links": [
           [
@@ -335,11 +349,11 @@
       {
         "year": 2021,
         "name": "Spirit of Friendship at the First Trans-Southeast Asia Triennial",
-        "text": [
-          "The project was presented in the exhibition ‘Repetition as a gesture towards deep listening’.",
-          "Curator: Biljana Ciric",
-          "Art Museum of Guangzhou Academy of Fine Arts, China, 8 March - 10 May 2021"
-        ],
+        "about": "The project was presented in the exhibition ‘Repetition as a gesture towards deep listening’.",
+        "curators": "Biljana Ciric",
+        "place": "Art Museum of Guangzhou Academy of Fine Arts, China",
+        "dates": "8 March – 10 May 2021",
+        "visual": "logo",
         "links": [
           [
             "source",

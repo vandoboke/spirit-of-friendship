@@ -5,6 +5,7 @@
     const show = () => {
       const id = views.some((v) => '#' + v.id === location.hash) ? location.hash.slice(1) : 'time';
       views.forEach((v) => v.classList.toggle('on', v.id === id));
+      document.body.classList.toggle('on-projects', id === 'projects');
       document.querySelectorAll('.tabs a').forEach((a) => {
         if (a.hash === '#' + id) {
           a.setAttribute('aria-current', 'true');
