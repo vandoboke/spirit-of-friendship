@@ -203,7 +203,7 @@ function resource(lang) {
 <p>${esc(t.resourceIntro)}</p>
 <div class="essays">
 <section><h2>${L.timeline}</h2><p>${esc(t.timelineText)}</p><p><a href="timeline.html">${L.viewTimeline}</a></p></section>
-${t.essays.map((e) => `<section><h2>${esc(e.title)}</h2>${e.original ? `<p class="original" lang="en">${esc(e.original)}</p>` : ''}<p>${esc(e.author)}</p><p>${links(e.text)}</p><p>${e.url ? `<a href="${e.url}" rel="noopener">${L.readOnline}</a>` : `<a href="../assets/docs/${e.file}">${L.pdf}</a>`}</p></section>`).join('\n')}
+${t.essays.map((e) => `<section><h2>${esc(e.title)}</h2><p>${esc(e.author)}</p><p>${links(e.text)}</p><p>${e.url ? `<a href="${e.url}" rel="noopener">${L.readOnline}</a>` : `<a href="../assets/docs/${e.file}">${L.pdf}</a>`}</p></section>`).join('\n')}
 </div></article>`;
   return page({ lang, file: 'resource.html', title: t.menu.resource, active: 'resource', body });
 }
