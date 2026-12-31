@@ -52,6 +52,47 @@
     go(0);
   }
 
+  // Videos load from YouTube only when someone presses play
+  document.querySelectorAll('.play').forEach((a) => a.addEventListener('click', (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault();
+    const f = document.createElement('iframe');
+    f.src = `https://www.youtube-nocookie.com/embed/${a.dataset.video}?autoplay=1`;
+    f.title = a.getAttribute('aria-label');
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    a.replaceWith(f);
+    f.focus();
+  }));
+
+  // Project photos open large, one gallery at a time
+  const viewer = document.querySelector('.viewer');
+  if (viewer) {
+    const img = viewer.querySelector('img');
+    let set = [], at = 0;
+    const go = (n) => {
+      at = (n + set.length) % set.length;
+      img.src = set[at].href;
+      img.alt = set[at].querySelector('img').alt;
+      viewer.querySelector('.count').textContent = `${at + 1}/${set.length}`;
+    };
+    document.querySelectorAll('.shots a, a.lead').forEach((a) => a.addEventListener('click', (e) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault();
+      set = [...(a.closest('.shots') || document.querySelector('.work > section > .shots')).querySelectorAll('a')];
+      go(Math.max(0, set.findIndex((x) => x.href === a.href)));
+      viewer.showModal();
+    }));
+    viewer.querySelector('.prev').addEventListener('click', () => go(at - 1));
+    viewer.querySelector('.next').addEventListener('click', () => go(at + 1));
+    viewer.querySelector('.shut').addEventListener('click', () => viewer.close());
+    viewer.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') go(at - 1);
+      if (e.key === 'ArrowRight') go(at + 1);
+    });
+  }
+
   // Search, ignoring Vietnamese accents
   const q = document.getElementById('q');
   const box = document.getElementById('results');

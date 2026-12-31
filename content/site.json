@@ -37,14 +37,30 @@
       "skip": "Tới nội dung chính",
       "years": "Chọn năm",
       "photo": "Ảnh",
-      "source": "Xem trên trang The Factory",
-      "program": "Giới thiệu dự án",
-      "essays": "Đọc các bài viết",
-      "videos": "Xem lại các phiên toạ đàm",
+      "essays": "Bài viết",
+      "videos": "Các phiên toạ đàm",
       "curators": "Giám tuyển",
       "curator": "Giám tuyển",
       "minutes": "phút",
-      "place": "Địa điểm"
+      "place": "Địa điểm",
+      "date": "Thời gian",
+      "organisers": "Tổ chức",
+      "artists": "Nghệ sĩ",
+      "moderator": "Điều phối",
+      "taking": "Các nhóm nghệ sĩ tham gia",
+      "aboutGroup": "Về nhóm nghệ sĩ",
+      "closeProject": "Đóng, về danh sách dự án",
+      "prevProject": "Dự án trước",
+      "nextProject": "Dự án sau",
+      "play": "Phát video",
+      "programs": "Public programs",
+      "install": "Ảnh trưng bày",
+      "event": "Ảnh sự kiện",
+      "source": "Nguồn: The Factory",
+      "partOf": "Thuộc triển lãm",
+      "prevPhoto": "Ảnh trước",
+      "nextPhoto": "Ảnh sau",
+      "closePhoto": "Đóng ảnh"
     },
     "about": [
       "Được kiến tạo trên ‘tinh thần bằng hữu’, trang web song ngữ này mong muốn hoạt động như một kho lưu trữ mang tính lịch sử - biên khảo vẫn đang được tiếp diễn, nhằm ghi chép lại và vinh danh vai trò cũng như đóng góp của tình bạn giữa các nghệ sĩ như là chất dẫn đã và vẫn đang tiếp tục thúc đẩy sự phát triển của ngôn ngữ nghệ thuật thử nghiệm ở Việt Nam.",
@@ -96,20 +112,62 @@
         "curators": "Zoe Butt, Bill Nguyễn, Lê Thiên Bảo",
         "place": "The Factory, TP. Hồ Chí Minh",
         "dates": "29/09 – 26/11/2017",
-        "visual": "groups",
-        "links": [
-          [
-            "source",
-            "https://factoryartscentre.com/event/tinh-than-bang-huu/"
-          ],
-          [
-            "program",
-            "https://factoryartscentre.com/chuong-trinh/tinh-than-bang-huu/"
-          ],
-          [
-            "essays",
-            "resource.html"
-          ]
+        "slug": "spirit-of-friendship",
+        "organisers": "Trung tâm Nghệ thuật Đương đại The Factory",
+        "text": [
+          "Tinh thần bằng hữu là triển lãm mở đầu cho dự án nghiên cứu cùng tên. Triển lãm nhìn lại những tình bạn giữa nghệ sĩ như một động lực của nghệ thuật thử nghiệm ở Việt Nam, từ năm 1975 đến thời điểm trưng bày.",
+          "Hai mươi hai nhóm nghệ sĩ từ nhiều nơi trong nước góp mặt qua trích đoạn phỏng vấn, ảnh và video tư liệu, ca-ta-lô triển lãm và một số tác phẩm. Các tư liệu cho thấy nghệ sĩ đã tự tạo không gian cho mình ra sao: trong phòng khách gia đình, nhà sàn, xưởng vẽ, quán bar hay nhà nghỉ.",
+          "Triển lãm dành sự chú ý riêng cho Salon Natasha, Nhà Sàn, Nhóm 10 Người và Sàn Art, những nhóm đã mở ra nhiều cách làm việc, trao đổi và chia sẻ nghệ thuật với cộng đồng. Những người thực hiện xem đây là chương đầu tiên, chưa phải một bản tổng kết đầy đủ."
+        ],
+        "groups": [
+          "gang-of-five",
+          "group-of-10",
+          "salon-natasha",
+          "hanoi-triad",
+          "nha-san",
+          "a-little-blah-blah",
+          "wonderful-district",
+          "zenei-gang-of-five",
+          "the-propeller-group",
+          "hanoilink",
+          "san-art",
+          "om",
+          "new-space-arts-foundation",
+          "hanoi-doclab",
+          "hanoi-saigon-sculpture-group",
+          "phu-luc",
+          "chaap-collective",
+          "art-labor",
+          "then-group",
+          "xem",
+          "sao-la",
+          "chaosdowntown"
+        ],
+        "essays": true,
+        "programs": [
+          {
+            "name": "Khai mạc triển lãm",
+            "when": "29/09/2017, 18:00",
+            "text": "Video ghi lại buổi khai mạc, tổ chức cùng triển lãm Paradise Lost.",
+            "url": "https://www.youtube.com/watch?v=wpCMoj2gs5U",
+            "still": 14
+          },
+          {
+            "name": "Tinh thần bằng hữu: Chuỗi toạ đàm",
+            "when": "04/11/2017, 10:00 – 18:00",
+            "text": "Bốn phiên toạ đàm với nghệ sĩ, giám tuyển và chủ phòng tranh, kèm video của từng phiên.",
+            "project": "talk-fest"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Trang triển lãm",
+            "url": "https://factoryartscentre.com/event/tinh-than-bang-huu/"
+          },
+          {
+            "name": "Trang giới thiệu dự án",
+            "url": "https://factoryartscentre.com/chuong-trinh/tinh-than-bang-huu/"
+          }
         ]
       },
       {
@@ -118,32 +176,52 @@
         "about": "Một ngày toạ đàm cùng nghệ sĩ, giám tuyển và chủ phòng tranh về nghệ thuật thử nghiệm ở Việt Nam, trong khuôn khổ triển lãm Tinh thần bằng hữu.",
         "place": "The Factory, TP. Hồ Chí Minh",
         "dates": "04/11/2017",
-        "links": [
-          [
-            "source",
-            "https://factoryartscentre.com/event/tinh-than-bang-huu-chuoi-toa-dam/"
-          ]
-        ],
         "videos": [
           {
             "title": "Việt Nam cuối những năm 1990: Khai phá chất liệu mới, cơ thể mới, không gian mới",
             "url": "https://www.youtube.com/watch?v=uPMZMCl5df0",
-            "minutes": 93
+            "minutes": 93,
+            "time": "10:00 – 11:30",
+            "speakers": "Trần Thị Huỳnh Nga, Ly Hoàng Ly, Richard Streitmatter-Trần",
+            "moderator": "Bill Nguyễn"
           },
           {
             "title": "Tôi là nghệ sĩ và tôi giám tuyển",
             "url": "https://www.youtube.com/watch?v=Wk1TCC7k3pc",
-            "minutes": 100
+            "minutes": 100,
+            "time": "11:45 – 13:15",
+            "speakers": "Trần Lương, Trương Quế Chi, Nguyễn Mạnh Hùng",
+            "moderator": "Arlette Quỳnh-Anh Trần"
           },
           {
             "title": "Thương mại nghệ thuật giúp gì cho thử nghiệm nghệ thuật?",
             "url": "https://www.youtube.com/watch?v=UzjNT8-RGEs",
-            "minutes": 87
+            "minutes": 87,
+            "time": "14:30 – 16:00",
+            "speakers": "Suzanne Lecht, Quỳnh Phạm, Tuấn Andrew Nguyễn",
+            "moderator": "Zoe Butt"
           },
           {
             "title": "Việt Nam có quan tâm đến khán giả nghệ thuật?",
             "url": "https://www.youtube.com/watch?v=oiz__gc8krg",
-            "minutes": 112
+            "minutes": 112,
+            "time": "16:15 – 17:30",
+            "speakers": "Trần Lương, Natasha Kraevskaia, Nguyễn Thế Thanh",
+            "moderator": "Zoe Butt"
+          }
+        ],
+        "slug": "talk-fest",
+        "organisers": "Trung tâm Nghệ thuật Đương đại The Factory",
+        "hours": "10:00 – 18:00",
+        "text": [
+          "Chuỗi toạ đàm nằm trong chương trình cộng đồng của triển lãm Tinh thần bằng hữu. Nghệ sĩ, giám tuyển, chủ phòng tranh và người làm văn hoá cùng nhìn lại nghệ thuật thử nghiệm ở Việt Nam từ sau năm 1975, và những khó khăn khi làm nghề trong điều kiện còn thiếu hạ tầng hỗ trợ.",
+          "Ngày toạ đàm gồm bốn phiên và khép lại bằng phần tổng kết của Lee Weng-Choy."
+        ],
+        "partOf": "spirit-of-friendship",
+        "sources": [
+          {
+            "name": "Trang chuỗi toạ đàm",
+            "url": "https://factoryartscentre.com/event/tinh-than-bang-huu-chuoi-toa-dam/"
           }
         ]
       },
@@ -154,13 +232,44 @@
         "curators": "Lê Thuận Uyên",
         "place": "The Factory, TP. Hồ Chí Minh",
         "dates": "20/07 – 09/09/2018",
-        "visual": "group",
-        "group": "gang-of-five",
-        "links": [
-          [
-            "source",
-            "https://factoryartscentre.com/event/gang-of-five-lac-buoc-tan-ky/"
-          ]
+        "slug": "gang-of-five-chancing-modern",
+        "organisers": "The Factory (TP. Hồ Chí Minh) và Art Vietnam (Hà Nội)",
+        "artists": "Hồng Việt Dũng, Hà Trí Hiếu, Đặng Xuân Hoà, Trần Lương, Phạm Quang Vinh",
+        "text": [
+          "Triển lãm khảo sát hơn ba thập kỷ sáng tác của năm hoạ sĩ Gang of Five, nhóm hình thành ở Hà Nội vào nửa sau thập niên 1980. Trong bối cảnh sau Đổi Mới, họ rời khỏi khuôn mẫu Hiện thực Xã hội chủ nghĩa để đi về phía trừu tượng và biểu hiện, với cái nhìn cá nhân về con người và đời thường.",
+          "Gần bốn mươi bức tranh được trưng bày cùng tư liệu lịch sử: bài phê bình và phỏng vấn, ảnh, sổ cảm tưởng, hai phim tư liệu ngắn và một dòng thời gian về sự ra đời, phát triển và ngày gặp lại của nhóm.",
+          "Phiên bản đầu tiên diễn ra ở Hà Nội tháng 10/2017, khi năm người bạn làm việc cùng nhau trở lại sau khoảng hai mươi năm. Phiên bản ở TP. Hồ Chí Minh giới thiệu tranh từ những năm 1990 đến 2000, và là dự án thứ hai của chương trình Tinh thần bằng hữu."
+        ],
+        "programs": [
+          {
+            "name": "Hà Nội: Đời sống nghệ thuật những năm 90",
+            "when": "21/07/2018, 16:00 – 18:00",
+            "people": "Diễn giả: Gang of Five. Điều phối: Lê Thuận Uyên",
+            "text": "Năm hoạ sĩ kể về cách họ sống và làm việc ở Hà Nội cuối những năm 1980, đầu những năm 1990, và về tình bạn trong nghề. Catalogue của phiên bản triển lãm đầu tiên tại Hà Nội được ra mắt sau buổi trò chuyện.",
+            "url": "https://www.youtube.com/watch?v=Tq_3lmHv33Q",
+            "photos": "artist-talk"
+          },
+          {
+            "name": "Tham quan triển lãm cùng giám tuyển",
+            "when": "18/08/2018, 16:00 – 18:00",
+            "people": "Hướng dẫn: Lê Thuận Uyên",
+            "text": "Giám tuyển đưa người xem qua tác phẩm và quá trình sáng tác của từng thành viên Gang of Five, và những điều đã giữ nhóm bền bỉ suốt ba thập kỷ.",
+            "photos": "curator-tour"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Trang triển lãm",
+            "url": "https://factoryartscentre.com/event/gang-of-five-lac-buoc-tan-ky/"
+          },
+          {
+            "name": "Trang buổi trò chuyện",
+            "url": "https://factoryartscentre.com/event/ha-noi-doi-song-nghe-thuat-nhung-nam-90-tro-chuyen-nghe-si-ra-mat-catalogue/"
+          },
+          {
+            "name": "Trang buổi tham quan",
+            "url": "https://factoryartscentre.com/event/gang-of-five-lac-buoc-tan-ky-tour-nghe-thuat-cung-giam-tuyen-le-thuan-uyen/"
+          }
         ]
       },
       {
@@ -170,12 +279,18 @@
         "curators": "Biljana Ciric",
         "place": "Bảo tàng Nghệ thuật, ĐH Nghệ thuật Quảng Châu, Trung Quốc",
         "dates": "08/03 – 10/05/2021",
-        "visual": "logo",
-        "links": [
-          [
-            "source",
-            "https://factoryartscentre.com/event/tinh-than-bang-huu-tai-trien-lam-tam-nien-xuyen-dong-nam-a-lan-thu-nhat/"
-          ]
+        "slug": "trans-southeast-asia-triennial",
+        "organisers": "Bảo tàng Nghệ thuật và Trung tâm Nghiên cứu về Bảo tàng cho các ngành Nghệ thuật mới, ĐH Nghệ thuật Quảng Châu",
+        "text": [
+          "Năm 2021, Tinh thần bằng hữu được giới thiệu trong ‘Lặp lại để lắng nghe sâu sắc’, triển lãm mở màn của Triển lãm tam niên Xuyên-Đông Nam Á lần thứ nhất.",
+          "Triển lãm tìm đến những mối quan hệ đã hình thành nên đời sống nghệ thuật ở từng địa phương. Khi thiếu thể chế và sự hỗ trợ, tình bạn mở ra không gian để nghiên cứu, trò chuyện và lắng nghe. Lặp lại ở đây là cách chủ động trở về với các triển lãm và sự kiện quan trọng để đọc lại chúng trong hiện tại.",
+          "Hai dự án được trình bày cạnh nhau: Womanifesto, sự kiện nghệ thuật quốc tế do một nhóm nữ nghệ sĩ lập ra ở Thái Lan, và Tinh thần bằng hữu, do Zoe Butt, Bill Nguyễn và Lê Thiên Bảo khởi đầu, với đóng góp sau này của Vân Đỗ và Lê Thuận Uyên."
+        ],
+        "sources": [
+          {
+            "name": "Trang triển lãm",
+            "url": "https://factoryartscentre.com/event/tinh-than-bang-huu-tai-trien-lam-tam-nien-xuyen-dong-nam-a-lan-thu-nhat/"
+          }
         ]
       }
     ]
@@ -217,14 +332,30 @@
       "skip": "Skip to main content",
       "years": "Choose a year",
       "photo": "Photo",
-      "source": "View on The Factory website",
-      "program": "About the project",
-      "essays": "Read the essays",
-      "videos": "Watch the panels",
+      "essays": "Essays",
+      "videos": "The panels",
       "curators": "Curators",
       "curator": "Curator",
       "minutes": "min",
-      "place": "Venue"
+      "place": "Venue",
+      "date": "Date",
+      "organisers": "Organised by",
+      "artists": "Artists",
+      "moderator": "Moderator",
+      "taking": "Participating artist groups",
+      "aboutGroup": "About the group",
+      "closeProject": "Close, back to projects",
+      "prevProject": "Previous project",
+      "nextProject": "Next project",
+      "play": "Play video",
+      "programs": "Public programs",
+      "install": "Installation views",
+      "event": "Event photos",
+      "source": "Source: The Factory",
+      "partOf": "Part of",
+      "prevPhoto": "Previous photo",
+      "nextPhoto": "Next photo",
+      "closePhoto": "Close photo"
     },
     "about": [
       "This website is created in the ‘spirit of friendship’, endeavoring to be an ongoing historical archive documenting the role and contribution of artist friendships in furthering the development of experimental languages in Vietnam.",
@@ -279,20 +410,62 @@
         "curators": "Zoe Butt, Bill Nguyễn, Lê Thiên Bảo",
         "place": "The Factory, Ho Chi Minh City",
         "dates": "29 September – 26 November 2017",
-        "visual": "groups",
-        "links": [
-          [
-            "source",
-            "https://factoryartscentre.com/language/en/event/spirit-of-friendship/"
-          ],
-          [
-            "program",
-            "https://factoryartscentre.com/language/en/programs/spirit-of-friendship/"
-          ],
-          [
-            "essays",
-            "resource.html"
-          ]
+        "slug": "spirit-of-friendship",
+        "organisers": "The Factory Contemporary Arts Centre",
+        "text": [
+          "Spirit of Friendship was the opening exhibition of the research project of the same name. It looked at friendship between artists as a driving force for experimental art in Vietnam, from 1975 to the time of the show.",
+          "Twenty-two artist groups from across the country were presented through interview excerpts, documentary photographs and videos, exhibition catalogues and a selection of artworks. The material showed how artists made room for themselves: in family living rooms, stilt houses, studios, bars and hostels.",
+          "Particular attention went to Salon Natasha, Nhà Sàn, Group of 10 and Sàn Art, which opened up new ways of making, discussing and sharing art with their communities. Its makers saw the exhibition as a first chapter, not a complete survey."
+        ],
+        "groups": [
+          "gang-of-five",
+          "group-of-10",
+          "salon-natasha",
+          "hanoi-triad",
+          "nha-san",
+          "a-little-blah-blah",
+          "wonderful-district",
+          "zenei-gang-of-five",
+          "the-propeller-group",
+          "hanoilink",
+          "san-art",
+          "om",
+          "new-space-arts-foundation",
+          "hanoi-doclab",
+          "hanoi-saigon-sculpture-group",
+          "phu-luc",
+          "chaap-collective",
+          "art-labor",
+          "then-group",
+          "xem",
+          "sao-la",
+          "chaosdowntown"
+        ],
+        "essays": true,
+        "programs": [
+          {
+            "name": "Exhibition opening",
+            "when": "29 September 2017, 6pm",
+            "text": "A video record of the opening night, shared with the exhibition Paradise Lost.",
+            "url": "https://www.youtube.com/watch?v=wpCMoj2gs5U",
+            "still": 14
+          },
+          {
+            "name": "Spirit of Friendship: A Talk-Fest",
+            "when": "4 November 2017, 10am – 6pm",
+            "text": "Four panels with artists, curators and gallerists, with a video of each one.",
+            "project": "talk-fest"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Exhibition page",
+            "url": "https://factoryartscentre.com/language/en/event/spirit-of-friendship/"
+          },
+          {
+            "name": "Project page",
+            "url": "https://factoryartscentre.com/language/en/programs/spirit-of-friendship/"
+          }
         ]
       },
       {
@@ -301,32 +474,52 @@
         "about": "A day of panels with artists, curators and gallerists on experimental art in Vietnam, held alongside the Spirit of Friendship exhibition.",
         "place": "The Factory, Ho Chi Minh City",
         "dates": "4 November 2017",
-        "links": [
-          [
-            "source",
-            "https://factoryartscentre.com/language/en/event/spirit-of-friendship-a-talk-fest/"
-          ]
-        ],
         "videos": [
           {
             "title": "Vietnam in the late 1990s: Discovering new media, new bodies, new space",
             "url": "https://www.youtube.com/watch?v=uPMZMCl5df0",
-            "minutes": 93
+            "minutes": 93,
+            "time": "10:00 – 11:30",
+            "speakers": "Trần Thị Huỳnh Nga, Ly Hoàng Ly, Richard Streitmatter-Trần",
+            "moderator": "Bill Nguyễn"
           },
           {
             "title": "I’m an artist and I curate",
             "url": "https://www.youtube.com/watch?v=Wk1TCC7k3pc",
-            "minutes": 100
+            "minutes": 100,
+            "time": "11:45 – 13:15",
+            "speakers": "Trần Lương, Trương Quế Chi, Nguyễn Mạnh Hùng",
+            "moderator": "Arlette Quỳnh-Anh Trần"
           },
           {
             "title": "Can commercialism support experimentation?",
             "url": "https://www.youtube.com/watch?v=UzjNT8-RGEs",
-            "minutes": 87
+            "minutes": 87,
+            "time": "14:30 – 16:00",
+            "speakers": "Suzanne Lecht, Quỳnh Phạm, Tuấn Andrew Nguyễn",
+            "moderator": "Zoe Butt"
           },
           {
             "title": "Does Vietnam care about audiences for art?",
             "url": "https://www.youtube.com/watch?v=oiz__gc8krg",
-            "minutes": 112
+            "minutes": 112,
+            "time": "16:15 – 17:30",
+            "speakers": "Trần Lương, Natasha Kraevskaia, Nguyễn Thế Thanh",
+            "moderator": "Zoe Butt"
+          }
+        ],
+        "slug": "talk-fest",
+        "organisers": "The Factory Contemporary Arts Centre",
+        "hours": "10am – 6pm",
+        "text": [
+          "The talks were part of the public programme of the Spirit of Friendship exhibition. Artists, curators, gallerists and cultural workers looked back at experimental art in Vietnam since 1975, and at the difficulty of working with little supporting infrastructure.",
+          "The day was made up of four panels and closed with a summary by Lee Weng-Choy."
+        ],
+        "partOf": "spirit-of-friendship",
+        "sources": [
+          {
+            "name": "Talk-fest page",
+            "url": "https://factoryartscentre.com/language/en/event/spirit-of-friendship-a-talk-fest/"
           }
         ]
       },
@@ -337,13 +530,44 @@
         "curators": "Lê Thuận Uyên",
         "place": "The Factory, Ho Chi Minh City",
         "dates": "20 July – 9 September 2018",
-        "visual": "group",
-        "group": "gang-of-five",
-        "links": [
-          [
-            "source",
-            "https://factoryartscentre.com/language/en/event/gang-of-five-chancing-modern/"
-          ]
+        "slug": "gang-of-five-chancing-modern",
+        "organisers": "The Factory (Ho Chi Minh City) and Art Vietnam (Hanoi)",
+        "artists": "Hồng Việt Dũng, Hà Trí Hiếu, Đặng Xuân Hoà, Trần Lương, Phạm Quang Vinh",
+        "text": [
+          "The exhibition surveyed more than three decades of work by the five painters of Gang of Five, a group formed in Hanoi in the second half of the 1980s. In the years after Đổi Mới they moved away from Socialist Realism towards abstraction and expressionism, with a personal view of people and everyday life.",
+          "Nearly forty paintings were shown with historical material: reviews and interviews, photographs, guest books, two short documentaries, and a timeline of how the group formed, developed and came back together.",
+          "A first version took place in Hanoi in October 2017, when the five friends worked together again after some twenty years. The Ho Chi Minh City version presented paintings from the 1990s to the 2000s, and was the second project in the Spirit of Friendship programme."
+        ],
+        "programs": [
+          {
+            "name": "Hanoi: Life in the arts during the 1990s",
+            "when": "21 July 2018, 4 – 6pm",
+            "people": "Speakers: Gang of Five. Moderator: Lê Thuận Uyên",
+            "text": "The five painters talked about how they lived and worked in Hanoi in the late 1980s and early 1990s, and about friendship among artists. A catalogue of the first version of the exhibition, held in Hanoi, was launched after the talk.",
+            "url": "https://www.youtube.com/watch?v=Tq_3lmHv33Q",
+            "photos": "artist-talk"
+          },
+          {
+            "name": "Curator’s tour",
+            "when": "18 August 2018, 4 – 6pm",
+            "people": "Led by Lê Thuận Uyên",
+            "text": "The curator led visitors through the work and practice of each member of Gang of Five, and what has kept the group going for three decades.",
+            "photos": "curator-tour"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Exhibition page",
+            "url": "https://factoryartscentre.com/language/en/event/gang-of-five-chancing-modern/"
+          },
+          {
+            "name": "Artist talk page",
+            "url": "https://factoryartscentre.com/language/en/event/hanoi-life-in-the-arts-during-the-1990s-artist-talk-catalogue-launch/"
+          },
+          {
+            "name": "Curator’s tour page",
+            "url": "https://factoryartscentre.com/language/en/event/gang-of-five-chancing-modern-curatorial-tour-with-le-thuan-uyen/"
+          }
         ]
       },
       {
@@ -353,12 +577,18 @@
         "curators": "Biljana Ciric",
         "place": "Art Museum of Guangzhou Academy of Fine Arts, China",
         "dates": "8 March – 10 May 2021",
-        "visual": "logo",
-        "links": [
-          [
-            "source",
-            "https://factoryartscentre.com/language/en/event/spirit-of-friendship-at-the-first-trans-southeast-asia-triennial-research-exhibition-series/"
-          ]
+        "slug": "trans-southeast-asia-triennial",
+        "organisers": "Art Museum and Research Center for New Art Museum Studies, Guangzhou Academy of Fine Arts",
+        "text": [
+          "In 2021 Spirit of Friendship was presented in ‘Repetition as a gesture towards deep listening’, the inaugural exhibition of the First Trans-Southeast Asia Triennial.",
+          "The exhibition turned to the relationships that have shaped art scenes in particular places. Where institutions and support were missing, friendship made space for research, conversation and listening. Repetition here meant actively returning to important exhibitions and events in order to read them again in the present.",
+          "Two projects were shown side by side: Womanifesto, an international art event founded by a group of women artists in Thailand, and Spirit of Friendship, begun by Zoe Butt, Bill Nguyễn and Lê Thiên Bảo, with later contributions from Vân Đỗ and Lê Thuận Uyên."
+        ],
+        "sources": [
+          {
+            "name": "Exhibition page",
+            "url": "https://factoryartscentre.com/language/en/event/spirit-of-friendship-at-the-first-trans-southeast-asia-triennial-research-exhibition-series/"
+          }
         ]
       }
     ]

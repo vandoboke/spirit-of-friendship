@@ -8,12 +8,13 @@ const out = path.join(root, 'docs');
 const read = (p) => JSON.parse(fs.readFileSync(path.join(root, 'content', p), 'utf8'));
 const site = read('site.json');
 const timeline = read('timeline.json');
+const photos = read('photos.json');
 const mapDots = read('map.json');
 const groups = fs.readdirSync(path.join(root, 'content/groups')).filter((f) => f.endsWith('.json'))
   .map((f) => read('groups/' + f)).sort((a, b) => a.order - b.order);
 
 // Version tag so browsers fetch new styles and scripts right after an update
-const version = createHash('sha1').update(['assets/style.css', 'assets/app.js', 'build.mjs'].map((f) => fs.readFileSync(path.join(root, f))).join('') + JSON.stringify([site, groups])).digest('hex').slice(0, 8);
+const version = createHash('sha1').update(['assets/style.css', 'assets/app.js', 'build.mjs'].map((f) => fs.readFileSync(path.join(root, f))).join('') + JSON.stringify([site, groups, photos])).digest('hex').slice(0, 8);
 // Styles are written into every page: a page kept by the browser then never meets newer styles
 const css = fs.readFileSync(path.join(root, 'assets/style.css'), 'utf8');
 const styles = (up) => `<style>${css.replaceAll('url(fonts/', `url(${up}assets/fonts/`)}</style>`;
@@ -29,7 +30,7 @@ const flagEn = '<svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092"
 function page({ lang, file, title, active, body, cls = '', image, up = '../' }) {
   const t = site[lang];
   const other = lang === 'vi' ? 'en' : 'vi';
-  const inner = file.startsWith('groups/') ? '../' : '';
+  const inner = file.includes('/') ? '../' : '';
   const nav = (key, href) => `<li><a href="${inner}${href}"${active === key ? ' aria-current="page"' : ''}>${t.menu[key]}</a></li>`;
   const lng = (l, name, flag) => `<a href="${up}${l}/${file}" lang="${l}" hreflang="${l}" title="${name}" aria-label="${name}"${l === lang ? ' aria-current="true"' : ''}>${flag}</a>`;
   const url = (l) => `${site.baseUrl}/${l}/${file === 'index.html' ? '' : file}`;
@@ -77,6 +78,9 @@ ${body}
 `;
 }
 
+const bySlug = (s) => groups.find((g) => g.slug === s);
+const videoId = (url) => new URL(url).searchParams.get('v');
+const frame = (url) => { const u = `https://i.ytimg.com/vi/${videoId(url)}/`; return `<img src="${u}mqdefault.jpg" srcset="${u}mqdefault.jpg 320w, ${u}maxresdefault.jpg 1280w" sizes="(min-width: 900px) 530px, 90vw" width="320" height="180" alt="" referrerpolicy="no-referrer">`; };
 const square = (g, lang) => {
   const t = g[lang];
   return `<li><a class="sq" href="groups/${g.slug}.html"><span class="sq-name">${esc(t.name)}</span><img src="../assets/images/${g.images[0].file}-t.webp" width="320" height="320" alt=""></a></li>`;
@@ -93,37 +97,8 @@ function home(lang) {
   const byLetter = [...by(sorted, letter)].sort((a, b) => a[0].localeCompare(b[0]));
   const city = (c) => `<section class="city ${c}"><h3>${t.cities[c]}</h3><ul>${groups.filter((g) => g.cities.includes(c)).map((g) => square(g, lang)).join('')}</ul></section>`;
   const map = `<svg class="map" viewBox="750 165 280 595" aria-hidden="true">${mapDots.map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r ? 11.500 : 5.700}"${r ? ' class="hot"' : ''}/>`).join('')}</svg>`;
-  // The picture itself is the link to the project's page
-  const pic = (p, cls, inner) => `<a class="pic ${cls}" href="${p.links[0][1]}" aria-label="${esc(`${p.name}: ${t.labels.source}`)}" title="${t.labels.source}">${inner}<svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a>`;
-  const visual = (p) => {
-    if (p.visual === 'groups') return pic(p, 'mosaic', groups.map((g) => `<img src="../assets/images/${g.images[0].file}-t.webp" width="320" height="320" alt="">`).join(''));
-    if (p.visual === 'logo') return pic(p, 'emblem', '<img src="../assets/logo.svg" width="260" height="260" alt="">');
-    if (p.visual === 'group') {
-      const im = groups.find((x) => x.slug === p.group).images[0];
-      return `<figure>${pic(p, 'photo-link', `<img src="../assets/images/${im.file}.webp" width="${im.width}" height="${im.height}" alt="">`)}<figcaption>${caption(im.caption[lang])}</figcaption></figure>`;
-    }
-    return '';
-  };
-  // Text links only for what no picture leads to
-  const more = (p) => {
-    const list = p.links.filter(([k]) => k !== 'source' || !p.visual).map(([k, u]) => `<a href="${u}">${t.labels[k]}</a>`);
-    if (p.group) list.push(`<a href="groups/${p.group}.html">${esc(groups.find((g) => g.slug === p.group)[lang].name)}</a>`);
-    return list.length ? `<p class="more">${list.join('')}</p>` : '';
-  };
-  const videoId = (url) => new URL(url).searchParams.get('v');
-  const video = (v) => `<li><a href="${v.url}"><span class="thumb"><img src="https://i.ytimg.com/vi/${videoId(v.url)}/mqdefault.jpg" srcset="https://i.ytimg.com/vi/${videoId(v.url)}/mqdefault.jpg 320w, https://i.ytimg.com/vi/${videoId(v.url)}/maxresdefault.jpg 1280w" sizes="(min-width: 900px) 260px, 45vw" width="320" height="180" alt="" referrerpolicy="no-referrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><small>${v.minutes} ${t.labels.minutes}</small></span>${esc(v.title)}</a></li>`;
-  const project = (p) => `<article class="project${p.videos ? ' talks' : ''}"><div class="about"><h4><a href="${p.links[0][1]}">${esc(p.name)}</a></h4>
-<p class="lead">${esc(p.about)}</p>
-<dl>${p.curators ? `<dt>${p.curators.includes(',') ? t.labels.curators : t.labels.curator}</dt><dd>${esc(p.curators)}</dd>` : ''}<dt>${t.labels.place}</dt><dd>${esc(p.place)}</dd></dl>
-${more(p)}</div>
-${p.videos ? `<div class="videos"><h5>${t.labels.videos}</h5><ol>${p.videos.map(video).join('')}</ol></div>` : visual(p)}</article>`;
-  // Every year from the first project to the last sits on the line; years without a project get a small dot
-  const first = Math.min(...t.projects.map((p) => p.year)), last = Math.max(...t.projects.map((p) => p.year));
-  const entries = Array.from({ length: last - first + 1 }, (_, n) => first + n).flatMap((y) => {
-    const list = t.projects.filter((p) => p.year === y);
-    return list.length ? list.map((p, n) => `<li class="entry"><div class="when">${n ? `<span class="vh">${y}</span>` : `<h3>${y}</h3>`}<p>${esc(p.dates.replace(/[/ ]\d{4}$/, ''))}</p></div><span class="dot" aria-hidden="true"></span>${project(p)}</li>`) : [`<li class="entry gap" aria-hidden="true"><div class="when">${y}</div><span class="dot"></span></li>`];
-  });
-  const projects = `<ol class="projects">${entries.join('')}</ol>`;
+  const thumb = (p) => `<span class="tile"><img src="../assets/images/projects/${p.slug}-01-t.webp" width="600" height="400" alt=""></span>`;
+  const projects = `<ol class="projects">${t.projects.map((p, n) => `<li class="entry"><div class="when">${n && t.projects[n - 1].year === p.year ? `<span class="vh">${p.year}</span>` : `<h3>${p.year}</h3>`}<p>${esc(p.dates.replace(/[/ ]\d{4}$/, ''))}</p></div><span class="dot" aria-hidden="true"></span><div class="about"><h4><a href="projects/${p.slug}.html">${esc(p.name)}</a></h4><p>${esc(p.about)}</p><p class="at">${esc(p.place)}</p></div>${thumb(p)}</li>`).join('')}</ol>`;
   const views = { time: columns(byYear, lang), alpha: columns(byLetter, lang), geo: `<div class="geo">${city('hanoi')}${map}${city('hue')}${city('hcmc')}</div>`, projects };
   const body = `<h1 class="vh">${t.siteName}: ${t.menu.groups}</h1>
 <div class="views">
@@ -160,6 +135,41 @@ ${g.images.slice(1).map((im, n) => `<div class="slide photo">${fig(im, n + 1)}</
 </article>
 <nav class="siblings" aria-label="${t.menu.groups}"><a href="${prev.slug}.html"><span>${L.prevGroup}</span>${esc(prev[lang].name)}</a><a href="${next.slug}.html"><span>${L.nextGroup}</span>${esc(next[lang].name)}</a></nav>`;
   return page({ lang, file: `groups/${g.slug}.html`, title: d.name, active: '', cls: 'group', body, image: g.images[0].file, up: '../../' });
+}
+
+function projectPage(p, i, lang) {
+  const t = site[lang], L = t.labels, all = t.projects;
+  const prev = all[(i + all.length - 1) % all.length], next = all[(i + 1) % all.length];
+  const row = (k, v) => (v ? `<dt>${k}</dt><dd>${esc(v)}</dd>` : '');
+  const shot = (key, n, alt) => {
+    const [w, h] = photos[key][n], f = `../../assets/images/projects/${key}-${pad(n + 1)}`;
+    return { full: `${f}.webp`, big: `<img src="${f}.webp" width="${w}" height="${h}" alt="${esc(alt)}">`, small: `<img src="${f}-t.webp" width="600" height="400" alt="${esc(alt)}" loading="lazy">` };
+  };
+  const gallery = (key, name) => `<ul class="shots">${photos[key].map((_, n) => { const s = shot(key, n, `${name}, ${L.photo.toLowerCase()} ${n + 1}`); return `<li><a href="${s.full}">${s.small}</a></li>`; }).join('')}</ul>`;
+  const player = (url, title, note = '', still = frame(url)) => `<a class="play" href="${url}" data-video="${videoId(url)}" aria-label="${esc(`${L.play}: ${title}`)}">${still}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>${note && `<small>${note}</small>`}</a>`;
+  const panel = (v) => `<li>${player(v.url, v.title, `${v.minutes} ${L.minutes}`)}<p class="time">${esc(v.time)}</p><h3>${esc(v.title)}</h3><p>${esc(v.speakers)}</p><p>${L.moderator}: ${esc(v.moderator)}</p></li>`;
+  const program = (v) => {
+    const href = v.project && `${v.project}.html`;
+    const media = v.url ? player(v.url, v.name, '', v.still && shot(p.slug, v.still - 1, '').small) : v.project ? `<a class="tile" href="${href}" tabindex="-1" aria-hidden="true">${shot(v.project, 0, '').small}</a>` : `<span class="tile">${shot(v.photos, 0, v.name).small}</span>`;
+    return `<li><div>${media}</div><div><p class="time">${esc(v.when)}</p><h3>${href ? `<a href="${href}">${esc(v.name)}</a>` : esc(v.name)}</h3>${v.people ? `<p>${esc(v.people)}</p>` : ''}<p>${esc(v.text)}</p>${v.photos ? gallery(v.photos, v.name) : ''}</div></li>`;
+  };
+  const parent = p.partOf && all.find((q) => q.slug === p.partOf);
+  const body = `<article class="work">
+<a class="close" href="../index.html#projects" aria-label="${L.closeProject}" title="${L.closeProject}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
+<header><p class="year">${p.year}</p><h1>${esc(p.name)}</h1></header>
+<div class="sheet"><div><dl>${row(L.date, p.dates + (p.hours ? `, ${p.hours}` : ''))}${row(L.place, p.place)}${row(p.curators?.includes(',') ? L.curators : L.curator, p.curators)}${row(L.artists, p.artists)}${row(L.organisers, p.organisers)}${parent ? `<dt>${L.partOf}</dt><dd><a href="${parent.slug}.html">${esc(parent.name)}</a></dd>` : ''}</dl>
+<div class="story">${p.text.map((s) => `<p>${esc(s)}</p>`).join('')}</div></div>
+<figure><a class="lead" href="${shot(p.slug, 0, '').full}">${shot(p.slug, 0, `${p.name}, ${L.photo.toLowerCase()} 1`).big}</a></figure></div>
+${p.videos ? `<section><h2>${L.videos}</h2><ol class="videos">${p.videos.map(panel).join('')}</ol></section>` : ''}
+<section><h2>${p.videos ? L.event : L.install}</h2>${gallery(p.slug, p.name)}</section>
+${p.programs ? `<section><h2>${L.programs}</h2><ol class="programs">${p.programs.map(program).join('')}</ol></section>` : ''}
+${p.groups ? `<section><h2>${L.taking}</h2><ul class="faces">${p.groups.map((s) => `<li><a href="../groups/${s}.html"><img src="../../assets/images/${bySlug(s).images[0].file}-t.webp" width="320" height="320" alt="" loading="lazy"><span>${esc(bySlug(s)[lang].name)}</span></a></li>`).join('')}</ul></section>` : ''}
+${p.essays ? `<section><h2>${L.essays}</h2><ul class="papers">${t.essays.map((e) => `<li><a href="../../assets/docs/${e.file}">${esc(e.title)}</a><span>${esc(e.author)}</span></li>`).join('')}</ul></section>` : ''}
+<section class="sources"><h2>${L.source}</h2><ul>${p.sources.map((s) => `<li><a href="${s.url}" rel="noopener">${esc(s.name)}</a></li>`).join('')}</ul></section>
+</article>
+<dialog class="viewer" aria-label="${L.photo}"><img alt=""><button type="button" class="shut" aria-label="${L.closePhoto}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></button><div class="arrows"><button type="button" class="prev" aria-label="${L.prevPhoto}"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="${L.nextPhoto}"></button></div></dialog>
+<nav class="siblings" aria-label="${t.tabs.projects}"><a href="${prev.slug}.html"><span>${L.prevProject}</span>${esc(prev.name)}</a><a href="${next.slug}.html"><span>${L.nextProject}</span>${esc(next.name)}</a></nav>`;
+  return page({ lang, file: `projects/${p.slug}.html`, title: p.name, active: '', cls: 'project', body, image: `projects/${p.slug}-01`, up: '../../' });
 }
 
 function about(lang) {
@@ -229,8 +239,9 @@ for (const lang of ['vi', 'en']) {
   write(`${lang}/about.html`, about(lang));
   write(`${lang}/resource.html`, resource(lang));
   write(`${lang}/timeline.html`, timelinePage(lang));
+  site[lang].projects.forEach((p, i) => write(`${lang}/projects/${p.slug}.html`, projectPage(p, i, lang)));
   groups.forEach((g, i) => write(`${lang}/groups/${g.slug}.html`, group(g, i, lang)));
-  urls.push(`${lang}/`, ...['about', 'resource', 'timeline'].map((p) => `${lang}/${p}.html`), ...groups.map((g) => `${lang}/groups/${g.slug}.html`));
+  urls.push(`${lang}/`, ...['about', 'resource', 'timeline'].map((p) => `${lang}/${p}.html`), ...site[lang].projects.map((p) => `${lang}/projects/${p.slug}.html`), ...groups.map((g) => `${lang}/groups/${g.slug}.html`));
   const index = groups.map((g) => ({
     n: g[lang].name, u: `groups/${g.slug}.html`, i: `${g.year}, ${g.cities.map((c) => site[lang].cities[c]).join(' + ')}`,
     k: [g.vi.name, g.en.name, g.vi.title, g.vi.location, ...g.vi.info, ...g.en.info, ...g[lang].quotes.map((q) => q.author)].join(' '),
