@@ -66,6 +66,7 @@ img, svg { display: block; }
 
 .card { background: var(--cream); padding: 18px; font-size: 14px; line-height: 1.45; text-align: left; }
 .card strong { display: block; color: var(--red); font-size: 17px; margin-bottom: 8px; }
+.card strong a:not(:hover) { text-decoration-thickness: 1px; }
 .card p + p { margin-top: 6px; }
 .more a { display: block; width: fit-content; padding: 2px 0; }
 
