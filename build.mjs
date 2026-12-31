@@ -198,7 +198,7 @@ ${t.aboutQuote.length ? `<blockquote>${t.aboutQuote.map((p) => `<p>${esc(p)}</p>
 
 function resource(lang) {
   const t = site[lang], L = t.labels;
-  const body = `<article class="resource"><img class="knot" src="../assets/knot.svg?v=2" width="1128" height="226" alt="">
+  const body = `<article class="resource"><img class="knot" src="../assets/knot.svg?v=3" width="1128" height="226" alt="">
 <h1 class="vh">${t.menu.resource}</h1>
 <p>${esc(t.resourceIntro)}</p>
 <div class="essays">
