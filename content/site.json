@@ -38,7 +38,6 @@
       "years": "Chọn năm",
       "photo": "Ảnh",
       "essays": "Bài viết",
-      "videos": "Các phiên toạ đàm",
       "curators": "Giám tuyển",
       "curator": "Giám tuyển",
       "minutes": "phút",
@@ -55,9 +54,7 @@
       "play": "Phát video",
       "programs": "Public programs",
       "install": "Ảnh trưng bày",
-      "event": "Ảnh sự kiện",
       "source": "Nguồn: The Factory",
-      "partOf": "Thuộc triển lãm",
       "prevPhoto": "Ảnh trước",
       "nextPhoto": "Ảnh sau",
       "closePhoto": "Đóng ảnh"
@@ -155,8 +152,43 @@
           {
             "name": "Tinh thần bằng hữu: Chuỗi toạ đàm",
             "when": "04/11/2017, 10:00 – 18:00",
-            "text": "Bốn phiên toạ đàm với nghệ sĩ, giám tuyển và chủ phòng tranh, kèm video của từng phiên.",
-            "project": "talk-fest"
+            "text": "Chuỗi toạ đàm nằm trong chương trình cộng đồng của triển lãm Tinh thần bằng hữu. Nghệ sĩ, giám tuyển, chủ phòng tranh và người làm văn hoá cùng nhìn lại nghệ thuật thử nghiệm ở Việt Nam từ sau năm 1975, và những khó khăn khi làm nghề trong điều kiện còn thiếu hạ tầng hỗ trợ. Ngày toạ đàm gồm bốn phiên và khép lại bằng phần tổng kết của Lee Weng-Choy.",
+            "id": "talk-fest",
+            "photos": "talk-fest",
+            "videos": [
+              {
+                "title": "Việt Nam cuối những năm 1990: Khai phá chất liệu mới, cơ thể mới, không gian mới",
+                "url": "https://www.youtube.com/watch?v=uPMZMCl5df0",
+                "minutes": 93,
+                "time": "10:00 – 11:30",
+                "speakers": "Trần Thị Huỳnh Nga, Ly Hoàng Ly, Richard Streitmatter-Trần",
+                "moderator": "Bill Nguyễn"
+              },
+              {
+                "title": "Tôi là nghệ sĩ và tôi giám tuyển",
+                "url": "https://www.youtube.com/watch?v=Wk1TCC7k3pc",
+                "minutes": 100,
+                "time": "11:45 – 13:15",
+                "speakers": "Trần Lương, Trương Quế Chi, Nguyễn Mạnh Hùng",
+                "moderator": "Arlette Quỳnh-Anh Trần"
+              },
+              {
+                "title": "Thương mại nghệ thuật giúp gì cho thử nghiệm nghệ thuật?",
+                "url": "https://www.youtube.com/watch?v=UzjNT8-RGEs",
+                "minutes": 87,
+                "time": "14:30 – 16:00",
+                "speakers": "Suzanne Lecht, Quỳnh Phạm, Tuấn Andrew Nguyễn",
+                "moderator": "Zoe Butt"
+              },
+              {
+                "title": "Việt Nam có quan tâm đến khán giả nghệ thuật?",
+                "url": "https://www.youtube.com/watch?v=oiz__gc8krg",
+                "minutes": 112,
+                "time": "16:15 – 17:30",
+                "speakers": "Trần Lương, Natasha Kraevskaia, Nguyễn Thế Thanh",
+                "moderator": "Zoe Butt"
+              }
+            ]
           }
         ],
         "sources": [
@@ -165,63 +197,12 @@
             "url": "https://factoryartscentre.com/event/tinh-than-bang-huu/"
           },
           {
-            "name": "Trang giới thiệu dự án",
-            "url": "https://factoryartscentre.com/chuong-trinh/tinh-than-bang-huu/"
-          }
-        ]
-      },
-      {
-        "year": 2017,
-        "name": "Tinh thần bằng hữu: Chuỗi toạ đàm",
-        "about": "Một ngày toạ đàm cùng nghệ sĩ, giám tuyển và chủ phòng tranh về nghệ thuật thử nghiệm ở Việt Nam, trong khuôn khổ triển lãm Tinh thần bằng hữu.",
-        "place": "The Factory, TP. Hồ Chí Minh",
-        "dates": "04/11/2017",
-        "videos": [
-          {
-            "title": "Việt Nam cuối những năm 1990: Khai phá chất liệu mới, cơ thể mới, không gian mới",
-            "url": "https://www.youtube.com/watch?v=uPMZMCl5df0",
-            "minutes": 93,
-            "time": "10:00 – 11:30",
-            "speakers": "Trần Thị Huỳnh Nga, Ly Hoàng Ly, Richard Streitmatter-Trần",
-            "moderator": "Bill Nguyễn"
-          },
-          {
-            "title": "Tôi là nghệ sĩ và tôi giám tuyển",
-            "url": "https://www.youtube.com/watch?v=Wk1TCC7k3pc",
-            "minutes": 100,
-            "time": "11:45 – 13:15",
-            "speakers": "Trần Lương, Trương Quế Chi, Nguyễn Mạnh Hùng",
-            "moderator": "Arlette Quỳnh-Anh Trần"
-          },
-          {
-            "title": "Thương mại nghệ thuật giúp gì cho thử nghiệm nghệ thuật?",
-            "url": "https://www.youtube.com/watch?v=UzjNT8-RGEs",
-            "minutes": 87,
-            "time": "14:30 – 16:00",
-            "speakers": "Suzanne Lecht, Quỳnh Phạm, Tuấn Andrew Nguyễn",
-            "moderator": "Zoe Butt"
-          },
-          {
-            "title": "Việt Nam có quan tâm đến khán giả nghệ thuật?",
-            "url": "https://www.youtube.com/watch?v=oiz__gc8krg",
-            "minutes": 112,
-            "time": "16:15 – 17:30",
-            "speakers": "Trần Lương, Natasha Kraevskaia, Nguyễn Thế Thanh",
-            "moderator": "Zoe Butt"
-          }
-        ],
-        "slug": "talk-fest",
-        "organisers": "Trung tâm Nghệ thuật Đương đại The Factory",
-        "hours": "10:00 – 18:00",
-        "text": [
-          "Chuỗi toạ đàm nằm trong chương trình cộng đồng của triển lãm Tinh thần bằng hữu. Nghệ sĩ, giám tuyển, chủ phòng tranh và người làm văn hoá cùng nhìn lại nghệ thuật thử nghiệm ở Việt Nam từ sau năm 1975, và những khó khăn khi làm nghề trong điều kiện còn thiếu hạ tầng hỗ trợ.",
-          "Ngày toạ đàm gồm bốn phiên và khép lại bằng phần tổng kết của Lee Weng-Choy."
-        ],
-        "partOf": "spirit-of-friendship",
-        "sources": [
-          {
             "name": "Trang chuỗi toạ đàm",
             "url": "https://factoryartscentre.com/event/tinh-than-bang-huu-chuoi-toa-dam/"
+          },
+          {
+            "name": "Trang giới thiệu dự án",
+            "url": "https://factoryartscentre.com/chuong-trinh/tinh-than-bang-huu/"
           }
         ]
       },
@@ -333,7 +314,6 @@
       "years": "Choose a year",
       "photo": "Photo",
       "essays": "Essays",
-      "videos": "The panels",
       "curators": "Curators",
       "curator": "Curator",
       "minutes": "min",
@@ -350,9 +330,7 @@
       "play": "Play video",
       "programs": "Public programs",
       "install": "Installation views",
-      "event": "Event photos",
       "source": "Source: The Factory",
-      "partOf": "Part of",
       "prevPhoto": "Previous photo",
       "nextPhoto": "Next photo",
       "closePhoto": "Close photo"
@@ -453,8 +431,43 @@
           {
             "name": "Spirit of Friendship: A Talk-Fest",
             "when": "4 November 2017, 10am – 6pm",
-            "text": "Four panels with artists, curators and gallerists, with a video of each one.",
-            "project": "talk-fest"
+            "text": "The talks were part of the public programme of the Spirit of Friendship exhibition. Artists, curators, gallerists and cultural workers looked back at experimental art in Vietnam since 1975, and at the difficulty of working with little supporting infrastructure. The day was made up of four panels and closed with a summary by Lee Weng-Choy.",
+            "id": "talk-fest",
+            "photos": "talk-fest",
+            "videos": [
+              {
+                "title": "Vietnam in the late 1990s: Discovering new media, new bodies, new space",
+                "url": "https://www.youtube.com/watch?v=uPMZMCl5df0",
+                "minutes": 93,
+                "time": "10:00 – 11:30",
+                "speakers": "Trần Thị Huỳnh Nga, Ly Hoàng Ly, Richard Streitmatter-Trần",
+                "moderator": "Bill Nguyễn"
+              },
+              {
+                "title": "I’m an artist and I curate",
+                "url": "https://www.youtube.com/watch?v=Wk1TCC7k3pc",
+                "minutes": 100,
+                "time": "11:45 – 13:15",
+                "speakers": "Trần Lương, Trương Quế Chi, Nguyễn Mạnh Hùng",
+                "moderator": "Arlette Quỳnh-Anh Trần"
+              },
+              {
+                "title": "Can commercialism support experimentation?",
+                "url": "https://www.youtube.com/watch?v=UzjNT8-RGEs",
+                "minutes": 87,
+                "time": "14:30 – 16:00",
+                "speakers": "Suzanne Lecht, Quỳnh Phạm, Tuấn Andrew Nguyễn",
+                "moderator": "Zoe Butt"
+              },
+              {
+                "title": "Does Vietnam care about audiences for art?",
+                "url": "https://www.youtube.com/watch?v=oiz__gc8krg",
+                "minutes": 112,
+                "time": "16:15 – 17:30",
+                "speakers": "Trần Lương, Natasha Kraevskaia, Nguyễn Thế Thanh",
+                "moderator": "Zoe Butt"
+              }
+            ]
           }
         ],
         "sources": [
@@ -463,63 +476,12 @@
             "url": "https://factoryartscentre.com/language/en/event/spirit-of-friendship/"
           },
           {
-            "name": "Project page",
-            "url": "https://factoryartscentre.com/language/en/programs/spirit-of-friendship/"
-          }
-        ]
-      },
-      {
-        "year": 2017,
-        "name": "Spirit of Friendship: A Talk-Fest",
-        "about": "A day of panels with artists, curators and gallerists on experimental art in Vietnam, held alongside the Spirit of Friendship exhibition.",
-        "place": "The Factory, Ho Chi Minh City",
-        "dates": "4 November 2017",
-        "videos": [
-          {
-            "title": "Vietnam in the late 1990s: Discovering new media, new bodies, new space",
-            "url": "https://www.youtube.com/watch?v=uPMZMCl5df0",
-            "minutes": 93,
-            "time": "10:00 – 11:30",
-            "speakers": "Trần Thị Huỳnh Nga, Ly Hoàng Ly, Richard Streitmatter-Trần",
-            "moderator": "Bill Nguyễn"
-          },
-          {
-            "title": "I’m an artist and I curate",
-            "url": "https://www.youtube.com/watch?v=Wk1TCC7k3pc",
-            "minutes": 100,
-            "time": "11:45 – 13:15",
-            "speakers": "Trần Lương, Trương Quế Chi, Nguyễn Mạnh Hùng",
-            "moderator": "Arlette Quỳnh-Anh Trần"
-          },
-          {
-            "title": "Can commercialism support experimentation?",
-            "url": "https://www.youtube.com/watch?v=UzjNT8-RGEs",
-            "minutes": 87,
-            "time": "14:30 – 16:00",
-            "speakers": "Suzanne Lecht, Quỳnh Phạm, Tuấn Andrew Nguyễn",
-            "moderator": "Zoe Butt"
-          },
-          {
-            "title": "Does Vietnam care about audiences for art?",
-            "url": "https://www.youtube.com/watch?v=oiz__gc8krg",
-            "minutes": 112,
-            "time": "16:15 – 17:30",
-            "speakers": "Trần Lương, Natasha Kraevskaia, Nguyễn Thế Thanh",
-            "moderator": "Zoe Butt"
-          }
-        ],
-        "slug": "talk-fest",
-        "organisers": "The Factory Contemporary Arts Centre",
-        "hours": "10am – 6pm",
-        "text": [
-          "The talks were part of the public programme of the Spirit of Friendship exhibition. Artists, curators, gallerists and cultural workers looked back at experimental art in Vietnam since 1975, and at the difficulty of working with little supporting infrastructure.",
-          "The day was made up of four panels and closed with a summary by Lee Weng-Choy."
-        ],
-        "partOf": "spirit-of-friendship",
-        "sources": [
-          {
             "name": "Talk-fest page",
             "url": "https://factoryartscentre.com/language/en/event/spirit-of-friendship-a-talk-fest/"
+          },
+          {
+            "name": "Project page",
+            "url": "https://factoryartscentre.com/language/en/programs/spirit-of-friendship/"
           }
         ]
       },

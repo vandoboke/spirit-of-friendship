@@ -88,7 +88,6 @@ img, svg { display: block; }
 .when { text-align: right; }
 .when h3 { font-size: 26px; line-height: 1; color: var(--red); }
 .when p { font-size: 13.500px; font-weight: 600; line-height: 1.35; margin-top: 4px; }
-.entry .vh + p { margin-top: 0; }
 .dot { position: relative; width: 18px; height: 18px; margin-top: 1px; border-radius: 50%; background: var(--dot); box-shadow: 0 0 0 5px #fff; }
 .entry h4 { font-size: 18px; }
 .entry h4 a { text-decoration: none; }
@@ -137,7 +136,10 @@ a.lead { display: block; }
 .programs > li { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 28px; align-items: start; }
 .programs > li + li { margin-top: 26px; }
 .programs .time { margin-top: 0; }
-.programs h3 a { color: inherit; }
+.programs .videos .time { margin-top: 10px; }
+.programs > .wide { display: block; scroll-margin-top: 20px; }
+.wide .videos { margin-top: 22px; }
+.programs .wide .shots { grid-template-columns: repeat(5, 1fr); margin-top: 28px; }
 .programs p { max-width: 42em; }
 .programs .shots { grid-template-columns: repeat(3, 130px); margin-top: 12px; }
 .sources ul { display: flex; flex-wrap: wrap; gap: 6px 26px; }
@@ -305,6 +307,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .shots { grid-template-columns: 1fr 1fr; }
   .programs > li { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   .programs .shots { grid-template-columns: repeat(3, 1fr); }
+  .programs .wide .shots { grid-template-columns: 1fr 1fr; }
   .papers li { display: block; }
   .papers span { display: block; font-size: 14px; }
   .prose, .resource, .timeline { padding-top: 30px; padding-bottom: 60px; }
@@ -338,7 +341,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Search groups or artists" placeholder="Search groups or artists" autocomplete="off" data-root="../" data-empty="No groups found.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/groups/infinity.html" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/infinity.html" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/groups/infinity.html?v=1410cf83" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/infinity.html?v=1410cf83" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
@@ -356,7 +359,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 </article>
 <nav class="siblings" aria-label="Artist groups"><a href="mogas-station.html"><span>Previous group</span>Mogas Station</a><a href="wonderful-district.html"><span>Next group</span>Wonderful District</a></nav>
 </main>
-<script src="../../assets/search-en.js?v=efd57a22" defer></script>
-<script src="../../assets/app.js?v=efd57a22" defer></script>
+<script src="../../assets/search-en.js?v=1410cf83" defer></script>
+<script src="../../assets/app.js?v=1410cf83" defer></script>
 </body>
 </html>

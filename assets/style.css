@@ -74,7 +74,6 @@ img, svg { display: block; }
 .when { text-align: right; }
 .when h3 { font-size: 26px; line-height: 1; color: var(--red); }
 .when p { font-size: 13.500px; font-weight: 600; line-height: 1.35; margin-top: 4px; }
-.entry .vh + p { margin-top: 0; }
 .dot { position: relative; width: 18px; height: 18px; margin-top: 1px; border-radius: 50%; background: var(--dot); box-shadow: 0 0 0 5px #fff; }
 .entry h4 { font-size: 18px; }
 .entry h4 a { text-decoration: none; }
@@ -123,7 +122,10 @@ a.lead { display: block; }
 .programs > li { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 28px; align-items: start; }
 .programs > li + li { margin-top: 26px; }
 .programs .time { margin-top: 0; }
-.programs h3 a { color: inherit; }
+.programs .videos .time { margin-top: 10px; }
+.programs > .wide { display: block; scroll-margin-top: 20px; }
+.wide .videos { margin-top: 22px; }
+.programs .wide .shots { grid-template-columns: repeat(5, 1fr); margin-top: 28px; }
 .programs p { max-width: 42em; }
 .programs .shots { grid-template-columns: repeat(3, 130px); margin-top: 12px; }
 .sources ul { display: flex; flex-wrap: wrap; gap: 6px 26px; }
@@ -291,6 +293,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .shots { grid-template-columns: 1fr 1fr; }
   .programs > li { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   .programs .shots { grid-template-columns: repeat(3, 1fr); }
+  .programs .wide .shots { grid-template-columns: 1fr 1fr; }
   .papers li { display: block; }
   .papers span { display: block; font-size: 14px; }
   .prose, .resource, .timeline { padding-top: 30px; padding-bottom: 60px; }
