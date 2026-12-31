@@ -80,9 +80,10 @@ img, svg { display: block; }
 .col h3, .city h3 { font-size: 16px; }
 
 /* Projects: a dated line down the page, each row opens its own page */
-.projects { width: 100%; max-width: 980px; margin: 0 auto; padding: 0; list-style: none; }
+/* --gap: the space between projects grows with the window, so that all of them still show at once */
+.projects { --gap: clamp(28px, (100vh - 650px) / 2, 96px); width: 100%; max-width: 980px; margin: 0 auto; padding: 0; list-style: none; }
 .projects h2, .work h2, .work h3, .work .year { font-family: var(--display); font-weight: 900; letter-spacing: .05em; text-transform: uppercase; line-height: 1.2; margin: 0; }
-.entry { position: relative; display: grid; grid-template-columns: 120px 18px minmax(0, 1fr) 186px; gap: 0 26px; padding-bottom: 28px; }
+.entry { position: relative; display: grid; grid-template-columns: 120px 18px minmax(0, 1fr) 186px; gap: 0 26px; padding-bottom: var(--gap); }
 .entry::before { content: ''; position: absolute; top: 0; bottom: 0; left: 151px; width: 8px; background: radial-gradient(circle, var(--ink) 0 2.500px, transparent 3.100px) 0 0 / 8px 14px repeat-y; }
 .entry:first-child::before { top: 12px; }
 .entry:last-child { padding-bottom: 0; }
@@ -92,7 +93,7 @@ img, svg { display: block; }
 .dot { position: relative; width: 18px; height: 18px; margin-top: 1px; border-radius: 50%; background: var(--dot); box-shadow: 0 0 0 5px var(--paper); }
 .entry h2 { font-size: 18px; }
 .entry h2 a { text-decoration: none; }
-.entry h2 a::after { content: ''; position: absolute; inset: 0 0 28px 170px; z-index: 1; }
+.entry h2 a::after { content: ''; position: absolute; inset: 0 0 var(--gap) 170px; z-index: 1; }
 .entry:last-child h2 a::after { bottom: 0; }
 .entry h2 a:focus-visible { outline: none; }
 .entry h2 a:focus-visible::after { outline: 3px solid var(--dot); outline-offset: 5px; }
@@ -310,8 +311,8 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   /* All the projects in one window */
   .list .top { padding-top: 24px; }
   .list main { padding-top: 20px; padding-bottom: 14px; }
-  .entry { grid-template-columns: 120px 18px minmax(0, 1fr) 150px; padding-bottom: 18px; }
-  .entry h2 a::after { bottom: 18px; }
+  .entry { grid-template-columns: 120px 18px minmax(0, 1fr) 150px; }
+  .projects { --gap: clamp(18px, (100vh - 510px) / 2, 96px); }
   .entry .about p { line-height: 1.4; margin-top: 3px; }
 }
 

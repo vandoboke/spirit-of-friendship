@@ -94,9 +94,10 @@ img, svg { display: block; }
 .col h3, .city h3 { font-size: 16px; }
 
 /* Projects: a dated line down the page, each row opens its own page */
-.projects { width: 100%; max-width: 980px; margin: 0 auto; padding: 0; list-style: none; }
+/* --gap: the space between projects grows with the window, so that all of them still show at once */
+.projects { --gap: clamp(28px, (100vh - 650px) / 2, 96px); width: 100%; max-width: 980px; margin: 0 auto; padding: 0; list-style: none; }
 .projects h2, .work h2, .work h3, .work .year { font-family: var(--display); font-weight: 900; letter-spacing: .05em; text-transform: uppercase; line-height: 1.2; margin: 0; }
-.entry { position: relative; display: grid; grid-template-columns: 120px 18px minmax(0, 1fr) 186px; gap: 0 26px; padding-bottom: 28px; }
+.entry { position: relative; display: grid; grid-template-columns: 120px 18px minmax(0, 1fr) 186px; gap: 0 26px; padding-bottom: var(--gap); }
 .entry::before { content: ''; position: absolute; top: 0; bottom: 0; left: 151px; width: 8px; background: radial-gradient(circle, var(--ink) 0 2.500px, transparent 3.100px) 0 0 / 8px 14px repeat-y; }
 .entry:first-child::before { top: 12px; }
 .entry:last-child { padding-bottom: 0; }
@@ -106,7 +107,7 @@ img, svg { display: block; }
 .dot { position: relative; width: 18px; height: 18px; margin-top: 1px; border-radius: 50%; background: var(--dot); box-shadow: 0 0 0 5px var(--paper); }
 .entry h2 { font-size: 18px; }
 .entry h2 a { text-decoration: none; }
-.entry h2 a::after { content: ''; position: absolute; inset: 0 0 28px 170px; z-index: 1; }
+.entry h2 a::after { content: ''; position: absolute; inset: 0 0 var(--gap) 170px; z-index: 1; }
 .entry:last-child h2 a::after { bottom: 0; }
 .entry h2 a:focus-visible { outline: none; }
 .entry h2 a:focus-visible::after { outline: 3px solid var(--dot); outline-offset: 5px; }
@@ -324,8 +325,8 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   /* All the projects in one window */
   .list .top { padding-top: 24px; }
   .list main { padding-top: 20px; padding-bottom: 14px; }
-  .entry { grid-template-columns: 120px 18px minmax(0, 1fr) 150px; padding-bottom: 18px; }
-  .entry h2 a::after { bottom: 18px; }
+  .entry { grid-template-columns: 120px 18px minmax(0, 1fr) 150px; }
+  .projects { --gap: clamp(18px, (100vh - 510px) / 2, 96px); }
   .entry .about p { line-height: 1.4; margin-top: 3px; }
 }
 
@@ -412,14 +413,14 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Search groups or artists" placeholder="Search groups or artists" autocomplete="off" data-root="" data-empty="No groups found.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../vi/projects.html?v=71c49fb1" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../en/projects.html?v=71c49fb1" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../vi/projects.html?v=2ac8b8e2" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../en/projects.html?v=2ac8b8e2" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
 <h1 class="vh">Projects</h1>
-<ol class="projects"><li class="entry"><div class="when"><p class="y">2017</p><p>29 September – 26 November</p></div><span class="dot" aria-hidden="true"></span><div class="about"><h2><a href="projects/spirit-of-friendship.html?v=71c49fb1">Spirit of Friendship</a></h2><p>The project’s opening exhibition, introducing the work of artist groups across Vietnam since 1975.</p><p class="at">The Factory, Ho Chi Minh City</p></div><span class="tile"><img src="../assets/images/projects/spirit-of-friendship-01-t.webp" width="600" height="400" alt=""></span></li><li class="entry"><div class="when"><p class="y">2018</p><p>20 July – 9 September</p></div><span class="dot" aria-hidden="true"></span><div class="about"><h2><a href="projects/gang-of-five-chancing-modern.html?v=71c49fb1">Gang of Five Chancing Modern</a></h2><p>An exhibition looking back on more than three decades of work by the five painters, co-presented with Art Vietnam (Hanoi).</p><p class="at">The Factory, Ho Chi Minh City</p></div><span class="tile"><img src="../assets/images/projects/gang-of-five-chancing-modern-01-t.webp" width="600" height="400" alt=""></span></li><li class="entry"><div class="when"><p class="y">2021</p><p>8 March – 10 May</p></div><span class="dot" aria-hidden="true"></span><div class="about"><h2><a href="projects/trans-southeast-asia-triennial.html?v=71c49fb1">Spirit of Friendship at the First Trans-Southeast Asia Triennial</a></h2><p>The project was presented in the exhibition ‘Repetition as a gesture towards deep listening’.</p><p class="at">Art Museum of Guangzhou Academy of Fine Arts, China</p></div><span class="tile"><img src="../assets/images/projects/trans-southeast-asia-triennial-01-t.webp" width="600" height="400" alt=""></span></li></ol>
+<ol class="projects"><li class="entry"><div class="when"><p class="y">2017</p><p>29 September – 26 November</p></div><span class="dot" aria-hidden="true"></span><div class="about"><h2><a href="projects/spirit-of-friendship.html?v=2ac8b8e2">Spirit of Friendship</a></h2><p>The project’s opening exhibition, introducing the work of artist groups across Vietnam since 1975.</p><p class="at">The Factory, Ho Chi Minh City</p></div><span class="tile"><img src="../assets/images/projects/spirit-of-friendship-01-t.webp" width="600" height="400" alt=""></span></li><li class="entry"><div class="when"><p class="y">2018</p><p>20 July – 9 September</p></div><span class="dot" aria-hidden="true"></span><div class="about"><h2><a href="projects/gang-of-five-chancing-modern.html?v=2ac8b8e2">Gang of Five Chancing Modern</a></h2><p>An exhibition looking back on more than three decades of work by the five painters, co-presented with Art Vietnam (Hanoi).</p><p class="at">The Factory, Ho Chi Minh City</p></div><span class="tile"><img src="../assets/images/projects/gang-of-five-chancing-modern-01-t.webp" width="600" height="400" alt=""></span></li><li class="entry"><div class="when"><p class="y">2021</p><p>8 March – 10 May</p></div><span class="dot" aria-hidden="true"></span><div class="about"><h2><a href="projects/trans-southeast-asia-triennial.html?v=2ac8b8e2">Spirit of Friendship at the First Trans-Southeast Asia Triennial</a></h2><p>The project was presented in the exhibition ‘Repetition as a gesture towards deep listening’.</p><p class="at">Art Museum of Guangzhou Academy of Fine Arts, China</p></div><span class="tile"><img src="../assets/images/projects/trans-southeast-asia-triennial-01-t.webp" width="600" height="400" alt=""></span></li></ol>
 </main>
-<script src="../assets/search-en.js?v=71c49fb1" defer></script>
-<script src="../assets/app.js?v=71c49fb1" defer></script>
+<script src="../assets/search-en.js?v=2ac8b8e2" defer></script>
+<script src="../assets/app.js?v=2ac8b8e2" defer></script>
 </body>
 </html>
