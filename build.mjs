@@ -1,9 +1,9 @@
-// Builds the static site: node build.mjs  ->  site/
+// Builds the static site: node build.mjs  ->  docs/
 import fs from 'node:fs';
 import path from 'node:path';
 
 const root = import.meta.dirname;
-const out = path.join(root, 'site');
+const out = path.join(root, 'docs');
 const read = (p) => JSON.parse(fs.readFileSync(path.join(root, 'content', p), 'utf8'));
 const site = read('site.json');
 const timeline = read('timeline.json');
@@ -204,4 +204,4 @@ for (const lang of ['vi', 'en']) {
 }
 write('.nojekyll', '');
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${site.baseUrl}/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
-console.log(`Built ${urls.length} pages for ${pad(groups.length)} groups into site/`);
+console.log(`Built ${urls.length} pages for ${pad(groups.length)} groups into docs/`);
