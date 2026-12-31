@@ -106,9 +106,9 @@ img, svg { display: block; }
 
 /* Projects: a dated line down the page, each row opens its own page */
 /* --gap: the space between projects grows with the window, so that all of them still show at once */
-.projects { --gap: clamp(28px, (100vh - 650px) / 2, 96px); width: 100%; max-width: 980px; margin: 0 auto; padding: 0; list-style: none; }
+.projects { --gap: clamp(28px, (100vh - 770px) / 2, 96px); width: 100%; max-width: 1036px; margin: 0 auto; padding: 0; list-style: none; }
 .projects h2, .work h2, .work h3, .work .year { font-family: var(--display); font-weight: 900; letter-spacing: .05em; text-transform: uppercase; line-height: 1.2; margin: 0; }
-.entry { position: relative; display: grid; grid-template-columns: 120px 18px minmax(0, 1fr) 186px; gap: 0 26px; padding-bottom: var(--gap); }
+.entry { position: relative; display: grid; grid-template-columns: 120px 18px minmax(0, 1fr) 246px; gap: 0 26px; padding-bottom: var(--gap); }
 .entry::before { content: ''; position: absolute; top: 0; bottom: 0; left: 151px; width: 8px; background: radial-gradient(circle, var(--ink) 0 2.500px, transparent 3.100px) 0 0 / 8px 14px repeat-y; }
 .entry:first-child::before { top: 12px; }
 .entry:last-child { padding-bottom: 0; }
@@ -128,6 +128,7 @@ img, svg { display: block; }
 .tile { display: block; aspect-ratio: 3 / 2; overflow: hidden; background: var(--cream); }
 .tile img { width: 100%; height: 100%; object-fit: cover; }
 .entry .tile { align-self: start; }
+.entry .poster img { object-fit: contain; background: #fefefe; }
 .entry:hover .tile { outline: 3px solid var(--dot); }
 
 /* Project page */
@@ -368,8 +369,8 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   /* All the projects in one window */
   .list .top { padding-top: 24px; }
   .list main { padding-top: 20px; padding-bottom: 14px; }
-  .entry { grid-template-columns: 120px 18px minmax(0, 1fr) 150px; }
-  .projects { --gap: clamp(18px, (100vh - 510px) / 2, 96px); }
+  .entry { grid-template-columns: 120px 18px minmax(0, 1fr) 204px; }
+  .projects { --gap: clamp(18px, (100vh - 618px) / 2, 96px); }
   .entry .about p { line-height: 1.4; margin-top: 3px; }
 }
 
@@ -408,7 +409,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .sq-name small { display: block; font-size: 13px; color: var(--red); letter-spacing: .05em; }
   .map { display: none; }
   .views { padding-top: 22px; }
-  .entry { grid-template-columns: 16px minmax(0, 1fr) 92px; gap: 6px 14px; padding-bottom: 32px; }
+  .entry { grid-template-columns: 16px minmax(0, 1fr) 112px; gap: 6px 14px; padding-bottom: 32px; }
   .entry::before { left: 4px; }
   .when { grid-column: 2 / 4; grid-row: 1; text-align: left; display: flex; align-items: baseline; gap: 10px; }
   .when .y { font-size: 24px; }
@@ -484,7 +485,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Tìm nhóm hoặc nghệ sĩ" placeholder="Tìm nhóm hoặc nghệ sĩ" autocomplete="off" data-root="../" data-empty="Không tìm thấy nhóm nào.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/groups/xem.html?v=f35043bc" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/xem.html?v=f35043bc" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/groups/xem.html?v=22c8709c" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/xem.html?v=22c8709c" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
@@ -500,7 +501,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <div class="arrows"><button type="button" class="prev" aria-label="Trước"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="Tiếp"></button></div>
 </article>
 </main>
-<script src="../../assets/search-vi.js?v=f35043bc" defer></script>
-<script src="../../assets/app.js?v=f35043bc" defer></script>
+<script src="../../assets/search-vi.js?v=22c8709c" defer></script>
+<script src="../../assets/app.js?v=22c8709c" defer></script>
 </body>
 </html>
