@@ -9,12 +9,16 @@
   "vi": {
     "name": "Phụ Lục",
     "title": "Phụ Lục",
-    "location": "Hà Nội",
-    "established": "2010",
-    "disbanded": "",
-    "info": [
-      "Thành viên: Hoàng Minh Đức (đồng sáng lập), Nguyễn Văn Song, Nguyễn Huy An (đồng sáng lập), Nguyễn Dương Hải Đăng, Ngô Thành Bắc và Vũ Đức Toàn (đồng sáng lập)"
+    "location": [
+      "Hà Nội"
     ],
+    "established": "2010",
+    "credit": "",
+    "members": [
+      "Hoàng Minh Đức (đồng sáng lập), Nguyễn Văn Song, Nguyễn Huy An (đồng sáng lập), Nguyễn Dương Hải Đăng, Ngô Thành Bắc và Vũ Đức Toàn (đồng sáng lập)"
+    ],
+    "status": "",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -22,18 +26,21 @@
         ],
         "author": "Phụ Lục"
       }
-    ],
-    "credit": ""
+    ]
   },
   "en": {
     "name": "Phụ Lục",
     "title": "Phụ Lục",
-    "location": "Hanoi",
-    "established": "2010",
-    "disbanded": "",
-    "info": [
-      "Members: Hoàng Minh Đức (co-founder), Nguyễn Văn Song, Nguyễn Huy An (co-founder), Nguyễn Dương Hải Đăng, Ngô Thành Bắc and Vũ Đức Toàn (co-founder)"
+    "location": [
+      "Hanoi"
     ],
+    "established": "2010",
+    "credit": "",
+    "members": [
+      "Hoàng Minh Đức (co-founder), Nguyễn Văn Song, Nguyễn Huy An (co-founder), Nguyễn Dương Hải Đăng, Ngô Thành Bắc and Vũ Đức Toàn (co-founder)"
+    ],
+    "status": "",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -41,8 +48,7 @@
         ],
         "author": "Phụ Lục"
       }
-    ],
-    "credit": ""
+    ]
   },
   "images": [
     {

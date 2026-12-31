@@ -9,12 +9,16 @@
   "vi": {
     "name": "OM",
     "title": "OM",
-    "location": "Địa điểm đầu tiên tại 32 Hội Vũ (2007); sau đó chuyển tới 34 Giang Văn Minh - Đặng Thai Mai (2009); từ 2011 chuyển tới xưởng thuộc nhà máy than bên Sông Hồng, Gia Lâm, Hà Nội",
-    "established": "2007",
-    "disbanded": "",
-    "info": [
-      "Thành viên sáng lập bao gồm Nguyễn Xuân Hoàng và Nguyễn Hồng Phương; các thành viên khác bao gồm Nguyễn Đức Phương, Đỗ Thế Cường, Nguyễn Song, Trần Đức Đủ, Võ Ngọc Huế, Trần Đình Bình, Lê Nguyên Mạnh..."
+    "location": [
+      "Địa điểm đầu tiên tại 32 Hội Vũ (2007); sau đó chuyển tới 34 Giang Văn Minh - Đặng Thai Mai (2009); từ 2011 chuyển tới xưởng thuộc nhà máy than bên Sông Hồng, Gia Lâm, Hà Nội"
     ],
+    "established": "2007",
+    "credit": "Tất cả ảnh chụp được cung cấp bởi OM Studio.",
+    "members": [
+      "Nguyễn Xuân Hoàng và Nguyễn Hồng Phương (sáng lập); các thành viên khác bao gồm Nguyễn Đức Phương, Đỗ Thế Cường, Nguyễn Song, Trần Đức Đủ, Võ Ngọc Huế, Trần Đình Bình, Lê Nguyên Mạnh..."
+    ],
+    "status": "",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -22,18 +26,21 @@
         ],
         "author": "Nguyễn Xuân Hoàng"
       }
-    ],
-    "credit": "Tất cả ảnh chụp được cung cấp bởi OM Studio."
+    ]
   },
   "en": {
     "name": "OM",
     "title": "OM",
-    "location": "First location 32 Hoi Vu (2007); then relocated to 34 Giang Van Minh - Dang Thai Mai (2009). Since 2011 based at a carbon mill by the Red River, Gia Lam, Hanoi (2011)",
-    "established": "2007",
-    "disbanded": "",
-    "info": [
-      "Members: core members Nguyễn Xuân Hoàng and Nguyễn Hồng Phương; extended members Nguyễn Đức Phương, Đỗ Thế Cường, Nguyễn Song, Trần Đức Đủ, Võ Ngọc Huế, Trần Đình Bình, Lê Nguyên Mạnh amongst others"
+    "location": [
+      "First location 32 Hoi Vu (2007); then relocated to 34 Giang Van Minh - Dang Thai Mai (2009). Since 2011 based at a carbon mill by the Red River, Gia Lam, Hanoi (2011)"
     ],
+    "established": "2007",
+    "credit": "All photographs courtesy of OM Studio.",
+    "members": [
+      "Core members Nguyễn Xuân Hoàng and Nguyễn Hồng Phương; extended members Nguyễn Đức Phương, Đỗ Thế Cường, Nguyễn Song, Trần Đức Đủ, Võ Ngọc Huế, Trần Đình Bình, Lê Nguyên Mạnh amongst others"
+    ],
+    "status": "",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -41,8 +48,7 @@
         ],
         "author": "Nguyễn Xuân Hoàng"
       }
-    ],
-    "credit": "All photographs courtesy of OM Studio."
+    ]
   },
   "images": [
     {

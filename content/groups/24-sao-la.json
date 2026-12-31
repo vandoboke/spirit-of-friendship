@@ -9,12 +9,16 @@
   "vi": {
     "name": "Sao La",
     "title": "Sao La",
-    "location": "Ban đầu Sao La nằm trong khuôn viên của Bảo tàng Mỹ thuật TP. Hồ Chí Minh (2014); sau này chuyển về studio Nguyễn Công Trứ, Quận 1, TP. Hồ Chí Minh",
-    "established": "tháng Năm 2014",
-    "disbanded": "",
-    "info": [
-      "Thành viên chủ chốt giai đoạn đầu gồm Tùng Mai và Nguyễn Kim Tố Lan. Sau đó Sao La mở rộng và có thêm Nguyễn Đức Đạt, Đỗ Thanh Lãng, Đỗ Sỹ Tùng và các nghệ sĩ hỗ trợ khác như Đào Duy Tùng, Ngô Đình Bảo Châu, Trần Phương Thảo (Sunny)."
+    "location": [
+      "Ban đầu Sao La nằm trong khuôn viên của Bảo tàng Mỹ thuật TP. Hồ Chí Minh (2014); sau này chuyển về studio Nguyễn Công Trứ, Quận 1, TP. Hồ Chí Minh"
     ],
+    "established": "tháng Năm 2014",
+    "credit": "Toàn bộ hình ảnh được cung cấp bởi Sao La",
+    "members": [
+      "Chủ chốt giai đoạn đầu gồm Tùng Mai và Nguyễn Kim Tố Lan. Sau đó Sao La mở rộng và có thêm Nguyễn Đức Đạt, Đỗ Thanh Lãng, Đỗ Sỹ Tùng và các nghệ sĩ hỗ trợ khác như Đào Duy Tùng, Ngô Đình Bảo Châu, Trần Phương Thảo (Sunny)."
+    ],
+    "status": "",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -22,18 +26,21 @@
         ],
         "author": "Nguyễn Kim Tố Lan"
       }
-    ],
-    "credit": "Toàn bộ hình ảnh được cung cấp bởi Sao La"
+    ]
   },
   "en": {
     "name": "Sao La",
     "title": "Sao La",
-    "location": "First location at the Ho Chi Minh City Fine Arts Museum (2014), relocated in 2017 to a studio on Nguyen Cong Tru street, District 1, Ho Chi Minh City",
-    "established": "May 2014",
-    "disbanded": "",
-    "info": [
-      "Members: Tùng Mai and Nguyễn Kim Tố Lan as original core members; the group then extended to include Nguyễn Đức Đạt, Đỗ Thanh Lãng, Đỗ Sỹ Tùng, Đào Duy Tùng, Ngô Đình Bảo Châu, Trần Phương Thảo (Sunny)."
+    "location": [
+      "First location at the Ho Chi Minh City Fine Arts Museum (2014), relocated in 2017 to a studio on Nguyen Cong Tru street, District 1, Ho Chi Minh City"
     ],
+    "established": "May 2014",
+    "credit": "All photo courtesy of Sao La",
+    "members": [
+      "Tùng Mai and Nguyễn Kim Tố Lan as original core members; the group then extended to include Nguyễn Đức Đạt, Đỗ Thanh Lãng, Đỗ Sỹ Tùng, Đào Duy Tùng, Ngô Đình Bảo Châu, Trần Phương Thảo (Sunny)."
+    ],
+    "status": "",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -41,8 +48,7 @@
         ],
         "author": "Nguyễn Kim Tố Lan"
       }
-    ],
-    "credit": "All photo courtesy of Sao La"
+    ]
   },
   "images": [
     {

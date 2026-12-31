@@ -9,12 +9,16 @@
   "vi": {
     "name": "Wonderful District",
     "title": "Wonderful District",
-    "location": "TP. Hồ Chí Minh",
-    "established": "2006",
-    "disbanded": "2011",
-    "info": [
-      "Thành viên: Sandrine Llouquet và Bertrand Peret"
+    "location": [
+      "TP. Hồ Chí Minh"
     ],
+    "established": "2006",
+    "credit": "",
+    "members": [
+      "Sandrine Llouquet và Bertrand Peret"
+    ],
+    "status": "Ngưng hoạt động 2011",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -22,18 +26,21 @@
         ],
         "author": "Sandrine Llouquet"
       }
-    ],
-    "credit": ""
+    ]
   },
   "en": {
     "name": "Wonderful District",
     "title": "Wonderful District",
-    "location": "Ho Chi Minh City",
-    "established": "2006",
-    "disbanded": "2011",
-    "info": [
-      "Members: Sandrine Llouquet and Bertrand Peret"
+    "location": [
+      "Ho Chi Minh City"
     ],
+    "established": "2006",
+    "credit": "",
+    "members": [
+      "Sandrine Llouquet and Bertrand Peret"
+    ],
+    "status": "Disbanded 2011",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -41,8 +48,7 @@
         ],
         "author": "Sandrine Llouquet"
       }
-    ],
-    "credit": ""
+    ]
   },
   "images": [
     {

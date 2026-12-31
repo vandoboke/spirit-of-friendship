@@ -9,12 +9,16 @@
   "vi": {
     "name": "Art Labor",
     "title": "Art Labor",
-    "location": "TP. Hồ Chí Minh",
-    "established": "2012",
-    "disbanded": "",
-    "info": [
-      "Thành viên: Trương Công Tùng, Phan Thảo Nguyên, Arlette Quỳnh-Anh Trần"
+    "location": [
+      "TP. Hồ Chí Minh"
     ],
+    "established": "2012",
+    "credit": "",
+    "members": [
+      "Trương Công Tùng, Phan Thảo Nguyên, Arlette Quỳnh-Anh Trần"
+    ],
+    "status": "",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -22,18 +26,21 @@
         ],
         "author": "Art Labor"
       }
-    ],
-    "credit": ""
+    ]
   },
   "en": {
     "name": "Art Labor",
     "title": "Art Labor",
-    "location": "Ho Chi Minh City",
-    "established": "2012",
-    "disbanded": "",
-    "info": [
-      "Members: Trương Công Tùng, Phan Thảo Nguyên, Arlette Quỳnh-Anh Trần"
+    "location": [
+      "Ho Chi Minh City"
     ],
+    "established": "2012",
+    "credit": "",
+    "members": [
+      "Trương Công Tùng, Phan Thảo Nguyên, Arlette Quỳnh-Anh Trần"
+    ],
+    "status": "",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -41,8 +48,7 @@
         ],
         "author": "Art Labor"
       }
-    ],
-    "credit": ""
+    ]
   },
   "images": [
     {

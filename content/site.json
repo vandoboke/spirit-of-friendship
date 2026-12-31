@@ -20,8 +20,10 @@
       "hcmc": "TP. Hồ Chí Minh"
     },
     "labels": {
-      "established": "Thành lập",
-      "disbanded": "Ngưng hoạt động",
+      "location": "Địa điểm",
+      "established": "Năm thành lập",
+      "members": "Thành viên",
+      "status": "Trạng thái",
       "search": "Tìm nhóm hoặc nghệ sĩ",
       "noResults": "Không tìm thấy nhóm nào.",
       "close": "Đóng, về danh sách nhóm",
@@ -314,8 +316,10 @@
       "hcmc": "Ho Chi Minh City"
     },
     "labels": {
-      "established": "Established",
-      "disbanded": "Disbanded",
+      "location": "Location",
+      "established": "Year founded",
+      "members": "Members",
+      "status": "Status",
       "search": "Search groups or artists",
       "noResults": "No groups found.",
       "close": "Close, back to all groups",

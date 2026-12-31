@@ -114,11 +114,6 @@ const caption = (text) => {
   const m = text.match(/^(.*?)\s*(\((?:Photo|Photograph|Ảnh)[^()]*\))\s*$/s);
   return m ? `${esc(m[1])}<br>${esc(m[2])}` : esc(text);
 };
-const labelled = (s) => {
-  const m = s.match(/^((?:Core members|Members|Thành viên(?: chính)?|Các thành viên|North|South|Phía Bắc|Phía Nam)):\s*(.*)$/s);
-  return m ? `<p><b>${m[1]}:</b> ${esc(m[2])}</p>` : `<p>${esc(s)}</p>`;
-};
-
 // The file a group page opens with, named on its thumbnail so that app.js can load it ahead
 const big = (im) => `${im.file}${im.width > 1200 ? '-m' : ''}.webp`;
 
@@ -132,8 +127,8 @@ function group(g, i, lang) {
 <p class="side" aria-hidden="true">${esc(d.name)}</p>
 <div class="slide first">${fig(g.images[0], 0, true)}
 <div class="text" tabindex="0"><h1>${esc(d.title)}</h1>
-<div class="facts">${d.location ? `<p>${esc(d.location)}</p>` : ''}<p>${L.established} ${esc(d.established)}</p>${d.disbanded ? `<p>${L.disbanded} ${esc(d.disbanded)}</p>` : ''}</div>
-<div class="info">${d.info.map(labelled).join('')}</div>
+<dl class="facts">${[['location', d.location], ['established', [d.established]], ['members', d.members], ['status', d.status ? [d.status] : []]].filter(([, v]) => v.length).map(([k, v]) => `<div><dt>${L[k]}:</dt> ${v.map((x) => `<dd>${esc(x)}</dd>`).join(' ')}</div>`).join('')}</dl>
+${d.notes.length ? `<div class="info">${d.notes.map((n) => `<p>${esc(n)}</p>`).join('')}</div>` : ''}
 ${quotes}</div></div>
 ${g.images.slice(1).map((im, n) => `<div class="slide photo">${fig(im, n + 1)}</div>`).join('\n')}
 <div class="arrows"><button type="button" class="prev" aria-label="${L.prev}"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="${L.next}"></button></div>
@@ -316,7 +311,7 @@ for (const lang of ['vi', 'en']) {
   urls.push(`${lang}/`, ...['about', 'projects', 'resource', 'timeline'].map((p) => `${lang}/${p}.html`), ...site[lang].projects.map((p) => `${lang}/projects/${p.slug}.html`), ...groups.map((g) => `${lang}/groups/${g.slug}.html`));
   const index = groups.map((g) => ({
     n: g[lang].name, u: `groups/${g.slug}.html`, i: `${g.year}, ${g.cities.map((c) => site[lang].cities[c]).join(' + ')}`,
-    k: [g.vi.name, g.en.name, g.vi.title, g.vi.location, ...g.vi.info, ...g.en.info, ...g[lang].quotes.map((q) => q.author), ...(g.cities.includes('hcmc') ? ['Thành phố Hồ Chí Minh, TP. HCM, TPHCM, HCMC, Ho Chi Minh City'] : [])].join(' '),
+    k: [g.vi.name, g.en.name, g.vi.title, ...g.vi.location, ...g.vi.members, ...g.vi.notes, ...g.en.members, ...g.en.notes, ...g[lang].quotes.map((q) => q.author), ...(g.cities.includes('hcmc') ? ['Thành phố Hồ Chí Minh, TP. HCM, TPHCM, HCMC, Ho Chi Minh City'] : [])].join(' '),
   }));
   write(`assets/search-${lang}.js`, `window.SOF_INDEX=${JSON.stringify(index)};\n`);
 }

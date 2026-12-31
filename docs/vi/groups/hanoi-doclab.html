@@ -242,6 +242,11 @@ a.lead { display: block; }
 figure { margin: 0; }
 figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 .text h1 { color: var(--red); font-size: 32px; margin-bottom: 16px; }
+.facts { margin: 0; }
+.facts div + div { margin-top: .35em; }
+.facts dt { display: inline; font-weight: 600; }
+.facts dd { display: inline; margin: 0; }
+.facts dd + dd { display: block; margin-top: .35em; }
 .info { margin-top: 1em; }
 .info p + p { margin-top: .5em; }
 .text blockquote { margin: 1.6em 0 0; }
@@ -432,7 +437,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Tìm nhóm hoặc nghệ sĩ" placeholder="Tìm nhóm hoặc nghệ sĩ" autocomplete="off" data-root="../" data-empty="Không tìm thấy nhóm nào.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/groups/hanoi-doclab.html?v=47173e36" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/hanoi-doclab.html?v=47173e36" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/groups/hanoi-doclab.html?v=61e55c2a" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/hanoi-doclab.html?v=61e55c2a" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
@@ -441,14 +446,14 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <p class="side" aria-hidden="true">Hanoi Doclab</p>
 <div class="slide first"><figure><div class="hold" style="--ratio: 1.4967"><div class="frame"><img src="../../assets/images/16-1.webp" srcset="../../assets/images/16-1-m.webp 1200w, ../../assets/images/16-1.webp 1600w" sizes="(min-width: 900px) 38vw, 90vw" width="1600" height="1069" alt="Hanoi Doclab, ảnh 1" fetchpriority="high"></div></div><figcaption>‘Lao động trong một cú máy’. Workshop, chiếu phim, và thảo luận với nhà làm phim người Đức Harun Farocki. Hanoi Doclab, 2013<br>(Ảnh chụp cung cấp bởi Hanoi Doclab)</figcaption></figure>
 <div class="text" tabindex="0"><h1>Hanoi Doclab</h1>
-<div class="facts"><p>Nằm trong khuôn viên Viện Goethe, phố Nguyễn Thái Học, Hà Nội</p><p>Thành lập 2009</p></div>
-<div class="info"><p><b>Thành viên:</b> Nguyễn Trinh Thi, Bill Nguyễn và Đỗ Tường Linh là những thành viên chính thức đầu tiên; sau đó số lượng này tăng dần sau những đợt workshop tổ chức bởi Hanoi Doclab. Năm nay, Hanoi Doclab bao gồm 12 thành viên chính, mỗi người vận hành một khía cạnh của nhóm</p></div>
+<dl class="facts"><div><dt>Địa điểm:</dt> <dd>Nằm trong khuôn viên Viện Goethe, phố Nguyễn Thái Học, Hà Nội</dd></div><div><dt>Năm thành lập:</dt> <dd>2009</dd></div><div><dt>Thành viên:</dt> <dd>Nguyễn Trinh Thi, Bill Nguyễn và Đỗ Tường Linh là những thành viên chính thức đầu tiên; sau đó số lượng này tăng dần sau những đợt workshop tổ chức bởi Hanoi Doclab. Năm nay, Hanoi Doclab bao gồm 12 thành viên chính, mỗi người vận hành một khía cạnh của nhóm</dd></div></dl>
+
 <blockquote><p>‘Tôi sáng lập Hanoi Doclab vào năm 2009 với sự hỗ trợ hào phóng của viện Goethe. Lúc đó, tôi nhận thấy rằng ở Hà Nội rất thiếu những cộng đồng nghệ sĩ và nhà làm phim độc lập, cũng như các không gian thảo luận và hỗ trợ cho việc tư duy phản biện và thử nghiệm nghệ thuật. Tôi còn nhớ trong bốn năm đầu tiên (2009-2012) khi tôi tự đứng ra tổ chức và giảng dạy các buổi workshop căn bản thường niên về làm phim tài liệu, chúng tôi đã định ra một quy trình tuyển chọn rất gắt gao cho các học viên tham gia. Chúng tôi chỉ có thể nhận 12 học sinh từ tổng số 150 đơn ứng tuyển cho một workshop kéo dài ba tháng. Điều đó cho thấy các bạn trẻ đang rất khao khát kiến thức mới và tìm hiểu những ngôn ngữ mới để thể hiện bản thân. Tôi luôn cảm thấy vô cùng phấn chấn khi nhìn vào một căn phòng đầy ắp những gương mặt trẻ tuổi, tuy còn ít trải nghiệm với phim tài liệu, nhưng đã ngồi lại rất lâu sau khi một buổi chiếu kết thúc để viết những bài luận về các bộ phim họ vừa mới xem, bao gồm cả những tác phẩm như ‘La Jetee’ của Chris Marker hay ‘S21’ của Rithy Panh.’</p><footer>Nguyễn Trinh Thi</footer></blockquote></div></div>
 <div class="slide photo"><figure><div class="hold" style="--ratio: 1.5000"><div class="frame"><img src="../../assets/images/16-2.webp" width="960" height="640" alt="Hanoi Doclab, ảnh 2" loading="lazy"></div></div><figcaption>‘Hà Nội Những thanh âm ta thấy’ (kết quả của workshop phim Super-8 với các nhạc sĩ địa phương), chương trình sắp đặt và trình diễn nhạc sống với phim được chiếu từ máy chiếu dành cho phim Super-8. Đây là một dự án cộng tác với Echo Park Film Center, Los Angeles. Hanoi Doclab, 2012<br>(Ảnh chụp cung cấp bởi Hanoi Doclab)</figcaption></figure></div>
 <div class="arrows"><button type="button" class="prev" aria-label="Trước"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="Tiếp"></button></div>
 </article>
 </main>
-<script src="../../assets/search-vi.js?v=47173e36" defer></script>
-<script src="../../assets/app.js?v=47173e36" defer></script>
+<script src="../../assets/search-vi.js?v=61e55c2a" defer></script>
+<script src="../../assets/app.js?v=61e55c2a" defer></script>
 </body>
 </html>

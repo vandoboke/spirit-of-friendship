@@ -9,12 +9,16 @@
   "vi": {
     "name": "HanoiLink",
     "title": "HanoiLink",
-    "location": "Hà Nội",
-    "established": "2006",
-    "disbanded": "",
-    "info": [
-      "Thành viên: Hoa Nguyễn, Nguyễn Hoài Văn, Nguyễn Trần Nam, Trương Thiện và Nguyễn Ban Ga là những thành viên sáng lập. Ngoài ra, lúc đầu nhóm còn 7 thành viên nữa"
+    "location": [
+      "Hà Nội"
     ],
+    "established": "2006",
+    "credit": "",
+    "members": [
+      "Hoa Nguyễn, Nguyễn Hoài Văn, Nguyễn Trần Nam, Trương Thiện và Nguyễn Ban Ga là những thành viên sáng lập. Ngoài ra, lúc đầu nhóm còn 7 thành viên nữa"
+    ],
+    "status": "",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -22,18 +26,21 @@
         ],
         "author": "Hoa Nguyễn"
       }
-    ],
-    "credit": ""
+    ]
   },
   "en": {
     "name": "HanoiLink",
     "title": "HanoiLink",
-    "location": "Hanoi",
-    "established": "2006",
-    "disbanded": "",
-    "info": [
-      "Members: Hoa Nguyễn, Nguyễn Hoài Văn, Nguyễn Trần Nam, Trương Thiện and Nguyễn Ban Ga as core members. Originally there were 7 extra members"
+    "location": [
+      "Hanoi"
     ],
+    "established": "2006",
+    "credit": "",
+    "members": [
+      "Hoa Nguyễn, Nguyễn Hoài Văn, Nguyễn Trần Nam, Trương Thiện and Nguyễn Ban Ga as core members. Originally there were 7 extra members"
+    ],
+    "status": "",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -41,8 +48,7 @@
         ],
         "author": "Hoa Nguyễn"
       }
-    ],
-    "credit": ""
+    ]
   },
   "images": [
     {

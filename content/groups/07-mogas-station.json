@@ -9,12 +9,16 @@
   "vi": {
     "name": "Mogas Station",
     "title": "Mogas Station",
-    "location": "TP. Hồ Chí Minh",
-    "established": "2005",
-    "disbanded": "2008",
-    "info": [
-      "Các thành viên: các nghệ sĩ Sandrine Llouquet và Bertrand Peret, Richard Streitmatter-Trần, Hoàng Dương Cầm, Vũ Liên Phương, nhiếp ảnh gia Gulschan Gothel và kiến trúc sư Tâm Phi Võ."
+    "location": [
+      "TP. Hồ Chí Minh"
     ],
+    "established": "2005",
+    "credit": "Ảnh do Richard Streitmatter-Trần cung cấp.",
+    "members": [
+      "Các nghệ sĩ Sandrine Llouquet và Bertrand Peret, Richard Streitmatter-Trần, Hoàng Dương Cầm, Vũ Liên Phương, nhiếp ảnh gia Gulschan Gothel và kiến trúc sư Tâm Phi Võ."
+    ],
+    "status": "Ngưng hoạt động 2008",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -22,18 +26,21 @@
         ],
         "author": "Richard Streitmatter-Trần"
       }
-    ],
-    "credit": "Ảnh do Richard Streitmatter-Trần cung cấp."
+    ]
   },
   "en": {
     "name": "Mogas Station",
     "title": "Mogas Station",
-    "location": "Ho Chi Minh City",
-    "established": "2005",
-    "disbanded": "2008",
-    "info": [
-      "Members: artists Sandrine Llouquet and Bertrand Peret, Richard Streitmatter-Trần, Hoàng Dương Cầm, Vũ Liên Phương, photographer Gulschan Gothel and architect Tâm Phi Võ."
+    "location": [
+      "Ho Chi Minh City"
     ],
+    "established": "2005",
+    "credit": "All photos provided by Richard Streitmatter-Trần.",
+    "members": [
+      "Artists Sandrine Llouquet and Bertrand Peret, Richard Streitmatter-Trần, Hoàng Dương Cầm, Vũ Liên Phương, photographer Gulschan Gothel and architect Tâm Phi Võ."
+    ],
+    "status": "Disbanded 2008",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -41,8 +48,7 @@
         ],
         "author": "Richard Streitmatter-Trần"
       }
-    ],
-    "credit": "All photos provided by Richard Streitmatter-Trần."
+    ]
   },
   "images": [
     {

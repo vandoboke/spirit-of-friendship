@@ -9,12 +9,16 @@
   "vi": {
     "name": "New Space Arts Foundation",
     "title": "New Space Arts Foundation",
-    "location": "Thành phố Huế",
-    "established": "2008",
-    "disbanded": "",
-    "info": [
-      "Thành viên: Lê Ngọc Thanh và Lê Đức Hải"
+    "location": [
+      "Thành phố Huế"
     ],
+    "established": "2008",
+    "credit": "",
+    "members": [
+      "Lê Ngọc Thanh và Lê Đức Hải"
+    ],
+    "status": "",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -22,18 +26,21 @@
         ],
         "author": "Lê Ngọc Thanh và Lê Đức Hải"
       }
-    ],
-    "credit": ""
+    ]
   },
   "en": {
     "name": "New Space Arts Foundation",
     "title": "New Space Arts Foundation",
-    "location": "Hue City",
-    "established": "2008",
-    "disbanded": "",
-    "info": [
-      "Members: Lê Ngọc Thanh and Lê Đức Hải"
+    "location": [
+      "Hue City"
     ],
+    "established": "2008",
+    "credit": "",
+    "members": [
+      "Lê Ngọc Thanh and Lê Đức Hải"
+    ],
+    "status": "",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -41,8 +48,7 @@
         ],
         "author": "Lê Ngọc Thanh and Lê Đức Hải"
       }
-    ],
-    "credit": ""
+    ]
   },
   "images": [
     {

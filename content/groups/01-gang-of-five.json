@@ -9,12 +9,16 @@
   "vi": {
     "name": "Gang of Five",
     "title": "Gang of Five",
-    "location": "Hà Nội",
-    "established": "1983",
-    "disbanded": "1997",
-    "info": [
-      "Thành viên: Hồng Việt Dũng, Phạm Quang Vinh, Đặng Xuân Hoà, Hà Trí Hiếu, Trần Lương"
+    "location": [
+      "Hà Nội"
     ],
+    "established": "1983",
+    "credit": "",
+    "members": [
+      "Hồng Việt Dũng, Phạm Quang Vinh, Đặng Xuân Hoà, Hà Trí Hiếu, Trần Lương"
+    ],
+    "status": "Ngưng hoạt động 1997",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -22,18 +26,21 @@
         ],
         "author": "Trần Lương"
       }
-    ],
-    "credit": ""
+    ]
   },
   "en": {
     "name": "Gang of Five",
     "title": "Gang of Five",
-    "location": "Hanoi",
-    "established": "1983",
-    "disbanded": "1997",
-    "info": [
-      "Members: Hồng Việt Dũng, Phạm Quang Vinh, Đặng Xuân Hoà, Hà Trí Hiếu, Trần Lương"
+    "location": [
+      "Hanoi"
     ],
+    "established": "1983",
+    "credit": "",
+    "members": [
+      "Hồng Việt Dũng, Phạm Quang Vinh, Đặng Xuân Hoà, Hà Trí Hiếu, Trần Lương"
+    ],
+    "status": "Disbanded 1997",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -41,8 +48,7 @@
         ],
         "author": "Trần Lương"
       }
-    ],
-    "credit": ""
+    ]
   },
   "images": [
     {

@@ -9,12 +9,16 @@
   "vi": {
     "name": "Then Group",
     "title": "Then Group",
-    "location": "Thành phố Huế",
-    "established": "2012",
-    "disbanded": "",
-    "info": [
-      "Thành viên: Nguyễn Văn Duy, Nguyễn Văn Hè, Nguyễn Thị Hà My, Nguyễn Hoàng Việt, Nguyễn Văn An, Nguyễn Hóa, Lê Thanh, Hồng Thiện Quốc, Trương Thế Linh, Hoàng Ngọc Tú, Phạm Anh, Vũ Duy Tâm, Trần Ngọc Bảy, Chung Tử Dạ, Ana Fortuna, Tôn Thất Minh Nhật, Trần Hữu Nhật, Trần Tuấn"
+    "location": [
+      "Thành phố Huế"
     ],
+    "established": "2012",
+    "credit": "Ảnh do nghệ sĩ Trần Tuấn - Then café cung cấp.",
+    "members": [
+      "Nguyễn Văn Duy, Nguyễn Văn Hè, Nguyễn Thị Hà My, Nguyễn Hoàng Việt, Nguyễn Văn An, Nguyễn Hóa, Lê Thanh, Hồng Thiện Quốc, Trương Thế Linh, Hoàng Ngọc Tú, Phạm Anh, Vũ Duy Tâm, Trần Ngọc Bảy, Chung Tử Dạ, Ana Fortuna, Tôn Thất Minh Nhật, Trần Hữu Nhật, Trần Tuấn"
+    ],
+    "status": "",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -22,18 +26,21 @@
         ],
         "author": "Trần Tuấn"
       }
-    ],
-    "credit": "Ảnh do nghệ sĩ Trần Tuấn - Then café cung cấp."
+    ]
   },
   "en": {
     "name": "Then Group",
     "title": "Then Group",
-    "location": "Hue City",
-    "established": "2012",
-    "disbanded": "",
-    "info": [
-      "Members: Nguyễn Văn Duy, Nguyễn Văn Hè, Nguyễn Thị Hà My, Nguyễn Hoàng Việt, Nguyễn Văn An, Nguyễn Hóa, Lê Thanh, Hồng Thiện Quốc, Trương Thế Linh, Hoàng Ngọc Tú, Phạm Anh, Vũ Duy Tâm, Trần Ngọc Bảy, Chung Tử Dạ, Ana Fortuna, Tôn Thất Minh Nhật, Trần Hữu Nhật, Trần Tuấn"
+    "location": [
+      "Hue City"
     ],
+    "established": "2012",
+    "credit": "Photo courtesy of artist Trần Tuấn - Then café.",
+    "members": [
+      "Nguyễn Văn Duy, Nguyễn Văn Hè, Nguyễn Thị Hà My, Nguyễn Hoàng Việt, Nguyễn Văn An, Nguyễn Hóa, Lê Thanh, Hồng Thiện Quốc, Trương Thế Linh, Hoàng Ngọc Tú, Phạm Anh, Vũ Duy Tâm, Trần Ngọc Bảy, Chung Tử Dạ, Ana Fortuna, Tôn Thất Minh Nhật, Trần Hữu Nhật, Trần Tuấn"
+    ],
+    "status": "",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -41,8 +48,7 @@
         ],
         "author": "Trần Tuấn"
       }
-    ],
-    "credit": "Photo courtesy of artist Trần Tuấn - Then café."
+    ]
   },
   "images": [
     {

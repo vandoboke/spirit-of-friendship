@@ -9,12 +9,16 @@
   "vi": {
     "name": "Vô cực",
     "title": "Vô cực",
-    "location": "Thành phố Huế",
-    "established": "2005",
-    "disbanded": "2008",
-    "info": [
-      "Thành viên: thời gian đầu gồm Trương Thiện, Phan Hải Bằng, Phan Lê Chung, Nguyễn Văn Hè, Võ Đắc Nhân, Lê Văn Sơn; sau đó thêm Lê Nam Trân, Nguyễn Đăng Lướng, Lê Như Hiếu, Tuyến, Lê Thị Thanh Trúc, Trần Thế Vĩnh, Lê Việt Trung, Lê Thị Minh Nguyệt, Nguyễn Thanh Mai, Nguyễn Hóa, Trần Tuấn, Ngô Thùy Duyên…"
+    "location": [
+      "Thành phố Huế"
     ],
+    "established": "2005",
+    "credit": "",
+    "members": [
+      "Thời gian đầu gồm Trương Thiện, Phan Hải Bằng, Phan Lê Chung, Nguyễn Văn Hè, Võ Đắc Nhân, Lê Văn Sơn; sau đó thêm Lê Nam Trân, Nguyễn Đăng Lướng, Lê Như Hiếu, Tuyến, Lê Thị Thanh Trúc, Trần Thế Vĩnh, Lê Việt Trung, Lê Thị Minh Nguyệt, Nguyễn Thanh Mai, Nguyễn Hóa, Trần Tuấn, Ngô Thùy Duyên…"
+    ],
+    "status": "Ngưng hoạt động 2008",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -22,18 +26,21 @@
         ],
         "author": "Trương Thiện"
       }
-    ],
-    "credit": ""
+    ]
   },
   "en": {
     "name": "Infinity",
     "title": "Infinity",
-    "location": "Hue City",
-    "established": "2005",
-    "disbanded": "2008",
-    "info": [
-      "Members: Initially Trương Thiện, Phan Hải Bằng, Phan Lê Chung, Nguyễn Văn Hè, Võ Đắc Nhân, Lê Văn Sơn; eventually also including Lê Nam Trân, Nguyễn Đăng Lướng, Lê Như Hiếu, Tuyến, Lê Thị Thanh Trúc, Trần Thế Vĩnh, Lê Việt Trung, Lê Thị Minh Nguyệt, Nguyễn Thanh Mai, Nguyễn Hóa, Trần Tuấn, Ngô Thùy Duyên…"
+    "location": [
+      "Hue City"
     ],
+    "established": "2005",
+    "credit": "",
+    "members": [
+      "Initially Trương Thiện, Phan Hải Bằng, Phan Lê Chung, Nguyễn Văn Hè, Võ Đắc Nhân, Lê Văn Sơn; eventually also including Lê Nam Trân, Nguyễn Đăng Lướng, Lê Như Hiếu, Tuyến, Lê Thị Thanh Trúc, Trần Thế Vĩnh, Lê Việt Trung, Lê Thị Minh Nguyệt, Nguyễn Thanh Mai, Nguyễn Hóa, Trần Tuấn, Ngô Thùy Duyên…"
+    ],
+    "status": "Disbanded 2008",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -41,8 +48,7 @@
         ],
         "author": "Trương Thiện"
       }
-    ],
-    "credit": ""
+    ]
   },
   "images": [
     {

@@ -9,12 +9,16 @@
   "vi": {
     "name": "Salon Natasha",
     "title": "Salon Natasha",
-    "location": "30 Phố Hàng Bông, Hà Nội",
-    "established": "1990",
-    "disbanded": "2005",
-    "info": [
-      "Thành viên: Vũ Dân Tân, Natalia Kraevskaia, Đỗ Phấn, Trần Thiều Quang, Mai Chí Thanh, Eric Leroux, Bùi Việt Dũng"
+    "location": [
+      "30 Phố Hàng Bông, Hà Nội"
     ],
+    "established": "1990",
+    "credit": "",
+    "members": [
+      "Vũ Dân Tân, Natalia Kraevskaia, Đỗ Phấn, Trần Thiều Quang, Mai Chí Thanh, Eric Leroux, Bùi Việt Dũng"
+    ],
+    "status": "Ngưng hoạt động 2005",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -22,18 +26,21 @@
         ],
         "author": "Natasha Kraevskaia"
       }
-    ],
-    "credit": ""
+    ]
   },
   "en": {
     "name": "Salon Natasha",
     "title": "Salon Natasha",
-    "location": "30 Hang Bong street, Hanoi",
-    "established": "1990",
-    "disbanded": "2005",
-    "info": [
-      "Members: Vũ Dân Tân, Natalia Kraevskaia, Đỗ Phấn, Trần Thiều Quang, Mai Chí Thanh, Eric Leroux, Bùi Việt Dũng"
+    "location": [
+      "30 Hang Bong street, Hanoi"
     ],
+    "established": "1990",
+    "credit": "",
+    "members": [
+      "Vũ Dân Tân, Natalia Kraevskaia, Đỗ Phấn, Trần Thiều Quang, Mai Chí Thanh, Eric Leroux, Bùi Việt Dũng"
+    ],
+    "status": "Disbanded 2005",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -41,8 +48,7 @@
         ],
         "author": "Natasha Kraevskaia"
       }
-    ],
-    "credit": ""
+    ]
   },
   "images": [
     {

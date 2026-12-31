@@ -9,12 +9,16 @@
   "vi": {
     "name": "Hanoi Triad",
     "title": "Hanoi Triad",
-    "location": "Căn hộ kiểu Liên Xô của Nguyễn Quang Huy, phố Hàng Chuối, Hà Nội",
-    "established": "1993",
-    "disbanded": "",
-    "info": [
-      "Thành viên: Nguyễn Minh Thành, Nguyễn Quang Huy, Nguyễn Văn Cường"
+    "location": [
+      "Căn hộ kiểu Liên Xô của Nguyễn Quang Huy, phố Hàng Chuối, Hà Nội"
     ],
+    "established": "1993",
+    "credit": "",
+    "members": [
+      "Nguyễn Minh Thành, Nguyễn Quang Huy, Nguyễn Văn Cường"
+    ],
+    "status": "",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -22,18 +26,21 @@
         ],
         "author": "Nguyễn Minh Thành"
       }
-    ],
-    "credit": ""
+    ]
   },
   "en": {
     "name": "Hanoi Triad",
     "title": "Hanoi Triad",
-    "location": "Nguyễn Quang Huy’s Soviet styled apartment, Hang Chuoi street, Hanoi",
-    "established": "1993",
-    "disbanded": "",
-    "info": [
-      "Members: Nguyễn Minh Thành, Nguyễn Quang Huy, Nguyễn Văn Cường"
+    "location": [
+      "Nguyễn Quang Huy’s Soviet styled apartment, Hang Chuoi street, Hanoi"
     ],
+    "established": "1993",
+    "credit": "",
+    "members": [
+      "Nguyễn Minh Thành, Nguyễn Quang Huy, Nguyễn Văn Cường"
+    ],
+    "status": "",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -41,8 +48,7 @@
         ],
         "author": "Nguyễn Minh Thành"
       }
-    ],
-    "credit": ""
+    ]
   },
   "images": [
     {

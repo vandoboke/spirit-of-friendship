@@ -9,12 +9,16 @@
   "vi": {
     "name": "Zenei Gang of Five",
     "title": "Zenei Gang of Five",
-    "location": "Studio của Lê Quốc Việt, bên sông Đuống, Hà Nội",
-    "established": "2006",
-    "disbanded": "2010",
-    "info": [
-      "Thành viên: Trần Trọng Dương, Nguyễn Đức Dũng, Nguyễn Quang Thắng, Phạm Văn Tuấn, Lê Quốc Việt"
+    "location": [
+      "Studio của Lê Quốc Việt, bên sông Đuống, Hà Nội"
     ],
+    "established": "2006",
+    "credit": "",
+    "members": [
+      "Trần Trọng Dương, Nguyễn Đức Dũng, Nguyễn Quang Thắng, Phạm Văn Tuấn, Lê Quốc Việt"
+    ],
+    "status": "Ngưng hoạt động 2010",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -28,18 +32,21 @@
         ],
         "author": "Trang Vũ (bạn thân và cộng sự)"
       }
-    ],
-    "credit": ""
+    ]
   },
   "en": {
     "name": "Zenei Gang of Five",
     "title": "Zenei Gang of Five",
-    "location": "Lê Quốc Việt’s house/studio beside Duong River, Hanoi",
-    "established": "2006",
-    "disbanded": "2010",
-    "info": [
-      "Members: Trần Trọng Dương, Nguyễn Đức Dũng, Nguyễn Quang Thắng, Phạm Văn Tuấn, Lê Quốc Việt"
+    "location": [
+      "Lê Quốc Việt’s house/studio beside Duong River, Hanoi"
     ],
+    "established": "2006",
+    "credit": "",
+    "members": [
+      "Trần Trọng Dương, Nguyễn Đức Dũng, Nguyễn Quang Thắng, Phạm Văn Tuấn, Lê Quốc Việt"
+    ],
+    "status": "Disbanded 2010",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -53,8 +60,7 @@
         ],
         "author": "Trang Vũ (close friend and collaborator)"
       }
-    ],
-    "credit": ""
+    ]
   },
   "images": [
     {

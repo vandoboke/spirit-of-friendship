@@ -242,6 +242,11 @@ a.lead { display: block; }
 figure { margin: 0; }
 figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 .text h1 { color: var(--red); font-size: 32px; margin-bottom: 16px; }
+.facts { margin: 0; }
+.facts div + div { margin-top: .35em; }
+.facts dt { display: inline; font-weight: 600; }
+.facts dd { display: inline; margin: 0; }
+.facts dd + dd { display: block; margin-top: .35em; }
 .info { margin-top: 1em; }
 .info p + p { margin-top: .5em; }
 .text blockquote { margin: 1.6em 0 0; }
@@ -432,7 +437,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Tìm nhóm hoặc nghệ sĩ" placeholder="Tìm nhóm hoặc nghệ sĩ" autocomplete="off" data-root="../" data-empty="Không tìm thấy nhóm nào.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/groups/xem.html?v=47173e36" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/xem.html?v=47173e36" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/groups/xem.html?v=61e55c2a" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/xem.html?v=61e55c2a" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
@@ -441,14 +446,14 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <p class="side" aria-hidden="true">XEM</p>
 <div class="slide first"><figure><div class="hold" style="--ratio: 1.4995"><div class="frame"><img src="../../assets/images/23-1.webp" srcset="../../assets/images/23-1-m.webp 1200w, ../../assets/images/23-1.webp 1600w" sizes="(min-width: 900px) 38vw, 90vw" width="1600" height="1067" alt="XEM, ảnh 1" fetchpriority="high"></div></div><figcaption>Các thành viên chính trong nhóm XEM. Từ trái qua: Hoàng Dương Cầm, Nguyễn Trúc, Phan Quang, Ưu Đàm Trần Nguyễn, Quang Lâm<br>Toàn bộ ảnh được cung cấp bởi Quang Lâm</figcaption></figure>
 <div class="text" tabindex="0"><h1>XEM</h1>
-<div class="facts"><p>TP. Hồ Chí Minh</p><p>Thành lập đầu năm 2013</p></div>
-<div class="info"><p><b>Thành viên:</b> Nguyễn Thanh Trúc, Phan Quang, Ưu Đàm Trần Nguyễn, Quang Lâm, Hoàng Dương Cầm</p></div>
+<dl class="facts"><div><dt>Địa điểm:</dt> <dd>TP. Hồ Chí Minh</dd></div><div><dt>Năm thành lập:</dt> <dd>đầu năm 2013</dd></div><div><dt>Thành viên:</dt> <dd>Nguyễn Thanh Trúc, Phan Quang, Ưu Đàm Trần Nguyễn, Quang Lâm, Hoàng Dương Cầm</dd></div></dl>
+
 <blockquote><p>‘XEM trước nhất là một nhóm những người bạn làm việc chuyên nghiệp trong lĩnh vực sáng tạo (nhiếp ảnh, hội hoạ, nghệ thuật đa phương tiện). Nhưng tất cả các thành viên đều chia sẻ một niềm đam mê với nhiếp ảnh như một phương tiện nghệ thuật. Khát khao được trưng bày một loại hình nhiếp ảnh nhất định nhưng bất lực trong việc hoà hợp nó vào môi trường truyền thông đại chúng, vốn chỉ ưa chuộng những tấm ảnh thị trường trau chuốt, đã thúc đẩy chúng tôi tạo ra một cuốn sách lưu hành nội bộ và sử dụng nguồn vốn của chính các thành viên. Chúng tôi coi cuốn sách như một kiểu không gian nghệ thuật khác, cũng là nơi nghệ sĩ trẻ được xuất bản các tác phẩm của mình. Tựa đề của cuốn sách – XEM – có nghĩa là “nhìn” hay “quan sát” trong tiếng Việt. Trong thời đại truyền thông kỹ thuật số hiện nay, mong muốn của chúng tôi là để lại một dấu vết hữu hình của cách chúng tôi nhìn cuộc sống xung quanh. Do đó, cuốn sách là một tạo vật giản đơn với giá trị biểu tượng cao. Nó có thể đi từ tay người này qua người khác, tiếp tục tồn tại lâu dài trong một thư viện chứ không giống như một buổi triển lãm. Vì đây là một ấn phẩm xuất bản định kỳ, các ý tưởng bên trong có thể được phát triển tới những tầng sâu trong thời gian dài hạn. Chúng tôi định nghĩa XEM như dấu ấn của một trải nghiệm thị giác không có chỉnh sửa từ bên ngoài hay kiểm soát về biểu đạt nghệ thuật. Các thành viên của XEM cũng là những nghệ sĩ độc lập. Trong các buổi triển lãm cá nhân, họ cũng quảng bá XEM như một trong các hoạt động của mình. Các dự án hợp tác diễn ra ở những mức độ khác nhau: ở các sự kiện của nhóm XEM, trong các buổi nói chuyện, hay ở các triển lãm cá nhân hay của các tổ chức nghệ thuật.’</p><footer>Quang Lâm</footer></blockquote></div></div>
 <div class="slide photo"><figure><div class="hold" style="--ratio: 1.5094"><div class="frame"><img src="../../assets/images/23-2.webp" srcset="../../assets/images/23-2-m.webp 1200w, ../../assets/images/23-2.webp 1600w" sizes="(min-width: 900px) 50vw, 90vw" width="1600" height="1060" alt="XEM, ảnh 2" loading="lazy"></div></div><figcaption>Quỳnh Lâm (nữ, bên góc phải), khách mời trong ấn phẩm ‘XEM7’, đang trao đổi với nhiếp ảnh gia Nicolas Cornet tại buổi ra mắt ấn bản XEM7 năm 2016.<br>Toàn bộ ảnh được cung cấp bởi Quang Lâm</figcaption></figure></div>
 <div class="arrows"><button type="button" class="prev" aria-label="Trước"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="Tiếp"></button></div>
 </article>
 </main>
-<script src="../../assets/search-vi.js?v=47173e36" defer></script>
-<script src="../../assets/app.js?v=47173e36" defer></script>
+<script src="../../assets/search-vi.js?v=61e55c2a" defer></script>
+<script src="../../assets/app.js?v=61e55c2a" defer></script>
 </body>
 </html>

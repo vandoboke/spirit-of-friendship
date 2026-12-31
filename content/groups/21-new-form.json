@@ -9,12 +9,16 @@
   "vi": {
     "name": "New Form",
     "title": "New Form",
-    "location": "Hà Nội",
-    "established": "2012",
-    "disbanded": "2015",
-    "info": [
-      "Thành viên: thời gian đầu gồm 9 thành viên là các nhà điêu khắc Phạm Thái Bình, Thái Nhật Minh, Trần Trọng Tri, Khổng Đỗ Tuyền, Nguyễn Hữu Thái, Nguyễn Ngọc Lâm, Phạm Bảo Sơn, Nguyễn Huy Tính và Hoàng Mai Thiệp. Đến năm 2013, nhóm có sự gia nhập của curator Nguyễn Anh Tuấn, nhà điêu khắc Lê Lạng Lương và nhà thiết kế truyền thông thị giác Phạm Đam Ca."
+    "location": [
+      "Hà Nội"
     ],
+    "established": "2012",
+    "credit": "",
+    "members": [
+      "Thời gian đầu gồm 9 thành viên là các nhà điêu khắc Phạm Thái Bình, Thái Nhật Minh, Trần Trọng Tri, Khổng Đỗ Tuyền, Nguyễn Hữu Thái, Nguyễn Ngọc Lâm, Phạm Bảo Sơn, Nguyễn Huy Tính và Hoàng Mai Thiệp. Đến năm 2013, nhóm có sự gia nhập của curator Nguyễn Anh Tuấn, nhà điêu khắc Lê Lạng Lương và nhà thiết kế truyền thông thị giác Phạm Đam Ca."
+    ],
+    "status": "Ngưng hoạt động 2015",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -22,18 +26,21 @@
         ],
         "author": "Nguyễn Anh Tuấn"
       }
-    ],
-    "credit": ""
+    ]
   },
   "en": {
     "name": "New Form",
     "title": "New Form",
-    "location": "Hanoi",
-    "established": "2012",
-    "disbanded": "2015",
-    "info": [
-      "Members: in the beginning there were 9 members, including sculptors Phạm Thái Bình, Thái Nhật Minh, Trần Trọng Tri, Khổng Đỗ Tuyền, Nguyễn Hữu Thái, Nguyễn Ngọc Lâm, Phạm Bảo Sơn, Nguyễn Huy Tính and Hoàng Mai Thiệp. In 2013, 3 new members were added: curator Nguyễn Anh Tuấn, sculptor Lê Lạng Lương and visual/media designer Phạm Đam Ca."
+    "location": [
+      "Hanoi"
     ],
+    "established": "2012",
+    "credit": "",
+    "members": [
+      "In the beginning there were 9 members, including sculptors Phạm Thái Bình, Thái Nhật Minh, Trần Trọng Tri, Khổng Đỗ Tuyền, Nguyễn Hữu Thái, Nguyễn Ngọc Lâm, Phạm Bảo Sơn, Nguyễn Huy Tính and Hoàng Mai Thiệp. In 2013, 3 new members were added: curator Nguyễn Anh Tuấn, sculptor Lê Lạng Lương and visual/media designer Phạm Đam Ca."
+    ],
+    "status": "Disbanded 2015",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -41,8 +48,7 @@
         ],
         "author": "Nguyễn Anh Tuấn"
       }
-    ],
-    "credit": ""
+    ]
   },
   "images": [
     {

@@ -9,12 +9,16 @@
   "vi": {
     "name": "Nhóm 10 Người",
     "title": "Nhóm 10 Người",
-    "location": "TP. Hồ Chí Minh",
-    "established": "1989",
-    "disbanded": "1996",
-    "info": [
-      "Thành viên: Nguyễn Trung, Ca Lê Thắng, Đào Minh Tri (gia nhập nhóm sau khi Ngô Đồng rút khỏi vào năm 1993) Nguyễn Tấn Cương, Nguyễn Thanh Bình, Hứa Thanh Bình, Nguyễn Trung Tín, Đỗ Hoàng Tường, Trần Văn Thảo, Vũ Hà Nam."
+    "location": [
+      "TP. Hồ Chí Minh"
     ],
+    "established": "1989",
+    "credit": "Toàn bộ ảnh do nghệ sĩ Nguyễn Tấn Cương cung cấp.",
+    "members": [
+      "Nguyễn Trung, Ca Lê Thắng, Đào Minh Tri (gia nhập nhóm sau khi Ngô Đồng rút khỏi vào năm 1993) Nguyễn Tấn Cương, Nguyễn Thanh Bình, Hứa Thanh Bình, Nguyễn Trung Tín, Đỗ Hoàng Tường, Trần Văn Thảo, Vũ Hà Nam."
+    ],
+    "status": "Ngưng hoạt động 1996",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -22,18 +26,21 @@
         ],
         "author": "Đỗ Hoàng Tường"
       }
-    ],
-    "credit": "Toàn bộ ảnh do nghệ sĩ Nguyễn Tấn Cương cung cấp."
+    ]
   },
   "en": {
     "name": "Group of 10",
     "title": "Group of 10",
-    "location": "Ho Chi Minh City",
-    "established": "1989",
-    "disbanded": "1996",
-    "info": [
-      "Members: Nguyễn Trung, Ca Lê Thắng, Đào Minh Tri (joined group in 1993 after Ngô Đồng withdrew the same year) Nguyễn Tấn Cương, Nguyễn Thanh Bình, Hứa Thanh Bình, Nguyễn Trung Tín, Đỗ Hoàng Tường, Trần Văn Thảo, Vũ Hà Nam."
+    "location": [
+      "Ho Chi Minh City"
     ],
+    "established": "1989",
+    "credit": "All photo courtesy of artist Nguyễn Tấn Cương.",
+    "members": [
+      "Nguyễn Trung, Ca Lê Thắng, Đào Minh Tri (joined group in 1993 after Ngô Đồng withdrew the same year) Nguyễn Tấn Cương, Nguyễn Thanh Bình, Hứa Thanh Bình, Nguyễn Trung Tín, Đỗ Hoàng Tường, Trần Văn Thảo, Vũ Hà Nam."
+    ],
+    "status": "Disbanded 1996",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -41,8 +48,7 @@
         ],
         "author": "Đỗ Hoàng Tường"
       }
-    ],
-    "credit": "All photo courtesy of artist Nguyễn Tấn Cương."
+    ]
   },
   "images": [
     {

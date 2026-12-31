@@ -9,12 +9,16 @@
   "vi": {
     "name": "The Propeller Group",
     "title": "The Propeller Group",
-    "location": "Số 3 Đường Mê Linh, TP. Hồ Chí Minh (trong cùng toà nhà với Sàn Art)",
-    "established": "2006",
-    "disbanded": "",
-    "info": [
-      "Thành viên: Tuấn Andrew Nguyễn, Phunam, Matt Lucero"
+    "location": [
+      "Số 3 Đường Mê Linh, TP. Hồ Chí Minh (trong cùng toà nhà với Sàn Art)"
     ],
+    "established": "2006",
+    "credit": "",
+    "members": [
+      "Tuấn Andrew Nguyễn, Phunam, Matt Lucero"
+    ],
+    "status": "",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -22,18 +26,21 @@
         ],
         "author": "Tuấn Andrew Nguyễn. Trích từ chương ‘The Mythology of Dying’ (tạm dịch: ‘Huyền thoại về Cái chết') trong cuốn ‘The Propeller Group’, Museum of Contemporary Art Chicago, Art Book, D.A.P, 2016"
       }
-    ],
-    "credit": ""
+    ]
   },
   "en": {
     "name": "The Propeller Group",
     "title": "The Propeller Group",
-    "location": "3 Me Linh, Ho Chi Minh City (with Sàn Art in the same building)",
-    "established": "2006",
-    "disbanded": "",
-    "info": [
-      "Members: Tuấn Andrew Nguyễn, Phunam, Matt Lucero"
+    "location": [
+      "3 Me Linh, Ho Chi Minh City (with Sàn Art in the same building)"
     ],
+    "established": "2006",
+    "credit": "",
+    "members": [
+      "Tuấn Andrew Nguyễn, Phunam, Matt Lucero"
+    ],
+    "status": "",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -41,8 +48,7 @@
         ],
         "author": "excerpt from: Tuấn Andrew Nguyễn. ‘The Mythology of Dying’ in ‘The Propeller Group’. Museum of Contemporary Art Chicago, Art Book, D.A.P, 2016"
       }
-    ],
-    "credit": ""
+    ]
   },
   "images": [
     {

@@ -9,13 +9,16 @@
   "vi": {
     "name": "a little blah blah",
     "title": "a little blah blah (albb)",
-    "location": "TP. Hồ Chí Minh",
+    "location": [
+      "TP. Hồ Chí Minh"
+    ],
     "established": "2004",
-    "disbanded": "",
-    "info": [
-      "Tạm ngưng hoạt động",
+    "credit": "",
+    "members": [
       "Ban đầu được khởi xướng bởi ba nghệ sĩ; tuy nhiên trong những năm tháng nhóm hoạt động tích cực, albb được vận hành bởi Sue Hajdu và Motoko Uda"
     ],
+    "status": "Tạm ngưng hoạt động",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -23,19 +26,21 @@
         ],
         "author": "Sue Hajdu"
       }
-    ],
-    "credit": ""
+    ]
   },
   "en": {
     "name": "a little blah blah",
     "title": "a little blah blah (albb)",
-    "location": "Ho Chi Minh City",
-    "established": "2004",
-    "disbanded": "",
-    "info": [
-      "Currently dormant",
-      "Members: Originally launched by three artists, through its most active years, albb was directed by artists Sue Hajdu and Motoko Uda."
+    "location": [
+      "Ho Chi Minh City"
     ],
+    "established": "2004",
+    "credit": "",
+    "members": [
+      "Originally launched by three artists, through its most active years, albb was directed by artists Sue Hajdu and Motoko Uda."
+    ],
+    "status": "Currently dormant",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -43,8 +48,7 @@
         ],
         "author": "Sue Hajdu"
       }
-    ],
-    "credit": ""
+    ]
   },
   "images": [
     {

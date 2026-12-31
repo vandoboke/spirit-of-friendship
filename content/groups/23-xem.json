@@ -9,12 +9,16 @@
   "vi": {
     "name": "XEM",
     "title": "XEM",
-    "location": "TP. Hồ Chí Minh",
-    "established": "đầu năm 2013",
-    "disbanded": "",
-    "info": [
-      "Thành viên: Nguyễn Thanh Trúc, Phan Quang, Ưu Đàm Trần Nguyễn, Quang Lâm, Hoàng Dương Cầm"
+    "location": [
+      "TP. Hồ Chí Minh"
     ],
+    "established": "đầu năm 2013",
+    "credit": "Toàn bộ ảnh được cung cấp bởi Quang Lâm",
+    "members": [
+      "Nguyễn Thanh Trúc, Phan Quang, Ưu Đàm Trần Nguyễn, Quang Lâm, Hoàng Dương Cầm"
+    ],
+    "status": "",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -22,18 +26,21 @@
         ],
         "author": "Quang Lâm"
       }
-    ],
-    "credit": "Toàn bộ ảnh được cung cấp bởi Quang Lâm"
+    ]
   },
   "en": {
     "name": "XEM",
     "title": "XEM",
-    "location": "Ho Chi Minh City",
-    "established": "early 2013",
-    "disbanded": "",
-    "info": [
-      "Members: Nguyễn Thanh Trúc, Phan Quang, Ưu Đàm Trần Nguyễn, Quang Lâm, Hoàng Dương Cầm"
+    "location": [
+      "Ho Chi Minh City"
     ],
+    "established": "early 2013",
+    "credit": "All photo courtesy of Quang Lam.",
+    "members": [
+      "Nguyễn Thanh Trúc, Phan Quang, Ưu Đàm Trần Nguyễn, Quang Lâm, Hoàng Dương Cầm"
+    ],
+    "status": "",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -41,8 +48,7 @@
         ],
         "author": "Quang Lâm"
       }
-    ],
-    "credit": "All photo courtesy of Quang Lam."
+    ]
   },
   "images": [
     {

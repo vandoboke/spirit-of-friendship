@@ -9,11 +9,16 @@
   "vi": {
     "name": "Chaap Collective",
     "title": "Chaap Collective",
-    "location": "Hà Nội",
+    "location": [
+      "Hà Nội"
+    ],
     "established": "2010",
-    "disbanded": "",
-    "info": [
-      "Thành viên: Võ Thị Ngọc Huế, Nguyễn Hường, Phạm Thu Thủy, Vân Xù, Phạm Hồng, Nguyễn Thị Hoài Thơ, Ngân Digan, Vi Phương Thảo… cùng một số ban sinh viên nữ khoa lý luận K11 và K12 Trường Đại học Mỹ Thuật Việt Nam",
+    "credit": "",
+    "members": [
+      "Võ Thị Ngọc Huế, Nguyễn Hường, Phạm Thu Thủy, Vân Xù, Phạm Hồng, Nguyễn Thị Hoài Thơ, Ngân Digan, Vi Phương Thảo… cùng một số ban sinh viên nữ khoa lý luận K11 và K12 Trường Đại học Mỹ Thuật Việt Nam"
+    ],
+    "status": "",
+    "notes": [
       "Chập: là hội ngộ của các cá thể riêng lẻ, tất cả chập thành một. Là sự tổng hợp chất liệu của thời hiện đại.",
       "Chập: gợi hình ảnh của sự tương tác có ý đồ hoặc ngẫu nhiên; sự va chạm có mùi, có âm thanh, có sự phát sáng.",
       "Chập: còn là sự khác thường, bất thường, một hiện tượng lạ của đời thường."
@@ -25,17 +30,21 @@
         ],
         "author": "Võ Thị Ngọc Huế"
       }
-    ],
-    "credit": ""
+    ]
   },
   "en": {
     "name": "Chaap Collective",
     "title": "Chaap Collective",
-    "location": "Hanoi",
+    "location": [
+      "Hanoi"
+    ],
     "established": "2010",
-    "disbanded": "",
-    "info": [
-      "Members: Võ Thị Ngọc Huế, Nguyễn Hường, Phạm Thu Thủy, Vân Xù, Phạm Hồng, Nguyễn Thị Hoài Thơ, Ngân Digan, Vi Phương Thảo… among other female students from the Art Theory Class 11 and Class 12 of the Vietnam University of Fine Arts.",
+    "credit": "",
+    "members": [
+      "Võ Thị Ngọc Huế, Nguyễn Hường, Phạm Thu Thủy, Vân Xù, Phạm Hồng, Nguyễn Thị Hoài Thơ, Ngân Digan, Vi Phương Thảo… among other female students from the Art Theory Class 11 and Class 12 of the Vietnam University of Fine Arts."
+    ],
+    "status": "",
+    "notes": [
       "Chập: means ‘convene’, an assembly of separate individuals, all joined into one.",
       "Chập: means ‘friction', alluring to images of intentional or spontaneous interactions, filled with odour, sound, and light.",
       "Chập: means ‘eccentric’ - quirky, abnormality, a phenomenon."
@@ -47,8 +56,7 @@
         ],
         "author": "Võ Thị Ngọc Huế"
       }
-    ],
-    "credit": ""
+    ]
   },
   "images": [
     {

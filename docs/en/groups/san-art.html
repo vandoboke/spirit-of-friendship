@@ -242,6 +242,11 @@ a.lead { display: block; }
 figure { margin: 0; }
 figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 .text h1 { color: var(--red); font-size: 32px; margin-bottom: 16px; }
+.facts { margin: 0; }
+.facts div + div { margin-top: .35em; }
+.facts dt { display: inline; font-weight: 600; }
+.facts dd { display: inline; margin: 0; }
+.facts dd + dd { display: block; margin-top: .35em; }
 .info { margin-top: 1em; }
 .info p + p { margin-top: .5em; }
 .text blockquote { margin: 1.6em 0 0; }
@@ -432,7 +437,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Search groups or artists" placeholder="Search groups or artists" autocomplete="off" data-root="../" data-empty="No groups found.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/groups/san-art.html?v=47173e36" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/san-art.html?v=47173e36" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/groups/san-art.html?v=61e55c2a" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/san-art.html?v=61e55c2a" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
@@ -441,15 +446,15 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <p class="side" aria-hidden="true">Sàn Art</p>
 <div class="slide first"><figure><div class="hold" style="--ratio: 1.4995"><div class="frame"><img src="../../assets/images/13-1.webp" srcset="../../assets/images/13-1-m.webp 1200w, ../../assets/images/13-1.webp 1600w" sizes="(min-width: 900px) 38vw, 90vw" width="1600" height="1067" alt="Sàn Art, photo 1" fetchpriority="high"></div></div><figcaption>Board members of Sàn Art in 2011: from left - Phunam, Đinh Q Lê, Matt Lucero, Zoe Butt and Tuấn Andrew Nguyễn<br>(Photograph courtesy of Sàn Art)</figcaption></figure>
 <div class="text" tabindex="0"><h1>Sàn Art</h1>
-<div class="facts"><p>Initially located in a shop-front on Ly Tu Trong Street, District 1; relocated in 2009 to a residential villa on 3 Me Linh Street, District Binh Thanh. Since 2017 based on Nam Ky Khoi Nghia, District 1 (top floor of Caphe Thu Bay), Ho Chi Minh City</p><p>Established 2007</p></div>
-<div class="info"><p><b>Members:</b> Co-founded by Đinh Q Lê, Tuấn Andrew Nguyễn, Tiffany Chung and Phunam. Subsequent members included Zoe Butt, Võ Quỳnh Hoa, Matt Lucero, Nhung Lê, Trần Minh Đức, Arlette Quỳnh-Anh Trần, Trà Bích Nguyễn, Dương Mạnh Hùng, Ngọc Nâu, Phương Nguyễn and Ngọc Asari. Sàn Art was also supported by an international Board of Directors, Advisory boards (for specific programs) and a steady rotation of incredible interns and volunteers</p></div>
+<dl class="facts"><div><dt>Location:</dt> <dd>Initially located in a shop-front on Ly Tu Trong Street, District 1; relocated in 2009 to a residential villa on 3 Me Linh Street, District Binh Thanh. Since 2017 based on Nam Ky Khoi Nghia, District 1 (top floor of Caphe Thu Bay), Ho Chi Minh City</dd></div><div><dt>Year founded:</dt> <dd>2007</dd></div><div><dt>Members:</dt> <dd>Co-founded by Đinh Q Lê, Tuấn Andrew Nguyễn, Tiffany Chung and Phunam. Subsequent members included Zoe Butt, Võ Quỳnh Hoa, Matt Lucero, Nhung Lê, Trần Minh Đức, Arlette Quỳnh-Anh Trần, Trà Bích Nguyễn, Dương Mạnh Hùng, Ngọc Nâu, Phương Nguyễn and Ngọc Asari. Sàn Art was also supported by an international Board of Directors, Advisory boards (for specific programs) and a steady rotation of incredible interns and volunteers</dd></div></dl>
+
 <blockquote><p>‘Sàn Art’s inception had been stirring in the mind of Đinh Q Lê for some time before he presented the idea of it to me in the early part of 2007. On top of being artists (not curators or art managers) and not having any experience running an art space, our biggest fear was that being Viet Kieu (of not being seen as having a tethered and long-lived relationship to this place) would be an obstacle that would keep us from having a truly shared experience with the community. We all (the founders) felt a deep need to build that community. It was to be about friends, making them and keeping them. Each conversation ended with a fervent conclusion that the only way was to operate in longevity. That became the commitment, if nothing else.</p><p>I remember the third exhibition, ‘The Fragile Frontier’, a show I curated for Sàn Art in 2007. It was really the spirit of friendship that the show built itself upon as I had just finished doing projects with the graffiti community in Saigon (which was fairly small back then). I invited those friends to participate in making work for the show, which included a performance from a fairly young rap group called SouthGanz, led by a graffiti artist and rapper named Wowy, another friend I’d work with throughout the following years. It was during their hip-hop performance, with the space packed both inside and out, that I remember being flushed with a feeling of immense excitement for what was to come.’</p><footer>Tuấn Andrew Nguyễn</footer></blockquote></div></div>
 <div class="slide photo"><figure><div class="hold" style="--ratio: 1.7372"><div class="frame"><img src="../../assets/images/13-2.webp" srcset="../../assets/images/13-2-m.webp 1200w, ../../assets/images/13-2.webp 1600w" sizes="(min-width: 900px) 50vw, 90vw" width="1600" height="921" alt="Sàn Art, photo 2" loading="lazy"></div></div><figcaption>Inaugural ‘Encounter’ lecture by Professor Ngô Bảo Châu at the University of Social Sciences and Humanities, Ho Chi Minh City; launching the discursive 3 year endeavor ‘Conscious Realities’ organized by Sàn Art, 2013.<br>(Photograph courtesy of Nguyen Thanh Tuan)</figcaption></figure></div>
 <div class="slide photo"><figure><div class="hold" style="--ratio: 1.4222"><div class="frame"><img src="../../assets/images/13-3.webp" width="960" height="675" alt="Sàn Art, photo 3" loading="lazy"></div></div><figcaption>Sàn Art Team members in 2015: (from left): Thục Anh, Lê Xuân Hồng Nhung, Zoe Butt, Nguyễn Bích Trà, Trần Minh Đức, Arlette Quỳnh Anh Trần, Ngọc Nâu, Phạm D. Quỳnh (green shirt is artist ƯuĐàm Trần Nguyễn)</figcaption></figure></div>
 <div class="arrows"><button type="button" class="prev" aria-label="Previous"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="Next"></button></div>
 </article>
 </main>
-<script src="../../assets/search-en.js?v=47173e36" defer></script>
-<script src="../../assets/app.js?v=47173e36" defer></script>
+<script src="../../assets/search-en.js?v=61e55c2a" defer></script>
+<script src="../../assets/app.js?v=61e55c2a" defer></script>
 </body>
 </html>

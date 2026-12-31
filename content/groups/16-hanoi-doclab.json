@@ -9,12 +9,16 @@
   "vi": {
     "name": "Hanoi Doclab",
     "title": "Hanoi Doclab",
-    "location": "Nằm trong khuôn viên Viện Goethe, phố Nguyễn Thái Học, Hà Nội",
-    "established": "2009",
-    "disbanded": "",
-    "info": [
-      "Thành viên: Nguyễn Trinh Thi, Bill Nguyễn và Đỗ Tường Linh là những thành viên chính thức đầu tiên; sau đó số lượng này tăng dần sau những đợt workshop tổ chức bởi Hanoi Doclab. Năm nay, Hanoi Doclab bao gồm 12 thành viên chính, mỗi người vận hành một khía cạnh của nhóm"
+    "location": [
+      "Nằm trong khuôn viên Viện Goethe, phố Nguyễn Thái Học, Hà Nội"
     ],
+    "established": "2009",
+    "credit": "",
+    "members": [
+      "Nguyễn Trinh Thi, Bill Nguyễn và Đỗ Tường Linh là những thành viên chính thức đầu tiên; sau đó số lượng này tăng dần sau những đợt workshop tổ chức bởi Hanoi Doclab. Năm nay, Hanoi Doclab bao gồm 12 thành viên chính, mỗi người vận hành một khía cạnh của nhóm"
+    ],
+    "status": "",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -22,18 +26,21 @@
         ],
         "author": "Nguyễn Trinh Thi"
       }
-    ],
-    "credit": ""
+    ]
   },
   "en": {
     "name": "Hanoi Doclab",
     "title": "Hanoi Doclab",
-    "location": "Housed within the grounds of the Goethe Institut, Nguyen Thai Hoc Street, Hanoi",
-    "established": "2009",
-    "disbanded": "",
-    "info": [
-      "Members: Nguyễn Trinh Thi, Bill Nguyễn, Đỗ Tường Linh as first core members that soon included students from the various workshops run by Hanoi Doclab. This year we currently have 12 core members who divide the tasks of running different aspects of the organization"
+    "location": [
+      "Housed within the grounds of the Goethe Institut, Nguyen Thai Hoc Street, Hanoi"
     ],
+    "established": "2009",
+    "credit": "",
+    "members": [
+      "Nguyễn Trinh Thi, Bill Nguyễn, Đỗ Tường Linh as first core members that soon included students from the various workshops run by Hanoi Doclab. This year we currently have 12 core members who divide the tasks of running different aspects of the organization"
+    ],
+    "status": "",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -41,8 +48,7 @@
         ],
         "author": "Nguyễn Trinh Thi"
       }
-    ],
-    "credit": ""
+    ]
   },
   "images": [
     {

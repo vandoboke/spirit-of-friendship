@@ -9,14 +9,19 @@
   "vi": {
     "name": "Chaosdowntown",
     "title": "Chaosdowntown (cộng đồng vẫn gọi tắt là Chaos)",
-    "location": "TP. Hồ Chí Minh",
+    "location": [
+      "TP. Hồ Chí Minh"
+    ],
     "established": "2016",
-    "disbanded": "",
-    "info": [
+    "credit": "Toàn bộ hình ảnh được cung cấp bởi Chaosdowntown",
+    "members": [
+      "Thanh (Nu) Mai và Xuân Hạ"
+    ],
+    "status": "",
+    "notes": [
       "Từ 01-05/2016: Chaos không có không gian.",
       "Từ 05/2016 - 05/2017: Chaos hoạt động như một không gian nghệ thuật nhỏ kết hợp kinh doanh hostel tại TP. Hồ Chí Minh",
-      "Từ 05/2017 đến nay: Chaos chỉ giữ tầng trệt, ngưng hoạt động hostel và tầng trên được thuê lại bởi các dự án cộng đồng phi lợi nhuận khác.",
-      "Thành viên: Thanh (Nu) Mai và Xuân Hạ"
+      "Từ 05/2017 đến nay: Chaos chỉ giữ tầng trệt, ngưng hoạt động hostel và tầng trên được thuê lại bởi các dự án cộng đồng phi lợi nhuận khác."
     ],
     "quotes": [
       {
@@ -25,20 +30,24 @@
         ],
         "author": "Xuân Hạ"
       }
-    ],
-    "credit": "Toàn bộ hình ảnh được cung cấp bởi Chaosdowntown"
+    ]
   },
   "en": {
     "name": "Chaosdowntown",
     "title": "Chaosdowntown (or Chaos)",
-    "location": "Ho Chi Minh City",
+    "location": [
+      "Ho Chi Minh City"
+    ],
     "established": "2016",
-    "disbanded": "",
-    "info": [
+    "credit": "All photo courtesy of Chaosdowntown",
+    "members": [
+      "Thanh (Nu) Mai and Xuân Hạ"
+    ],
+    "status": "",
+    "notes": [
       "Between January and May 2016: no physical space",
       "Between May 2016 and May 2017: Chaos operates as an art space and hostel in Ho Chi Minh City",
-      "From May 2017 onwards: Chaos maintains their art space by renting the rest of the building to other creative businesses",
-      "Members: Thanh (Nu) Mai and Xuân Hạ"
+      "From May 2017 onwards: Chaos maintains their art space by renting the rest of the building to other creative businesses"
     ],
     "quotes": [
       {
@@ -47,8 +56,7 @@
         ],
         "author": "Xuân Hạ"
       }
-    ],
-    "credit": "All photo courtesy of Chaosdowntown"
+    ]
   },
   "images": [
     {

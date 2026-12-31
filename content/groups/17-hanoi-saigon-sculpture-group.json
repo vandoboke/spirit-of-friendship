@@ -10,15 +10,18 @@
   "vi": {
     "name": "Nhóm Điêu khắc Hà Nội - Sài Gòn",
     "title": "Nhóm Điêu khắc Hà Nội - Sài Gòn",
-    "location": "",
-    "established": "2009",
-    "disbanded": "",
-    "info": [
+    "location": [
       "Phía Bắc: các xưởng cá nhân tập hợp ở khu Gia Lâm, Hà Nội.",
-      "Thành viên chính: Đào Châu Hải, Vũ Quang Sáng, Nguyễn Huy Tính, Lương Văn Việt, Khổng Đỗ Tuyền, Lê Lạng Lương, Nguyễn Ngọc Lâm, Trần Trọng Tri, Phạm Thái Bình, Phạm Bảo Sơn, Thái Nhật Minh.",
-      "Phía Nam: xưởng Điêu khắc tại số 42, đường 6, Hiệp Bình Chánh, Thủ Đức, TP. Hồ Chí Minh là nơi làm việc chung của phần lớn nghệ sĩ trong nhóm.",
-      "Thành viên chính: Bùi Hải Sơn, Phan Nhất Phương, Hoàng Tường Minh, Trần Việt Hưng, Vĩnh Đô, Nguyễn Hoài Huyền Vũ, Trần Mai Quốc Khánh, Phạm Đình Tiến."
+      "Phía Nam: xưởng Điêu khắc tại số 42, đường 6, Hiệp Bình Chánh, Thủ Đức, TP. Hồ Chí Minh là nơi làm việc chung của phần lớn nghệ sĩ trong nhóm."
     ],
+    "established": "2009",
+    "credit": "",
+    "members": [
+      "Phía Bắc (thành viên chính): Đào Châu Hải, Vũ Quang Sáng, Nguyễn Huy Tính, Lương Văn Việt, Khổng Đỗ Tuyền, Lê Lạng Lương, Nguyễn Ngọc Lâm, Trần Trọng Tri, Phạm Thái Bình, Phạm Bảo Sơn, Thái Nhật Minh.",
+      "Phía Nam (thành viên chính): Bùi Hải Sơn, Phan Nhất Phương, Hoàng Tường Minh, Trần Việt Hưng, Vĩnh Đô, Nguyễn Hoài Huyền Vũ, Trần Mai Quốc Khánh, Phạm Đình Tiến."
+    ],
+    "status": "",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -26,21 +29,23 @@
         ],
         "author": "Bùi Hải Sơn"
       }
-    ],
-    "credit": ""
+    ]
   },
   "en": {
     "name": "Hanoi - Saigon Sculpture Group",
     "title": "Hanoi - Saigon Sculpture Group",
-    "location": "",
-    "established": "2009",
-    "disbanded": "",
-    "info": [
+    "location": [
       "North: independent studios in Gia Lam, Hanoi.",
-      "Core members: Đào Châu Hải, Vũ Quang Sáng, Nguyễn Huy Tính, Lương Văn Việt, Khổng Đỗ Tuyền, Lê Lạng Lương, Nguyễn Ngọc Lâm, Trần Trọng Tri, Phạm Thái Bình, Thái Nhật Minh.",
-      "South: Sculpture studio at 42, Street 6, Hiep Binh Chanh, Thu Duc, Ho Chi Minh City is the coworking space for most artists in the group.",
-      "Core members: Bùi Hải Sơn, Phan Nhất Phương, Hoàng Tường Minh, Trần Việt Hưng, Vĩnh Đô, Nguyễn Hoài Huyền Vũ, Trần Mai Quốc Khánh, Phạm Đình Tiến."
+      "South: Sculpture studio at 42, Street 6, Hiep Binh Chanh, Thu Duc, Ho Chi Minh City is the coworking space for most artists in the group."
     ],
+    "established": "2009",
+    "credit": "",
+    "members": [
+      "North (core members): Đào Châu Hải, Vũ Quang Sáng, Nguyễn Huy Tính, Lương Văn Việt, Khổng Đỗ Tuyền, Lê Lạng Lương, Nguyễn Ngọc Lâm, Trần Trọng Tri, Phạm Thái Bình, Thái Nhật Minh.",
+      "South (core members): Bùi Hải Sơn, Phan Nhất Phương, Hoàng Tường Minh, Trần Việt Hưng, Vĩnh Đô, Nguyễn Hoài Huyền Vũ, Trần Mai Quốc Khánh, Phạm Đình Tiến."
+    ],
+    "status": "",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -48,8 +53,7 @@
         ],
         "author": "Bùi Hải Sơn"
       }
-    ],
-    "credit": ""
+    ]
   },
   "images": [
     {

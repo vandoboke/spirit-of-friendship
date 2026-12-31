@@ -9,12 +9,16 @@
   "vi": {
     "name": "Sàn Art",
     "title": "Sàn Art",
-    "location": "Ban đầu, Sàn Art toạ lạc ở một cửa tiệm trên đường Lý Tự Trọng, Quận 1. Sau đó, chuyển về một căn villa ở số 3 Mê Linh, quận Bình Thạnh vào năm 2009. Từ năm 2017, chuyển địa bàn về Nam Kỳ Khởi Nghĩa, Quận 1 (lầu ba của Cà phê Thứ Bảy)",
-    "established": "2007",
-    "disbanded": "",
-    "info": [
-      "Thành viên: Đồng sáng lập bởi Đinh Q Lê, Tuấn Andrew Nguyễn, Tiffany Chung và Phunam. Các thành viên sau đó bao gồm Zoe Butt, Võ Quỳnh Hoa, Matt Lucero, Nhung Lê, Trần Minh Đức, Arlette Quỳnh-Anh Trần, Trà Bích Nguyễn, Dương Mạnh Hùng, Ngọc Nâu, Phương Nguyễn và Ngọc Asari. Sàn Art được hỗ trợ bởi Ban Điều hành và Ban Cố vấn quốc tế (cho từng chương trình nhất định) và một đội ngũ các thực tập sinh và tình nguyện viên tuyệt vời."
+    "location": [
+      "Ban đầu, Sàn Art toạ lạc ở một cửa tiệm trên đường Lý Tự Trọng, Quận 1. Sau đó, chuyển về một căn villa ở số 3 Mê Linh, quận Bình Thạnh vào năm 2009. Từ năm 2017, chuyển địa bàn về Nam Kỳ Khởi Nghĩa, Quận 1 (lầu ba của Cà phê Thứ Bảy)"
     ],
+    "established": "2007",
+    "credit": "",
+    "members": [
+      "Đồng sáng lập bởi Đinh Q Lê, Tuấn Andrew Nguyễn, Tiffany Chung và Phunam. Các thành viên sau đó bao gồm Zoe Butt, Võ Quỳnh Hoa, Matt Lucero, Nhung Lê, Trần Minh Đức, Arlette Quỳnh-Anh Trần, Trà Bích Nguyễn, Dương Mạnh Hùng, Ngọc Nâu, Phương Nguyễn và Ngọc Asari. Sàn Art được hỗ trợ bởi Ban Điều hành và Ban Cố vấn quốc tế (cho từng chương trình nhất định) và một đội ngũ các thực tập sinh và tình nguyện viên tuyệt vời."
+    ],
+    "status": "",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -23,18 +27,21 @@
         ],
         "author": "Tuấn Andrew Nguyễn"
       }
-    ],
-    "credit": ""
+    ]
   },
   "en": {
     "name": "Sàn Art",
     "title": "Sàn Art",
-    "location": "Initially located in a shop-front on Ly Tu Trong Street, District 1; relocated in 2009 to a residential villa on 3 Me Linh Street, District Binh Thanh. Since 2017 based on Nam Ky Khoi Nghia, District 1 (top floor of Caphe Thu Bay), Ho Chi Minh City",
-    "established": "2007",
-    "disbanded": "",
-    "info": [
-      "Members: Co-founded by Đinh Q Lê, Tuấn Andrew Nguyễn, Tiffany Chung and Phunam. Subsequent members included Zoe Butt, Võ Quỳnh Hoa, Matt Lucero, Nhung Lê, Trần Minh Đức, Arlette Quỳnh-Anh Trần, Trà Bích Nguyễn, Dương Mạnh Hùng, Ngọc Nâu, Phương Nguyễn and Ngọc Asari. Sàn Art was also supported by an international Board of Directors, Advisory boards (for specific programs) and a steady rotation of incredible interns and volunteers"
+    "location": [
+      "Initially located in a shop-front on Ly Tu Trong Street, District 1; relocated in 2009 to a residential villa on 3 Me Linh Street, District Binh Thanh. Since 2017 based on Nam Ky Khoi Nghia, District 1 (top floor of Caphe Thu Bay), Ho Chi Minh City"
     ],
+    "established": "2007",
+    "credit": "",
+    "members": [
+      "Co-founded by Đinh Q Lê, Tuấn Andrew Nguyễn, Tiffany Chung and Phunam. Subsequent members included Zoe Butt, Võ Quỳnh Hoa, Matt Lucero, Nhung Lê, Trần Minh Đức, Arlette Quỳnh-Anh Trần, Trà Bích Nguyễn, Dương Mạnh Hùng, Ngọc Nâu, Phương Nguyễn and Ngọc Asari. Sàn Art was also supported by an international Board of Directors, Advisory boards (for specific programs) and a steady rotation of incredible interns and volunteers"
+    ],
+    "status": "",
+    "notes": [],
     "quotes": [
       {
         "text": [
@@ -43,8 +50,7 @@
         ],
         "author": "Tuấn Andrew Nguyễn"
       }
-    ],
-    "credit": ""
+    ]
   },
   "images": [
     {
