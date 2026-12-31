@@ -14,6 +14,9 @@ const groups = fs.readdirSync(path.join(root, 'content/groups')).filter((f) => f
 
 // Version tag so browsers fetch new styles and scripts right after an update
 const version = createHash('sha1').update(['assets/style.css', 'assets/app.js', 'build.mjs'].map((f) => fs.readFileSync(path.join(root, f))).join('') + JSON.stringify([site, groups])).digest('hex').slice(0, 8);
+// Styles are written into every page: a page kept by the browser then never meets newer styles
+const css = fs.readFileSync(path.join(root, 'assets/style.css'), 'utf8');
+const styles = (up) => `<style>${css.replaceAll('url(fonts/', `url(${up}assets/fonts/`)}</style>`;
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const links = (s) => esc(s).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a href="$2">$1</a>');
 const autolink = (s) => esc(s).replace(/https?:\/\/[^\s<]+?(?=[).,;]*(\s|$))/g, (u) => `<a href="${u}" rel="noopener">${u}</a>`);
@@ -44,7 +47,7 @@ ${image ? `<meta property="og:image" content="${site.baseUrl}/assets/images/${im
 <link rel="alternate" hreflang="${lang}" href="${url(lang)}">
 <link rel="alternate" hreflang="${other}" href="${url(other)}">
 <link rel="icon" href="${up}assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="${up}assets/style.css?v=${version}">
+${styles(up)}
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body class="${cls}">
@@ -90,21 +93,29 @@ function home(lang) {
   const byLetter = [...by(sorted, letter)].sort((a, b) => a[0].localeCompare(b[0]));
   const city = (c) => `<section class="city ${c}"><h3>${t.cities[c]}</h3><ul>${groups.filter((g) => g.cities.includes(c)).map((g) => square(g, lang)).join('')}</ul></section>`;
   const map = `<svg class="map" viewBox="750 165 280 595" aria-hidden="true">${mapDots.map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r ? 11.500 : 5.700}"${r ? ' class="hot"' : ''}/>`).join('')}</svg>`;
+  // The picture itself is the link to the project's page
+  const pic = (p, cls, inner) => `<a class="pic ${cls}" href="${p.links[0][1]}" aria-label="${esc(`${p.name}: ${t.labels.source}`)}" title="${t.labels.source}">${inner}<svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8 6h10v10"/></svg></a>`;
   const visual = (p) => {
-    if (p.visual === 'groups') return `<ul class="mosaic">${groups.map((g) => `<li><a href="groups/${g.slug}.html" title="${esc(g[lang].name)}"><img src="../assets/images/${g.images[0].file}-t.webp" width="320" height="320" alt="${esc(g[lang].name)}"></a></li>`).join('')}</ul>`;
-    if (p.visual === 'logo') return '<div class="emblem"><img src="../assets/logo.svg" width="260" height="260" alt=""></div>';
+    if (p.visual === 'groups') return pic(p, 'mosaic', groups.map((g) => `<img src="../assets/images/${g.images[0].file}-t.webp" width="320" height="320" alt="">`).join(''));
+    if (p.visual === 'logo') return pic(p, 'emblem', '<img src="../assets/logo.svg" width="260" height="260" alt="">');
     if (p.visual === 'group') {
-      const g = groups.find((x) => x.slug === p.group), im = g.images[0];
-      return `<figure><a href="groups/${g.slug}.html"><img src="../assets/images/${im.file}.webp" width="${im.width}" height="${im.height}" alt="${esc(g[lang].name)}"></a><figcaption>${caption(im.caption[lang])}</figcaption></figure>`;
+      const im = groups.find((x) => x.slug === p.group).images[0];
+      return `<figure>${pic(p, 'photo-link', `<img src="../assets/images/${im.file}.webp" width="${im.width}" height="${im.height}" alt="">`)}<figcaption>${caption(im.caption[lang])}</figcaption></figure>`;
     }
     return '';
+  };
+  // Text links only for what no picture leads to
+  const more = (p) => {
+    const list = p.links.filter(([k]) => k !== 'source' || !p.visual).map(([k, u]) => `<a href="${u}">${t.labels[k]}</a>`);
+    if (p.group) list.push(`<a href="groups/${p.group}.html">${esc(groups.find((g) => g.slug === p.group)[lang].name)}</a>`);
+    return list.length ? `<p class="more">${list.join('')}</p>` : '';
   };
   const videoId = (url) => new URL(url).searchParams.get('v');
   const video = (v) => `<li><a href="${v.url}"><span class="thumb"><img src="https://i.ytimg.com/vi/${videoId(v.url)}/mqdefault.jpg" srcset="https://i.ytimg.com/vi/${videoId(v.url)}/mqdefault.jpg 320w, https://i.ytimg.com/vi/${videoId(v.url)}/maxresdefault.jpg 1280w" sizes="(min-width: 900px) 260px, 45vw" width="320" height="180" alt="" referrerpolicy="no-referrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><small>${v.minutes} ${t.labels.minutes}</small></span>${esc(v.title)}</a></li>`;
   const project = (p) => `<article class="project${p.videos ? ' talks' : ''}"><div class="about"><h4><a href="${p.links[0][1]}">${esc(p.name)}</a></h4>
 <p class="lead">${esc(p.about)}</p>
 <dl>${p.curators ? `<dt>${p.curators.includes(',') ? t.labels.curators : t.labels.curator}</dt><dd>${esc(p.curators)}</dd>` : ''}<dt>${t.labels.place}</dt><dd>${esc(p.place)}</dd></dl>
-<p class="more">${p.links.map(([k, u]) => `<a href="${u}">${t.labels[k]}</a>`).join('')}${p.group ? `<a href="groups/${p.group}.html">${esc(groups.find((g) => g.slug === p.group)[lang].name)}</a>` : ''}</p></div>
+${more(p)}</div>
 ${p.videos ? `<div class="videos"><h5>${t.labels.videos}</h5><ol>${p.videos.map(video).join('')}</ol></div>` : visual(p)}</article>`;
   // Every year from the first project to the last sits on the line; years without a project get a small dot
   const first = Math.min(...t.projects.map((p) => p.year)), last = Math.max(...t.projects.map((p) => p.year));
@@ -193,7 +204,7 @@ const landing = `<!DOCTYPE html>
 <meta name="description" content="${esc(site.vi.description)}">
 <link rel="canonical" href="${site.baseUrl}/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/style.css?v=${version}">
+${styles('')}
 </head>
 <body class="landing">
 <main>
