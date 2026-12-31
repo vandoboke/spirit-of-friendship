@@ -98,6 +98,52 @@
     f.focus();
   }));
 
+  // The text on a project page runs on from under the facts to under the picture: break it where the two columns end level
+  const sheet = document.querySelector('.sheet');
+  if (sheet) {
+    const [a, b] = sheet.querySelectorAll('.story'), built = [a.innerHTML, b.innerHTML], whole = built.join('');
+    const deep = (el) => el.parentElement.getBoundingClientRect().height;
+    const spots = () => [...a.children].flatMap((p, n) => {
+      const list = n ? [[a, n]] : [], walk = document.createTreeWalker(p, NodeFilter.SHOW_TEXT);
+      while (walk.nextNode()) for (const m of walk.currentNode.data.matchAll(/ /g)) list.push([walk.currentNode, m.index]);
+      return list;
+    });
+    const cut = (k) => {
+      a.innerHTML = whole;
+      const all = spots(), r = document.createRange();
+      r.setStart(...all[k]);
+      r.setEnd(a, a.childNodes.length);
+      b.replaceChildren(r.extractContents());
+      return deep(a) - deep(b);
+    };
+    const photo = sheet.querySelector('.lead:not(.poster) img');
+    let last = 0;
+    const level = () => {
+      last = sheet.clientWidth;
+      [photo, a, b].forEach((el) => { if (el) el.style.cssText = ''; });
+      if (matchMedia('(max-width: 899px)').matches) { a.innerHTML = built[0]; b.innerHTML = built[1]; return; }
+      a.innerHTML = whole;
+      const end = spots().length - 1;
+      let lo = 0, hi = end;
+      while (lo < hi) { const mid = (lo + hi) >> 1; if (cut(mid) >= 0) hi = mid; else lo = mid + 1; }
+      // Near that point, take the most level break that leaves no single line of a paragraph alone
+      const line = parseFloat(getComputedStyle(a).lineHeight) || 26, short = (p) => p.getBoundingClientRect().height < line * 1.5;
+      let best = lo, least = Infinity;
+      for (let k = Math.max(0, lo - 30); k <= Math.min(end, lo + 30); k += 1) {
+        const off = Math.abs(cut(k)), split = b.textContent.startsWith(' ');
+        const score = off + (split && (short(a.lastElementChild) || short(b.firstElementChild)) ? 60 : 0);
+        if (score <= least) { least = score; best = k; }
+      }
+      const rest = cut(best);
+      // The few pixels left go to the photo, or above the text of the shorter column
+      if (photo && rest > -50 && rest < 50) photo.style.cssText = `height: ${photo.getBoundingClientRect().height + rest}px; object-fit: cover`;
+      else if (Math.abs(rest) < 50) { const el = rest > 0 ? b : a; el.style.marginTop = `${parseFloat(getComputedStyle(el).marginTop) + Math.abs(rest)}px`; }
+    };
+    new ResizeObserver(() => { if (sheet.clientWidth !== last) level(); }).observe(sheet);
+    level();
+    document.fonts.ready.then(level);
+  }
+
   // Program photos slide a row at a time, and go round at the ends
   const near = new IntersectionObserver((seen) => seen.forEach((s) => {
     if (!s.isIntersecting) return;
@@ -131,7 +177,7 @@
     document.querySelectorAll('.shots a, a.lead').forEach((a) => a.addEventListener('click', (e) => {
       if (e.metaKey || e.ctrlKey || e.shiftKey) return;
       e.preventDefault();
-      set = [...(a.closest('.shots') || document.querySelector('.work > section > .shots')).querySelectorAll('a')];
+      set = [...(a.closest('.shots') || document.querySelector('.install .shots')).querySelectorAll('a')];
       if (a.matches('.poster')) set.unshift(a);
       go(Math.max(0, set.findIndex((x) => x.href === a.href)));
       viewer.showModal();

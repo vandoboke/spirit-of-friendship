@@ -175,7 +175,7 @@ a.lead { display: block; }
 .talks ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
 .talks li { display: grid; grid-template-rows: subgrid; grid-row: span 3; row-gap: 0; align-content: start; }
 .talks h3 { margin-bottom: 4px; }
-.talks .people { font-style: italic; }
+.programs .people { font-style: italic; }
 .talks li > div:first-child { padding-bottom: 10px; }
 .talks .play, .talks iframe { margin-bottom: 12px; }
 .programs .time { font-weight: 600; }
@@ -185,9 +185,10 @@ a.lead { display: block; }
 .programs .motion img { object-fit: contain; }
 .programs .shots { grid-template-columns: repeat(4, 130px); margin-top: 12px; }
 .reel { display: grid; grid-template-columns: minmax(0, 544px) auto; gap: 18px; align-items: center; margin-top: 12px; }
-.programs .reel .shots { display: flex; margin: 0; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
-.programs .reel .shots::-webkit-scrollbar { display: none; }
+.reel .shots { display: flex; margin: 0; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.reel .shots::-webkit-scrollbar { display: none; }
 .reel li { flex: 0 0 calc((100% - 24px) / 4); scroll-snap-align: start; }
+.install .reel { grid-template-columns: minmax(0, 1fr) auto; margin: 0; }
 @media (max-width: 1040px) { .reel li { flex-basis: calc((100% - 16px) / 3); } }
 .reel .shots a:hover, .reel .shots a:focus-visible { outline-offset: -3px; }
 .reel .arrows { display: none; gap: 14px; }

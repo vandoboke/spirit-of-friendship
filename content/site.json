@@ -161,7 +161,7 @@
             "when": "29/09/2017, 18:00",
             "text": "Video ghi lại buổi khai mạc triển lãm Tinh thần bằng hữu, tổ chức cùng triển lãm cá nhân Thiên đường đã mất của Hoàng Thanh Vĩnh Phong.",
             "url": "https://www.youtube.com/watch?v=wpCMoj2gs5U",
-            "still": 14,
+            "still": "opening-video",
             "photos": "opening"
           },
           {
@@ -282,7 +282,7 @@
           {
             "name": "Tham quan triển lãm cùng giám tuyển",
             "when": "18/08/2018, 16:00 – 18:00",
-            "people": "Hướng dẫn: Lê Thuận Uyên",
+            "people": "Dẫn dắt: Lê Thuận Uyên",
             "text": "Giám tuyển đưa người xem qua tác phẩm và quá trình sáng tác của từng thành viên Gang of Five, và những điều đã giữ nhóm bền bỉ suốt ba thập kỷ.",
             "photos": "curator-tour"
           }
@@ -506,7 +506,7 @@
             "when": "29 September 2017, 6pm",
             "text": "A video record of the opening of Spirit of Friendship, held alongside Paradise Lost, a solo exhibition by Hoàng Thanh Vĩnh Phong.",
             "url": "https://www.youtube.com/watch?v=wpCMoj2gs5U",
-            "still": 14,
+            "still": "opening-video",
             "photos": "opening"
           },
           {
@@ -625,9 +625,9 @@
             "photos": "artist-talk"
           },
           {
-            "name": "Curator’s tour",
+            "name": "Exhibition tour with the curator",
             "when": "18 August 2018, 4 – 6pm",
-            "people": "Led by Lê Thuận Uyên",
+            "people": "Led by: Lê Thuận Uyên",
             "text": "The curator led visitors through the work and practice of each member of Gang of Five, and what has kept the group going for three decades.",
             "photos": "curator-tour"
           }
