@@ -185,7 +185,7 @@ a.lead { display: block; }
 .with-logo .logo { width: 270px; height: auto; justify-self: center; }
 .prose h1 { color: var(--red); font-size: 34px; margin-bottom: 26px; }
 .prose p + p, .prose blockquote { margin-top: 1.3em; }
-.prose blockquote { margin-left: 0; margin-right: 0; padding-top: 1.3em; border-top: 1px solid var(--rule); }
+.prose blockquote { margin: 1.8em 0 0; padding: 22px 24px; background: var(--cream); }
 .prose footer { margin-top: 1.3em; }
 .resource { padding-top: 40px; }
 .knot { width: 100%; height: auto; margin-bottom: 40px; }
