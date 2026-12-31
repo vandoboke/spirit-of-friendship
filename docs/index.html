@@ -127,6 +127,18 @@ img, svg { display: block; }
 .story { margin-top: 22px; }
 .story p + p { margin-top: .9em; }
 .sheet figure img { width: 100%; height: auto; }
+/* With a poster: facts beside it, then the text across the page in two columns */
+@media (min-width: 900px) {
+  .brief { padding-top: 26px; }
+  .brief .close { top: 26px; }
+  .brief header { margin-bottom: 18px; }
+  .brief h1 { max-width: none; font-size: 28px; text-wrap: balance; }
+  .brief .sheet { grid-template-columns: minmax(0, 1fr) 256px; gap: 22px 40px; }
+  .brief .sheet > div { display: contents; }
+  .brief figure { grid-area: 1 / 2; }
+  .brief .story { grid-column: 1 / -1; margin: 0; columns: 2; column-gap: 40px; }
+  .brief section:first-of-type { margin-top: 28px; }
+}
 .work section { border-top: 1px solid var(--rule); margin-top: 40px; padding-top: 20px; }
 .work h2 { font-size: 18px; margin-bottom: 16px; }
 .programs h3 { font-size: 17px; color: var(--red); margin: 2px 0 6px; }
@@ -381,6 +393,8 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .work h1 { font-size: 26px; }
   .sheet { grid-template-columns: minmax(0, 1fr); }
   .sheet > :nth-child(2) { order: -1; }
+  .brief .sheet { gap: 18px; }
+  .brief header { margin-bottom: 16px; }
   .sheet dl { grid-template-columns: 96px minmax(0, 1fr); }
   .faces { grid-template-columns: repeat(3, 1fr); }
   .shots { grid-template-columns: 1fr 1fr; }

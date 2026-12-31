@@ -168,7 +168,7 @@ function projectPage(p, i, lang) {
   const lead = poster
     ? `<a class="lead poster" href="${poster}"><img src="${poster}" width="${p.poster.width}" height="${p.poster.height}" alt="Poster: ${esc(p.name)}"></a>`
     : `<a class="lead" href="${shot(p.slug, 0, '').full}">${shot(p.slug, 0, `${p.name}, ${L.photo.toLowerCase()} 1`).big}</a>`;
-  const body = `<article class="work">
+  const body = `<article class="work${poster ? ' brief' : ''}">
 <a class="close" href="../projects.html?v=${version}" aria-label="${L.closeProject}" title="${L.closeProject}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
 <header><p class="year">${p.year}</p><h1>${esc(p.name)}</h1></header>
 <div class="sheet"><div><dl>${row(L.date, p.dates + (p.hours ? `, ${p.hours}` : ''))}${row(L.place, p.place)}${row(p.curators?.includes(',') ? L.curators : L.curator, p.curators)}${row(L.artists, p.artists)}${row(L.organisers, p.organisers)}</dl>

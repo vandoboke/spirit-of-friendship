@@ -131,6 +131,18 @@ img, svg { display: block; }
 .story { margin-top: 22px; }
 .story p + p { margin-top: .9em; }
 .sheet figure img { width: 100%; height: auto; }
+/* With a poster: facts beside it, then the text across the page in two columns */
+@media (min-width: 900px) {
+  .brief { padding-top: 26px; }
+  .brief .close { top: 26px; }
+  .brief header { margin-bottom: 18px; }
+  .brief h1 { max-width: none; font-size: 28px; text-wrap: balance; }
+  .brief .sheet { grid-template-columns: minmax(0, 1fr) 256px; gap: 22px 40px; }
+  .brief .sheet > div { display: contents; }
+  .brief figure { grid-area: 1 / 2; }
+  .brief .story { grid-column: 1 / -1; margin: 0; columns: 2; column-gap: 40px; }
+  .brief section:first-of-type { margin-top: 28px; }
+}
 .work section { border-top: 1px solid var(--rule); margin-top: 40px; padding-top: 20px; }
 .work h2 { font-size: 18px; margin-bottom: 16px; }
 .programs h3 { font-size: 17px; color: var(--red); margin: 2px 0 6px; }
@@ -385,6 +397,8 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .work h1 { font-size: 26px; }
   .sheet { grid-template-columns: minmax(0, 1fr); }
   .sheet > :nth-child(2) { order: -1; }
+  .brief .sheet { gap: 18px; }
+  .brief header { margin-bottom: 16px; }
   .sheet dl { grid-template-columns: 96px minmax(0, 1fr); }
   .faces { grid-template-columns: repeat(3, 1fr); }
   .shots { grid-template-columns: 1fr 1fr; }
@@ -437,7 +451,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Tìm nhóm hoặc nghệ sĩ" placeholder="Tìm nhóm hoặc nghệ sĩ" autocomplete="off" data-root="../" data-empty="Không tìm thấy nhóm nào.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/groups/chaap-collective.html?v=7d6bd948" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/chaap-collective.html?v=7d6bd948" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/groups/chaap-collective.html?v=69042de3" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/chaap-collective.html?v=69042de3" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
@@ -453,7 +467,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <div class="arrows"><button type="button" class="prev" aria-label="Trước"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="Tiếp"></button></div>
 </article>
 </main>
-<script src="../../assets/search-vi.js?v=7d6bd948" defer></script>
-<script src="../../assets/app.js?v=7d6bd948" defer></script>
+<script src="../../assets/search-vi.js?v=69042de3" defer></script>
+<script src="../../assets/app.js?v=69042de3" defer></script>
 </body>
 </html>

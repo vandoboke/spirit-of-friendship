@@ -131,6 +131,18 @@ img, svg { display: block; }
 .story { margin-top: 22px; }
 .story p + p { margin-top: .9em; }
 .sheet figure img { width: 100%; height: auto; }
+/* With a poster: facts beside it, then the text across the page in two columns */
+@media (min-width: 900px) {
+  .brief { padding-top: 26px; }
+  .brief .close { top: 26px; }
+  .brief header { margin-bottom: 18px; }
+  .brief h1 { max-width: none; font-size: 28px; text-wrap: balance; }
+  .brief .sheet { grid-template-columns: minmax(0, 1fr) 256px; gap: 22px 40px; }
+  .brief .sheet > div { display: contents; }
+  .brief figure { grid-area: 1 / 2; }
+  .brief .story { grid-column: 1 / -1; margin: 0; columns: 2; column-gap: 40px; }
+  .brief section:first-of-type { margin-top: 28px; }
+}
 .work section { border-top: 1px solid var(--rule); margin-top: 40px; padding-top: 20px; }
 .work h2 { font-size: 18px; margin-bottom: 16px; }
 .programs h3 { font-size: 17px; color: var(--red); margin: 2px 0 6px; }
@@ -385,6 +397,8 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .work h1 { font-size: 26px; }
   .sheet { grid-template-columns: minmax(0, 1fr); }
   .sheet > :nth-child(2) { order: -1; }
+  .brief .sheet { gap: 18px; }
+  .brief header { margin-bottom: 16px; }
   .sheet dl { grid-template-columns: 96px minmax(0, 1fr); }
   .faces { grid-template-columns: repeat(3, 1fr); }
   .shots { grid-template-columns: 1fr 1fr; }
@@ -437,12 +451,12 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Search groups or artists" placeholder="Search groups or artists" autocomplete="off" data-root="../" data-empty="No groups found.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/projects/spirit-of-friendship.html?v=7d6bd948" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/projects/spirit-of-friendship.html?v=7d6bd948" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/projects/spirit-of-friendship.html?v=69042de3" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/projects/spirit-of-friendship.html?v=69042de3" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
 <article class="work">
-<a class="close" href="../projects.html?v=7d6bd948" aria-label="Close, back to projects" title="Close, back to projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
+<a class="close" href="../projects.html?v=69042de3" aria-label="Close, back to projects" title="Close, back to projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
 <header><p class="year">2017</p><h1>Spirit of Friendship</h1></header>
 <div class="sheet"><div><dl><dt>Date</dt><dd>29 September – 26 November 2017</dd><dt>Venue</dt><dd>The Factory Contemporary Arts Centre, Ho Chi Minh City</dd><dt>Curators</dt><dd>Zoe Butt, Bill Nguyễn, Lê Thiên Bảo</dd><dt>Organised by</dt><dd>The Factory Contemporary Arts Centre</dd></dl>
 <div class="story"><p>Spirit of Friendship was the opening exhibition of the research project of the same name. It looked at friendship between artists as a driving force for experimental art in Vietnam, from 1975 to the time of the show.</p><p>Twenty-two artist groups from across the country were presented through interview excerpts, documentary photographs and videos, exhibition catalogues and a selection of artworks. The material showed how artists made room for themselves: in family living rooms, stilt houses, studios, bars and hostels.</p><p>Particular attention went to Salon Natasha, Nhà Sàn, Group of 10 and Sàn Art, which opened up new ways of making, discussing and sharing art with their communities. Its makers saw the exhibition as a first chapter, not a complete survey.</p></div></div>
@@ -455,7 +469,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 </article>
 <dialog class="viewer" aria-label="Photo"><img alt=""><button type="button" class="shut" aria-label="Close photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></button><div class="arrows"><button type="button" class="prev" aria-label="Previous photo"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="Next photo"></button></div></dialog>
 </main>
-<script src="../../assets/search-en.js?v=7d6bd948" defer></script>
-<script src="../../assets/app.js?v=7d6bd948" defer></script>
+<script src="../../assets/search-en.js?v=69042de3" defer></script>
+<script src="../../assets/app.js?v=69042de3" defer></script>
 </body>
 </html>
