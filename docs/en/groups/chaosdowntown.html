@@ -80,22 +80,22 @@ img, svg { display: block; }
 
 /* Projects: a dated line down the page, each row opens its own page */
 .projects { width: 100%; max-width: 980px; margin: 0 auto; padding: 0; list-style: none; }
-.projects h4, .work h2, .work h3, .work .year { font-family: var(--display); font-weight: 900; letter-spacing: .05em; text-transform: uppercase; line-height: 1.2; margin: 0; }
+.projects h2, .work h2, .work h3, .work .year { font-family: var(--display); font-weight: 900; letter-spacing: .05em; text-transform: uppercase; line-height: 1.2; margin: 0; }
 .entry { position: relative; display: grid; grid-template-columns: 120px 18px minmax(0, 1fr) 186px; gap: 0 26px; padding-bottom: 28px; }
 .entry::before { content: ''; position: absolute; top: 0; bottom: 0; left: 151px; width: 8px; background: radial-gradient(circle, var(--ink) 0 2.500px, transparent 3.100px) 0 0 / 8px 14px repeat-y; }
 .entry:first-child::before { top: 12px; }
 .entry:last-child { padding-bottom: 0; }
 .when { text-align: right; }
-.when h3 { font-size: 26px; line-height: 1; color: var(--red); }
-.when p { font-size: 13.500px; font-weight: 600; line-height: 1.35; margin-top: 4px; }
+.when .y { font: 900 26px/1 var(--display); letter-spacing: .05em; color: var(--red); }
+.when .y + p { font-size: 13.500px; font-weight: 600; line-height: 1.35; margin-top: 4px; }
 .dot { position: relative; width: 18px; height: 18px; margin-top: 1px; border-radius: 50%; background: var(--dot); box-shadow: 0 0 0 5px #fff; }
-.entry h4 { font-size: 18px; }
-.entry h4 a { text-decoration: none; }
-.entry h4 a::after { content: ''; position: absolute; inset: 0 0 28px 170px; z-index: 1; }
-.entry:last-child h4 a::after { bottom: 0; }
-.entry h4 a:focus-visible { outline: none; }
-.entry h4 a:focus-visible::after { outline: 3px solid var(--dot); outline-offset: 5px; }
-.entry:hover h4 a { text-decoration: underline; text-decoration-thickness: 2px; }
+.entry h2 { font-size: 18px; }
+.entry h2 a { text-decoration: none; }
+.entry h2 a::after { content: ''; position: absolute; inset: 0 0 28px 170px; z-index: 1; }
+.entry:last-child h2 a::after { bottom: 0; }
+.entry h2 a:focus-visible { outline: none; }
+.entry h2 a:focus-visible::after { outline: 3px solid var(--dot); outline-offset: 5px; }
+.entry:hover h2 a { text-decoration: underline; text-decoration-thickness: 2px; }
 .entry .about p { font-size: 14.500px; line-height: 1.5; margin-top: 5px; max-width: 34em; }
 .entry .about .at { font-size: 13.500px; color: #555; }
 .tile { display: block; aspect-ratio: 3 / 2; overflow: hidden; background: var(--cream); }
@@ -213,12 +213,10 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 .siblings span { display: block; font: 300 13px/1.5 'Lexend', Arial, sans-serif; letter-spacing: .02em; text-transform: none; }
 
 @media (min-width: 900px) {
+  .list main { padding: 34px var(--side) 70px; }
   .home main { justify-content: flex-end; padding: 20px var(--side) 70px; }
   .views { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; }
   .tabs { gap: clamp(30px, 5vw, 70px); font-size: 19px; margin-top: 36px; }
-  .on-projects .tabs { position: sticky; bottom: 0; z-index: 4; background: #fff; border-top: 2px solid var(--ink); margin-top: 0; padding: 22px 0 18px; }
-  .on-projects main { padding-top: 24px; padding-bottom: 0; }
-  .on-projects .views { justify-content: flex-start; padding-bottom: 28px; }
   .cols { display: flex; justify-content: center; gap: clamp(8px, 1.5vw, 21px); }
   .col { display: flex; flex-direction: column-reverse; align-items: center; gap: 34px; }
   .col ul { display: flex; flex-direction: column-reverse; gap: clamp(12px, 2.6vh, 25px); }
@@ -276,6 +274,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .tabs { position: sticky; top: 0; z-index: 4; background: #fff; border-bottom: 2px solid var(--ink); margin-top: 16px; justify-content: flex-start; gap: 20px; overflow-x: auto; padding: 0 var(--side); font-size: 15px; white-space: nowrap; }
   .tabs a { padding: 15px 0 11px; }
   .views { padding: 0 var(--side) 50px; }
+  .list main { padding: 28px var(--side) 50px; }
   .col, .city { display: grid; grid-template-columns: 62px 1fr; gap: 12px; padding: 16px 0; border-bottom: 1px solid var(--khaki); }
   .city { grid-template-columns: 1fr; }
   .col h3 { padding-top: 21px; }
@@ -289,14 +288,14 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .entry { grid-template-columns: 16px minmax(0, 1fr) 92px; gap: 6px 14px; padding-bottom: 32px; }
   .entry::before { left: 4px; }
   .when { grid-column: 2 / 4; grid-row: 1; text-align: left; display: flex; align-items: baseline; gap: 10px; }
-  .when h3 { font-size: 24px; }
-  .when p { margin: 0; }
+  .when .y { font-size: 24px; }
+  .when .y + p { margin: 0; }
   .dot { grid-column: 1; grid-row: 1; width: 16px; height: 16px; margin-top: 2px; }
   .entry .about { grid-column: 2; }
   .entry .tile { grid-column: 3; }
   .tile { aspect-ratio: 1; }
-  .entry h4 { font-size: 17px; }
-  .entry h4 a::after { left: 30px; bottom: 32px; }
+  .entry h2 { font-size: 17px; }
+  .entry h2 a::after { left: 30px; bottom: 32px; }
   .work { padding-top: 22px; padding-bottom: 30px; }
   .work .close { top: 12px; margin: 0; }
   .work h1 { font-size: 26px; }
@@ -334,6 +333,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <li><a href="../about.html">About</a></li>
 <li><a href="../resource.html">Resource</a></li>
 <li><a href="../index.html">Artist groups</a></li>
+<li><a href="../projects.html">Projects</a></li>
 </ul></nav>
 <div class="tools">
 <div class="search" role="search">
@@ -341,7 +341,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Search groups or artists" placeholder="Search groups or artists" autocomplete="off" data-root="../" data-empty="No groups found.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/groups/chaosdowntown.html?v=1410cf83" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/chaosdowntown.html?v=1410cf83" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/groups/chaosdowntown.html?v=8e6fb94a" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/chaosdowntown.html?v=8e6fb94a" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
@@ -358,7 +358,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 </article>
 <nav class="siblings" aria-label="Artist groups"><a href="sao-la.html"><span>Previous group</span>Sao La</a><a href="gang-of-five.html"><span>Next group</span>Gang of Five</a></nav>
 </main>
-<script src="../../assets/search-en.js?v=1410cf83" defer></script>
-<script src="../../assets/app.js?v=1410cf83" defer></script>
+<script src="../../assets/search-en.js?v=8e6fb94a" defer></script>
+<script src="../../assets/app.js?v=8e6fb94a" defer></script>
 </body>
 </html>
