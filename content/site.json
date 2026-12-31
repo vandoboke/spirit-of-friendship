@@ -55,14 +55,14 @@
       "play": "Phát video",
       "programs": "Public programs",
       "install": "Ảnh trưng bày",
-      "source": "Nguồn: The Factory",
+      "source": "Nguồn: The Factory Contemporary Arts Centre",
       "prevPhoto": "Ảnh trước",
       "nextPhoto": "Ảnh sau",
       "closePhoto": "Đóng ảnh"
     },
     "about": [
       "Được kiến tạo trên ‘tinh thần bằng hữu’, trang web song ngữ này mong muốn hoạt động như một kho lưu trữ mang tính lịch sử - biên khảo vẫn đang được tiếp diễn, nhằm ghi chép lại và vinh danh vai trò cũng như đóng góp của tình bạn giữa các nghệ sĩ như là chất dẫn đã và vẫn đang tiếp tục thúc đẩy sự phát triển của ngôn ngữ nghệ thuật thử nghiệm ở Việt Nam.",
-      "Đồng thời, đây cũng là diễn đàn liên tục cập nhập và chia sẻ với công chúng về các triển lãm, các dự án liên quan, các hoạt động giáo dục, được khởi xướng bởi [Trung tâm Nghệ thuật Đương đại The Factory](https://factoryartscentre.com/), nhằm gợi nhắc và phân tích lịch sử nghệ thuật Việt Nam. Diễn đàn này khởi động cùng với triển lãm ‘Tinh thần bằng hữu’ diễn ra tại The Factory năm 2017, nhằm khảo sát những tình bạn nghệ sĩ sau năm 1975. Tuy vậy, với hình thái liên tục cập nhật, diễn đàn nỗ lực đào sâu và tìm hiểu cả về những cộng đồng nghệ sĩ hoạt động trước năm 1975.",
+      "Đồng thời, đây cũng là diễn đàn liên tục cập nhập và chia sẻ với công chúng về các triển lãm, các dự án liên quan, các hoạt động giáo dục, được khởi xướng bởi [The Factory Contemporary Arts Centre](https://factoryartscentre.com/), nhằm gợi nhắc và phân tích lịch sử nghệ thuật Việt Nam. Diễn đàn này khởi động cùng với triển lãm ‘Tinh thần bằng hữu’ diễn ra tại The Factory Contemporary Arts Centre năm 2017, nhằm khảo sát những tình bạn nghệ sĩ sau năm 1975. Tuy vậy, với hình thái liên tục cập nhật, diễn đàn nỗ lực đào sâu và tìm hiểu cả về những cộng đồng nghệ sĩ hoạt động trước năm 1975.",
       "Ở trang web này, bạn sẽ tìm thấy thông tin tiểu sử của từng nhóm nghệ sĩ, những trích đoạn phỏng vấn với các cá nhân nghệ sĩ, hình ảnh và video lưu trữ tư liệu, thông tin về các triển lãm và dự án liên quan, biểu đồ thời gian với các cột mốc phát triển quan trọng, và cả những bài viết sáng tạo và tiểu luận phản biện về quang cảnh nghệ thuật độc đáo này."
     ],
     "aboutQuote": [
@@ -117,10 +117,10 @@
         "name": "Tinh thần bằng hữu",
         "about": "Triển lãm mở đầu dự án, giới thiệu hoạt động của các nhóm nghệ sĩ Việt Nam từ năm 1975.",
         "curators": "Zoe Butt, Bill Nguyễn, Lê Thiên Bảo",
-        "place": "The Factory, TP. Hồ Chí Minh",
+        "place": "The Factory Contemporary Arts Centre, TP. Hồ Chí Minh",
         "dates": "29/09 – 26/11/2017",
         "slug": "spirit-of-friendship",
-        "organisers": "Trung tâm Nghệ thuật Đương đại The Factory",
+        "organisers": "The Factory Contemporary Arts Centre",
         "text": [
           "Tinh thần bằng hữu là triển lãm mở đầu cho dự án nghiên cứu cùng tên. Triển lãm nhìn lại những tình bạn giữa nghệ sĩ như một động lực của nghệ thuật thử nghiệm ở Việt Nam, từ năm 1975 đến thời điểm trưng bày.",
           "Hai mươi hai nhóm nghệ sĩ từ nhiều nơi trong nước góp mặt qua trích đoạn phỏng vấn, ảnh và video tư liệu, ca-ta-lô triển lãm và một số tác phẩm. Các tư liệu cho thấy nghệ sĩ đã tự tạo không gian cho mình ra sao: trong phòng khách gia đình, nhà sàn, xưởng vẽ, quán bar hay nhà nghỉ.",
@@ -219,13 +219,13 @@
         "name": "Gang of Five Lạc bước tân kỳ",
         "about": "Triển lãm nhìn lại hơn ba thập kỷ sáng tác của năm hoạ sĩ, phối hợp cùng Art Vietnam (Hà Nội).",
         "curators": "Lê Thuận Uyên",
-        "place": "The Factory, TP. Hồ Chí Minh",
+        "place": "The Factory Contemporary Arts Centre, TP. Hồ Chí Minh",
         "dates": "20/07 – 09/09/2018",
         "slug": "gang-of-five-chancing-modern",
         "groups": [
           "gang-of-five"
         ],
-        "organisers": "The Factory (TP. Hồ Chí Minh) và Art Vietnam (Hà Nội)",
+        "organisers": "The Factory Contemporary Arts Centre (TP. Hồ Chí Minh) và Art Vietnam (Hà Nội)",
         "artists": "Hồng Việt Dũng, Hà Trí Hiếu, Đặng Xuân Hoà, Trần Lương, Phạm Quang Vinh",
         "text": [
           "Triển lãm khảo sát hơn ba thập kỷ sáng tác của năm hoạ sĩ Gang of Five, nhóm hình thành ở Hà Nội vào nửa sau thập niên 1980. Trong bối cảnh sau Đổi Mới, họ rời khỏi khuôn mẫu Hiện thực Xã hội chủ nghĩa để đi về phía trừu tượng và biểu hiện, với cái nhìn cá nhân về con người và đời thường.",
@@ -277,7 +277,7 @@
           "Năm 2021, Tinh thần bằng hữu được giới thiệu trong ‘Lặp lại để lắng nghe sâu sắc’, triển lãm mở màn của Triển lãm tam niên Xuyên-Đông Nam Á lần thứ nhất, do giám tuyển Biljana Ciric xây dựng.",
           "Thay vì xem Đông Nam Á là một khu vực thống nhất, triển lãm tìm đến những mối quan hệ đã làm nên đời sống nghệ thuật ở từng nơi, và coi nghệ thuật là một phần của đời sống hơn là một hệ thống. Biljana Ciric dựa trên nhiều thập kỷ nghiên cứu và kết bạn của chính mình trong vùng. Ở những nơi thiếu thể chế và sự hỗ trợ, tình bạn mở ra chỗ cho nghiên cứu, trò chuyện và lắng nghe.",
           "Ra đời giữa đại dịch, dự án còn đặt câu hỏi triển lãm tạo ra tri thức thế nào khi con người phải xa cách, và làm sao để chăm sóc nhau từ xa. Lặp lại ở đây là một lựa chọn chủ động: dựng lại những triển lãm và sự kiện quan trọng để đọc lại chúng trong hiện tại, cùng với cộng đồng đã làm nên chúng.",
-          "Hai dự án được trình bày cạnh nhau. Womanifesto là sự kiện nghệ thuật quốc tế dành cho phụ nữ, do một nhóm nữ nghệ sĩ lập ra ở Thái Lan năm 1995. Tinh thần bằng hữu là dự án nghiên cứu và triển lãm do Zoe Butt, Bill Nguyễn và Lê Thiên Bảo khởi đầu tại The Factory năm 2017, với đóng góp sau này của Vân Đỗ và Lê Thuận Uyên, về vai trò của tình bạn giữa các nghệ sĩ trong nghệ thuật thử nghiệm ở Việt Nam từ năm 1975.",
+          "Hai dự án được trình bày cạnh nhau. Womanifesto là sự kiện nghệ thuật quốc tế dành cho phụ nữ, do một nhóm nữ nghệ sĩ lập ra ở Thái Lan năm 1995. Tinh thần bằng hữu là dự án nghiên cứu và triển lãm do Zoe Butt, Bill Nguyễn và Lê Thiên Bảo khởi đầu tại The Factory Contemporary Arts Centre năm 2017, với đóng góp sau này của Vân Đỗ và Lê Thuận Uyên, về vai trò của tình bạn giữa các nghệ sĩ trong nghệ thuật thử nghiệm ở Việt Nam từ năm 1975.",
           "Triển lãm tam niên là nền tảng nghiên cứu của Bảo tàng Nghệ thuật, Đại học Nghệ thuật Quảng Châu, nối vùng châu thổ Châu Giang và miền nam Trung Quốc với Đông Nam Á qua triển lãm, thảo luận, lưu trữ và xuất bản. Chương trình dự kiến kéo dài một năm, với triển lãm này là dự án đầu tiên và dự án thứ hai vào cuối năm 2021."
         ],
         "sources": [
@@ -349,14 +349,14 @@
       "play": "Play video",
       "programs": "Public programs",
       "install": "Installation views",
-      "source": "Source: The Factory",
+      "source": "Source: The Factory Contemporary Arts Centre",
       "prevPhoto": "Previous photo",
       "nextPhoto": "Next photo",
       "closePhoto": "Close photo"
     },
     "about": [
       "This website is created in the ‘spirit of friendship’, endeavoring to be an ongoing historical archive documenting the role and contribution of artist friendships in furthering the development of experimental languages in Vietnam.",
-      "As an online bilingual resource, it is also conceived as an ongoing program platform of [The Factory Contemporary Arts Centre](https://factoryartscentre.com/language/en/home/) - whereby exhibitions, relevant projects and educational activities are created in order to recall and analyse Vietnam’s artistic history. This platform was initially launched with the ‘Spirit of Friendship’ exhibition at The Factory in 2017, surveying artistic friendships post 1975, however as an ongoing program platform it seeks to dig deeper, looking also at pre-75 artistic communities.",
+      "As an online bilingual resource, it is also conceived as an ongoing program platform of [The Factory Contemporary Arts Centre](https://factoryartscentre.com/language/en/home/) - whereby exhibitions, relevant projects and educational activities are created in order to recall and analyse Vietnam’s artistic history. This platform was initially launched with the ‘Spirit of Friendship’ exhibition at The Factory Contemporary Arts Centre in 2017, surveying artistic friendships post 1975, however as an ongoing program platform it seeks to dig deeper, looking also at pre-75 artistic communities.",
       "On this site, you will find artist-group biographical information, quotes from various artists, documentary imagery and video, related exhibition histories and projects, historical timeline (with relevant social milestones), critical essays and creative writing on this unique artistic landscape."
     ],
     "aboutQuote": [
@@ -411,7 +411,7 @@
         "name": "Spirit of Friendship",
         "about": "The project’s opening exhibition, introducing the work of artist groups across Vietnam since 1975.",
         "curators": "Zoe Butt, Bill Nguyễn, Lê Thiên Bảo",
-        "place": "The Factory, Ho Chi Minh City",
+        "place": "The Factory Contemporary Arts Centre, Ho Chi Minh City",
         "dates": "29 September – 26 November 2017",
         "slug": "spirit-of-friendship",
         "organisers": "The Factory Contemporary Arts Centre",
@@ -513,13 +513,13 @@
         "name": "Gang of Five Chancing Modern",
         "about": "An exhibition looking back on more than three decades of work by the five painters, co-presented with Art Vietnam (Hanoi).",
         "curators": "Lê Thuận Uyên",
-        "place": "The Factory, Ho Chi Minh City",
+        "place": "The Factory Contemporary Arts Centre, Ho Chi Minh City",
         "dates": "20 July – 9 September 2018",
         "slug": "gang-of-five-chancing-modern",
         "groups": [
           "gang-of-five"
         ],
-        "organisers": "The Factory (Ho Chi Minh City) and Art Vietnam (Hanoi)",
+        "organisers": "The Factory Contemporary Arts Centre (Ho Chi Minh City) and Art Vietnam (Hanoi)",
         "artists": "Hồng Việt Dũng, Hà Trí Hiếu, Đặng Xuân Hoà, Trần Lương, Phạm Quang Vinh",
         "text": [
           "The exhibition surveyed more than three decades of work by the five painters of Gang of Five, a group formed in Hanoi in the second half of the 1980s. In the years after Đổi Mới they moved away from Socialist Realism towards abstraction and expressionism, with a personal view of people and everyday life.",
@@ -571,7 +571,7 @@
           "In 2021 Spirit of Friendship was presented in ‘Repetition as a gesture towards deep listening’, the inaugural exhibition of the First Trans-Southeast Asia Triennial, conceived by curator Biljana Ciric.",
           "Rather than treating Southeast Asia as a single region, the exhibition turned to the relationships that have shaped art scenes in particular places, and to art as a part of life more than a system. Ciric drew on decades of personal research and friendships across the region. Where institutions and support were missing, friendship made space for research, conversation and listening.",
           "Made during the pandemic, the project also asked how exhibitions produce knowledge when people are kept apart, and how care might be practised from a distance. Repetition here was an active position: important exhibitions and events were restaged so that they could be read again in the present, together with the communities that made them.",
-          "Two projects were shown side by side. Womanifesto is an international women’s art event founded in Thailand in 1995 by a group of women artists. Spirit of Friendship is the research project and exhibition begun at The Factory in 2017 by Zoe Butt, Bill Nguyễn and Lê Thiên Bảo, with later contributions from Vân Đỗ and Lê Thuận Uyên, on the part artists’ friendships have played in experimental art in Vietnam since 1975.",
+          "Two projects were shown side by side. Womanifesto is an international women’s art event founded in Thailand in 1995 by a group of women artists. Spirit of Friendship is the research project and exhibition begun at The Factory Contemporary Arts Centre in 2017 by Zoe Butt, Bill Nguyễn and Lê Thiên Bảo, with later contributions from Vân Đỗ and Lê Thuận Uyên, on the part artists’ friendships have played in experimental art in Vietnam since 1975.",
           "The Triennial is a research platform of the Art Museum of Guangzhou Academy of Fine Arts, linking the Pearl River Delta and southern China with Southeast Asia through exhibitions, discussions, archives and publications. It was planned to run for a year, with this exhibition as its first project and a second due at the end of 2021."
         ],
         "sources": [
