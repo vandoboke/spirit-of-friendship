@@ -297,15 +297,15 @@
       }
     ],
     "criteria": {
-      "title": "Tiêu chí lựa chọn nhóm nghệ sĩ",
+      "title": "Tiêu chí xác định các nhóm nghệ sĩ",
       "items": [
-        "Các nghệ sĩ cùng chia sẻ thời gian và không gian để suy nghĩ về các ý tưởng nghệ thuật, và được cộng đồng của mình biết đến như một nhóm cùng làm việc, vui chơi và suy nghĩ",
-        "Tình bạn giữa các nghệ sĩ, vừa là cách khởi xướng hoạt động nghệ thuật dưới một danh tính chung, vừa duy trì sự tồn tại của nhóm",
-        "Thúc đẩy ngôn ngữ thử nghiệm trong thực hành nghệ thuật đương đại",
-        "Cùng nhau thực hiện các dự án cụ thể, hữu hình (hơn một lần)",
-        "Tập trung vào nghệ thuật thị giác",
-        "Tập trung vào giai đoạn sau 1975",
-        "Hoạt động ít nhất hai năm"
+        "Các nghệ sĩ cùng dành thời gian và chia sẻ không gian để phát triển ý tưởng nghệ thuật, và được cộng đồng biết đến như một nhóm cùng làm việc, cùng chơi và cùng suy nghĩ.",
+        "Tình bạn giữa các nghệ sĩ là nền tảng để họ khởi xướng hoạt động nghệ thuật dưới một danh xưng chung và duy trì sự tồn tại của nhóm.",
+        "Mở rộng ngôn ngữ thử nghiệm trong thực hành nghệ thuật đương đại.",
+        "Cùng thực hiện ít nhất hai dự án có hình thức vật chất.",
+        "Tập trung vào nghệ thuật thị giác.",
+        "Hoạt động trong giai đoạn sau năm 1975.",
+        "Hoạt động ít nhất hai năm."
       ]
     }
   },
