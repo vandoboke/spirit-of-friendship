@@ -40,12 +40,10 @@
       "essays": "Bài viết",
       "curators": "Giám tuyển",
       "curator": "Giám tuyển",
-      "minutes": "phút",
       "place": "Địa điểm",
       "date": "Thời gian",
       "organisers": "Tổ chức",
       "artists": "Nghệ sĩ",
-      "moderator": "Điều phối",
       "taking": "Các nhóm nghệ sĩ tham gia",
       "aboutGroup": "Về nhóm nghệ sĩ",
       "closeProject": "Đóng, về danh sách dự án",
@@ -155,38 +153,30 @@
             "text": "Chuỗi toạ đàm nằm trong chương trình cộng đồng của triển lãm Tinh thần bằng hữu. Nghệ sĩ, giám tuyển, chủ phòng tranh và người làm văn hoá cùng nhìn lại nghệ thuật thử nghiệm ở Việt Nam từ sau năm 1975, và những khó khăn khi làm nghề trong điều kiện còn thiếu hạ tầng hỗ trợ. Ngày toạ đàm gồm bốn phiên và khép lại bằng phần tổng kết của Lee Weng-Choy.",
             "id": "talk-fest",
             "photos": "talk-fest",
-            "videos": [
+            "talks": [
               {
-                "title": "Việt Nam cuối những năm 1990: Khai phá chất liệu mới, cơ thể mới, không gian mới",
-                "url": "https://www.youtube.com/watch?v=uPMZMCl5df0",
-                "minutes": 93,
-                "time": "10:00 – 11:30",
-                "speakers": "Trần Thị Huỳnh Nga, Ly Hoàng Ly, Richard Streitmatter-Trần",
-                "moderator": "Bill Nguyễn"
+                "name": "Việt Nam cuối những năm 1990: Khai phá chất liệu mới, cơ thể mới, không gian mới",
+                "when": "04/11/2017, 10:00 – 11:30",
+                "people": "Diễn giả: Trần Thị Huỳnh Nga, Ly Hoàng Ly, Richard Streitmatter-Trần. Điều phối: Bill Nguyễn",
+                "url": "https://www.youtube.com/watch?v=uPMZMCl5df0"
               },
               {
-                "title": "Tôi là nghệ sĩ và tôi giám tuyển",
-                "url": "https://www.youtube.com/watch?v=Wk1TCC7k3pc",
-                "minutes": 100,
-                "time": "11:45 – 13:15",
-                "speakers": "Trần Lương, Trương Quế Chi, Nguyễn Mạnh Hùng",
-                "moderator": "Arlette Quỳnh-Anh Trần"
+                "name": "Tôi là nghệ sĩ và tôi giám tuyển",
+                "when": "04/11/2017, 11:45 – 13:15",
+                "people": "Diễn giả: Trần Lương, Trương Quế Chi, Nguyễn Mạnh Hùng. Điều phối: Arlette Quỳnh-Anh Trần",
+                "url": "https://www.youtube.com/watch?v=Wk1TCC7k3pc"
               },
               {
-                "title": "Thương mại nghệ thuật giúp gì cho thử nghiệm nghệ thuật?",
-                "url": "https://www.youtube.com/watch?v=UzjNT8-RGEs",
-                "minutes": 87,
-                "time": "14:30 – 16:00",
-                "speakers": "Suzanne Lecht, Quỳnh Phạm, Tuấn Andrew Nguyễn",
-                "moderator": "Zoe Butt"
+                "name": "Thương mại nghệ thuật giúp gì cho thử nghiệm nghệ thuật?",
+                "when": "04/11/2017, 14:30 – 16:00",
+                "people": "Diễn giả: Suzanne Lecht, Quỳnh Phạm, Tuấn Andrew Nguyễn. Điều phối: Zoe Butt",
+                "url": "https://www.youtube.com/watch?v=UzjNT8-RGEs"
               },
               {
-                "title": "Việt Nam có quan tâm đến khán giả nghệ thuật?",
-                "url": "https://www.youtube.com/watch?v=oiz__gc8krg",
-                "minutes": 112,
-                "time": "16:15 – 17:30",
-                "speakers": "Trần Lương, Natasha Kraevskaia, Nguyễn Thế Thanh",
-                "moderator": "Zoe Butt"
+                "name": "Việt Nam có quan tâm đến khán giả nghệ thuật?",
+                "when": "04/11/2017, 16:15 – 17:30",
+                "people": "Diễn giả: Trần Lương, Natasha Kraevskaia, Nguyễn Thế Thanh. Điều phối: Zoe Butt",
+                "url": "https://www.youtube.com/watch?v=oiz__gc8krg"
               }
             ]
           }
@@ -316,12 +306,10 @@
       "essays": "Essays",
       "curators": "Curators",
       "curator": "Curator",
-      "minutes": "min",
       "place": "Venue",
       "date": "Date",
       "organisers": "Organised by",
       "artists": "Artists",
-      "moderator": "Moderator",
       "taking": "Participating artist groups",
       "aboutGroup": "About the group",
       "closeProject": "Close, back to projects",
@@ -434,38 +422,30 @@
             "text": "The talks were part of the public programme of the Spirit of Friendship exhibition. Artists, curators, gallerists and cultural workers looked back at experimental art in Vietnam since 1975, and at the difficulty of working with little supporting infrastructure. The day was made up of four panels and closed with a summary by Lee Weng-Choy.",
             "id": "talk-fest",
             "photos": "talk-fest",
-            "videos": [
+            "talks": [
               {
-                "title": "Vietnam in the late 1990s: Discovering new media, new bodies, new space",
-                "url": "https://www.youtube.com/watch?v=uPMZMCl5df0",
-                "minutes": 93,
-                "time": "10:00 – 11:30",
-                "speakers": "Trần Thị Huỳnh Nga, Ly Hoàng Ly, Richard Streitmatter-Trần",
-                "moderator": "Bill Nguyễn"
+                "name": "Vietnam in the late 1990s: Discovering new media, new bodies, new space",
+                "when": "4 November 2017, 10:00 – 11:30",
+                "people": "Speakers: Trần Thị Huỳnh Nga, Ly Hoàng Ly, Richard Streitmatter-Trần. Moderator: Bill Nguyễn",
+                "url": "https://www.youtube.com/watch?v=uPMZMCl5df0"
               },
               {
-                "title": "I’m an artist and I curate",
-                "url": "https://www.youtube.com/watch?v=Wk1TCC7k3pc",
-                "minutes": 100,
-                "time": "11:45 – 13:15",
-                "speakers": "Trần Lương, Trương Quế Chi, Nguyễn Mạnh Hùng",
-                "moderator": "Arlette Quỳnh-Anh Trần"
+                "name": "I’m an artist and I curate",
+                "when": "4 November 2017, 11:45 – 13:15",
+                "people": "Speakers: Trần Lương, Trương Quế Chi, Nguyễn Mạnh Hùng. Moderator: Arlette Quỳnh-Anh Trần",
+                "url": "https://www.youtube.com/watch?v=Wk1TCC7k3pc"
               },
               {
-                "title": "Can commercialism support experimentation?",
-                "url": "https://www.youtube.com/watch?v=UzjNT8-RGEs",
-                "minutes": 87,
-                "time": "14:30 – 16:00",
-                "speakers": "Suzanne Lecht, Quỳnh Phạm, Tuấn Andrew Nguyễn",
-                "moderator": "Zoe Butt"
+                "name": "Can commercialism support experimentation?",
+                "when": "4 November 2017, 14:30 – 16:00",
+                "people": "Speakers: Suzanne Lecht, Quỳnh Phạm, Tuấn Andrew Nguyễn. Moderator: Zoe Butt",
+                "url": "https://www.youtube.com/watch?v=UzjNT8-RGEs"
               },
               {
-                "title": "Does Vietnam care about audiences for art?",
-                "url": "https://www.youtube.com/watch?v=oiz__gc8krg",
-                "minutes": 112,
-                "time": "16:15 – 17:30",
-                "speakers": "Trần Lương, Natasha Kraevskaia, Nguyễn Thế Thanh",
-                "moderator": "Zoe Butt"
+                "name": "Does Vietnam care about audiences for art?",
+                "when": "4 November 2017, 16:15 – 17:30",
+                "people": "Speakers: Trần Lương, Natasha Kraevskaia, Nguyễn Thế Thanh. Moderator: Zoe Butt",
+                "url": "https://www.youtube.com/watch?v=oiz__gc8krg"
               }
             ]
           }

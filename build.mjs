@@ -82,7 +82,7 @@ ${body}
 
 const bySlug = (s) => groups.find((g) => g.slug === s);
 const videoId = (url) => new URL(url).searchParams.get('v');
-const frame = (url) => { const u = `https://i.ytimg.com/vi/${videoId(url)}/`; return `<img src="${u}mqdefault.jpg" srcset="${u}mqdefault.jpg 320w, ${u}maxresdefault.jpg 1280w" sizes="(min-width: 900px) 530px, 90vw" width="320" height="180" alt="" referrerpolicy="no-referrer">`; };
+const frame = (url) => { const u = `https://i.ytimg.com/vi/${videoId(url)}/`; return `<img src="${u}mqdefault.jpg" srcset="${u}mqdefault.jpg 320w, ${u}maxresdefault.jpg 1280w" sizes="(min-width: 900px) 340px, 90vw" width="320" height="180" alt="" referrerpolicy="no-referrer">`; };
 const square = (g, lang) => {
   const t = g[lang];
   return `<li><a class="sq" href="groups/${g.slug}.html"><span class="sq-name">${esc(t.name)}</span><img src="../assets/images/${g.images[0].file}-t.webp" width="320" height="320" alt=""></a></li>`;
@@ -153,13 +153,12 @@ function projectPage(p, i, lang) {
     return { full: `${f}.webp`, big: `<img src="${f}.webp" width="${w}" height="${h}" alt="${esc(alt)}">`, small: `<img src="${f}-t.webp" width="600" height="400" alt="${esc(alt)}" loading="lazy">` };
   };
   const gallery = (key, name) => `<ul class="shots">${photos[key].map((_, n) => { const s = shot(key, n, `${name}, ${L.photo.toLowerCase()} ${n + 1}`); return `<li><a href="${s.full}">${s.small}</a></li>`; }).join('')}</ul>`;
-  const player = (url, title, note = '', still = frame(url)) => `<a class="play" href="${url}" data-video="${videoId(url)}" aria-label="${esc(`${L.play}: ${title}`)}">${still}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>${note && `<small>${note}</small>`}</a>`;
-  const panel = (v) => `<li>${player(v.url, v.title, `${v.minutes} ${L.minutes}`)}<p class="time">${esc(v.time)}</p><h3>${esc(v.title)}</h3><p>${esc(v.speakers)}</p><p>${L.moderator}: ${esc(v.moderator)}</p></li>`;
+  const player = (url, title, still = frame(url)) => `<a class="play" href="${url}" data-video="${videoId(url)}" aria-label="${esc(`${L.play}: ${title}`)}">${still}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></a>`;
+  // Every program, and every talk within one, is the same row: picture or video on the left, words on the right
   const program = (v) => {
-    const words = `<p class="time">${esc(v.when)}</p><h3>${esc(v.name)}</h3>${v.people ? `<p>${esc(v.people)}</p>` : ''}<p>${esc(v.text)}</p>`;
-    if (v.videos) return `<li class="wide" id="${v.id}">${words}<ol class="videos">${v.videos.map(panel).join('')}</ol>${gallery(v.photos, v.name)}</li>`;
-    const media = v.url ? player(v.url, v.name, '', v.still && shot(p.slug, v.still - 1, '').small) : `<span class="tile">${shot(v.photos, 0, v.name).small}</span>`;
-    return `<li><div>${media}</div><div>${words}${v.photos ? gallery(v.photos, v.name) : ''}</div></li>`;
+    const media = v.url ? player(v.url, v.name, v.still ? shot(p.slug, v.still - 1, '').small : undefined) : `<span class="tile">${shot(v.photos, 0, v.name).small}</span>`;
+    const row = `<li${v.id ? ` id="${v.id}"` : ''}><div>${media}</div><div><p class="time">${esc(v.when)}</p><h3>${esc(v.name)}</h3>${v.people ? `<p>${esc(v.people)}</p>` : ''}${v.text ? `<p>${esc(v.text)}</p>` : ''}${v.photos ? gallery(v.photos, v.name) : ''}</div></li>`;
+    return row + (v.talks || []).map(program).join('');
   };
   const body = `<article class="work">
 <a class="close" href="../projects.html?v=${version}" aria-label="${L.closeProject}" title="${L.closeProject}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
