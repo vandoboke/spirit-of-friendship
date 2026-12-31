@@ -1,0 +1,67 @@
+{
+  "order": 15,
+  "slug": "new-space-arts-foundation",
+  "year": 2008,
+  "yearEnd": null,
+  "cities": [
+    "hue"
+  ],
+  "vi": {
+    "name": "New Space Arts Foundation",
+    "title": "New Space Arts Foundation",
+    "location": "Thành phố Huế",
+    "established": "2008",
+    "disbanded": "",
+    "info": [
+      "Thành viên: Lê Ngọc Thanh và Lê Đức Hải"
+    ],
+    "quotes": [
+      {
+        "text": [
+          "‘Chúng tôi là anh em song sinh, nhưng từ khi sinh ra đến giờ, chúng tôi vẫn coi nhau như là hai người bạn. Trước đây thỉnh thoảng chúng tôi có làm chung tác phẩm, nhưng không dành hết toàn bộ. Năm 2008 chúng tôi quyết định làm việc và sáng tác chung. Ngoài tình bạn, anh em chúng tôi lại cùng chung huyết thống nên sự gắn kết càng ngày càng keo sơn. Tác phẩm video ‘Chạm Tới Biển’ (2011) là hành trình anh em chúng tôi từ Huế (nơi chúng tôi đang làm việc và sinh sống – Miền nam) trở về Quảng Bình (Quê hương bản quán – Miền Bắc) theo đường bờ biển. Quá trình làm việc với thời gian ba tháng đã phần nào đã cung cấp cho chúng tôi thêm thông tin khái quát về lịch sử dân tộc; đặt biệt là bối cảnh xã hội nơi chúng tôi đang sống. Tác phẩm một phần nào đó đã đánh thức và hồi sinh năng lượng cho anh em chúng tôi.’"
+        ],
+        "author": "Lê Ngọc Thanh và Lê Đức Hải"
+      }
+    ],
+    "credit": ""
+  },
+  "en": {
+    "name": "New Space Arts Foundation",
+    "title": "New Space Arts Foundation",
+    "location": "Hue City",
+    "established": "2008",
+    "disbanded": "",
+    "info": [
+      "Members: Lê Ngọc Thanh and Lê Đức Hải"
+    ],
+    "quotes": [
+      {
+        "text": [
+          "‘Even though we were born as twin brothers, we have always considered each other also as friends. Before, we sometimes co-produced works, but not frequently. In 2008, we decided to really collaborate and worked together. As brothers we are tied by blood, so our connection runs deeper by days. The video project ‘Into the Sea’ (2011) depicts our journey from Hue (where we are working and living – the South) to Quang Binh (our homeland – the North) using the coastal route. The three-month endeavor provided us with more general information on the history of our own country, especially the social contexts of where we are living. In a way, this work has awakened and revitalized our energy.’"
+        ],
+        "author": "Lê Ngọc Thanh and Lê Đức Hải"
+      }
+    ],
+    "credit": ""
+  },
+  "images": [
+    {
+      "file": "15-1",
+      "width": 1600,
+      "height": 1067,
+      "caption": {
+        "vi": "Anh em nhà Lê chuẩn bị cho dự án ‘365 ngày' trong studio của họ (Ảnh chụp cung cấp bởi Lê Bros)",
+        "en": "The Lê brothers working on the ‘365 days project’ in their studio (Photo courtesy of Lê Bros)"
+      }
+    },
+    {
+      "file": "15-2",
+      "width": 1600,
+      "height": 1200,
+      "caption": {
+        "vi": "Trong lúc thực hiện dự án ‘Chạm tới biển' (Ảnh chụp cung cấp bởi Lê Bros)",
+        "en": "During the making of the project ‘Into the sea’ (Photo courtesy of Lê Bros)"
+      }
+    }
+  ]
+}

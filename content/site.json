@@ -1,0 +1,70 @@
+{
+  "baseUrl": "https://vandoboke.github.io/spirit-of-friendship",
+  "vi": {
+    "siteName": "Tinh thần bằng hữu",
+    "description": "Kho lưu trữ song ngữ về tình bạn giữa các nghệ sĩ và sự phát triển của ngôn ngữ nghệ thuật thử nghiệm ở Việt Nam.",
+    "menu": { "about": "Giới thiệu", "resource": "Tham khảo", "groups": "Nhóm nghệ sĩ" },
+    "tabs": { "time": "Thời gian", "alpha": "Bảng chữ cái", "geo": "Địa lý", "projects": "Dự án" },
+    "cities": { "hanoi": "Hà Nội", "hue": "Huế", "hcmc": "TP. Hồ Chí Minh" },
+    "labels": {
+      "established": "Thành lập", "disbanded": "Ngưng hoạt động", "search": "Tìm nhóm hoặc nghệ sĩ", "noResults": "Không tìm thấy nhóm nào.",
+      "close": "Đóng, về danh sách nhóm", "prev": "Trước", "next": "Tiếp", "prevGroup": "Nhóm trước", "nextGroup": "Nhóm sau",
+      "timeline": "Niên biểu lịch sử", "pdf": "Đọc toàn văn (PDF)", "timelinePdf": "Tải niên biểu (PDF)", "viewTimeline": "Xem niên biểu", "founded": "Nhóm thành lập năm này:", "skip": "Tới nội dung chính", "years": "Chọn năm", "photo": "Ảnh"
+    },
+    "about": [
+      "Được kiến tạo trên ‘tinh thần bằng hữu’, trang web song ngữ này mong muốn hoạt động như một kho lưu trữ mang tính lịch sử - biên khảo vẫn đang được tiếp diễn, nhằm ghi chép lại và vinh danh vai trò cũng như đóng góp của tình bạn giữa các nghệ sĩ như là chất dẫn đã và vẫn đang tiếp tục thúc đẩy sự phát triển của ngôn ngữ nghệ thuật thử nghiệm ở Việt Nam.",
+      "Đồng thời, đây cũng là diễn đàn liên tục cập nhập và chia sẻ với công chúng về các triển lãm, các dự án liên quan, các hoạt động giáo dục, được khởi xướng bởi [Trung tâm Nghệ thuật Đương đại The Factory](https://factoryartscentre.com/), nhằm gợi nhắc và phân tích lịch sử nghệ thuật Việt Nam. Diễn đàn này khởi động cùng với triển lãm ‘Tinh thần bằng hữu’ diễn ra tại The Factory năm 2017, nhằm khảo sát những tình bạn nghệ sĩ sau năm 1975. Tuy vậy, với hình thái liên tục cập nhật, diễn đàn nỗ lực đào sâu và tìm hiểu cả về những cộng đồng nghệ sĩ hoạt động trước năm 1975.",
+      "Ở trang web này, bạn sẽ tìm thấy thông tin tiểu sử của từng nhóm nghệ sĩ, những trích đoạn phỏng vấn với các cá nhân nghệ sĩ, hình ảnh và video lưu trữ tư liệu, thông tin về các triển lãm và dự án liên quan, biểu đồ thời gian với các cột mốc phát triển quan trọng, và cả những bài viết sáng tạo và tiểu luận phản biện về quang cảnh nghệ thuật độc đáo này."
+    ],
+    "aboutQuote": [],
+    "aboutSource": "",
+    "resourceIntro": "Triển lãm này mong muốn tôn vinh những đóng góp cũng như vai trò của tình bạn giữa các nghệ sĩ trong việc thúc đẩy sự phát triển của ngôn ngữ nghệ thuật thử nghiệm ở Việt Nam từ năm 1975 tới nay. Là một trưng bày mang tính giáo dục, triển lãm ghi nhận ‘tình bằng hữu’ như một động lực đã và vẫn đang tiếp sức cho các ý tưởng sáng tạo, khích lệ nghệ sĩ tiếp tục nới rộng đường biên của những định chuẩn về cách nghệ thuật được định nghĩa, giảng dạy, thực hành và triển lãm ở Việt Nam. Qua đó, tình bằng hữu củng cố niềm tin cho các nghệ sĩ vào một mục đích nghệ thuật cao cả, vượt trên tầm những khuôn mẫu cứng nhắc và giá trị thương mại đơn thuần.",
+    "essays": [
+      { "title": "Tinh thần bằng hữu", "author": "Zoe Butt", "text": "Tiểu luận giám tuyển của triển lãm ‘Tinh thần bằng hữu’, 2017.", "file": "SOF_Essay_Friendship_VN.pdf" },
+      { "title": "Theo một cách nói nào đó… hay, lá thư mình gửi mình", "author": "Đỗ Tường Linh", "text": "Bài viết được đặt hàng cho triển lãm ‘Tinh thần bằng hữu’, 2017.", "file": "SOF_Essay_DTL_VN.pdf" },
+      { "title": "Bất đồng bằng hữu", "author": "Lee Weng-Choy", "text": "Bài viết được đặt hàng cho triển lãm ‘Tinh thần bằng hữu’, 2017.", "file": "SOF_Essay_LWC_VN.pdf" },
+      { "title": "Thực hành tình bạn: Tôn trọng thời gian ở vai trò một giám tuyển", "author": "Zoe Butt", "text": "Bài viết do Asia Art Archive đặt hàng, 2015.", "file": "SOF_Essay_Practicing_VN.pdf" },
+      { "title": "Một triển lãm ở Việt Nam hé lộ cách tình bạn nuôi dưỡng tâm hồn nghệ sĩ", "author": "Ben Valentine", "text": "Bài viết về triển lãm, 17/11/2017.", "file": "SOF_Valentine_VN.pdf" }
+    ],
+    "timelineText": "Các cột mốc lịch sử, xã hội và nghệ thuật ở Việt Nam từ năm 1975 đến 2017.",
+    "timelineFile": "SOF_Web_HistorialTimeline_VN.pdf",
+    "projects": [
+      { "year": 2017, "name": "Tinh thần bằng hữu", "text": "Triển lãm tại Trung tâm Nghệ thuật Đương đại The Factory, TP. Hồ Chí Minh, 29/09 - 26/11/2017.", "link": "resource.html" }
+    ]
+  },
+  "en": {
+    "siteName": "Spirit of Friendship",
+    "description": "A bilingual archive of artist friendships and their role in developing experimental artistic languages in Vietnam.",
+    "menu": { "about": "About", "resource": "Resource", "groups": "Artist groups" },
+    "tabs": { "time": "Chronological", "alpha": "Alphabetical", "geo": "Geographical", "projects": "Projects" },
+    "cities": { "hanoi": "Hanoi", "hue": "Hue", "hcmc": "Ho Chi Minh City" },
+    "labels": {
+      "established": "Established", "disbanded": "Disbanded", "search": "Search groups or artists", "noResults": "No groups found.",
+      "close": "Close, back to all groups", "prev": "Previous", "next": "Next", "prevGroup": "Previous group", "nextGroup": "Next group",
+      "timeline": "Historical timeline", "pdf": "Read the full text (PDF)", "timelinePdf": "Download the timeline (PDF)", "viewTimeline": "View the timeline", "founded": "Groups founded this year:", "skip": "Skip to main content", "years": "Choose a year", "photo": "Photo"
+    },
+    "about": [
+      "This website is created in the ‘spirit of friendship’, endeavoring to be an ongoing historical archive documenting the role and contribution of artist friendships in furthering the development of experimental languages in Vietnam.",
+      "As an online bilingual resource, it is also conceived as an ongoing program platform of [The Factory Contemporary Arts Centre](https://factoryartscentre.com/language/en/home/) - whereby exhibitions, relevant projects and educational activities are created in order to recall and analyse Vietnam’s artistic history. This platform was initially launched with the ‘Spirit of Friendship’ exhibition at The Factory in 2017, surveying artistic friendships post 1975, however as an ongoing program platform it seeks to dig deeper, looking also at pre-75 artistic communities.",
+      "On this site, you will find artist-group biographical information, quotes from various artists, documentary imagery and video, related exhibition histories and projects, historical timeline (with relevant social milestones), critical essays and creative writing on this unique artistic landscape."
+    ],
+    "aboutQuote": [
+      "“‘Spirit of Friendship’ is by no means comprehensive, rather it is conceived as a research project desiring a deeper and broader exploration of Vietnam’s art history, so as to better understand from whence we come and from here, where and why do we move forward.",
+      "‘Spirit of Friendship’ celebrates the Vietnamese artistic community’s resilient ingenuity, which has sought innovative means of building audiences for art within a socio-political context that clandestinely monitors their public (and at times private), activity. This exhibition [and online platform] is marked by individual reflection of collective artistic labor and its supportive networks, in turn evidencing how these perspectives are propelled by, and operate in response to: the tension between internal and external social assumptions; between those who remained and those who fled; between honesty and (self)censorship; between ambition and earning a livelihood - these being but a few of the persistent dilemmas that continue to characterize Vietnam’s experimental art scene today.”"
+    ],
+    "aboutSource": "Excerpt from the curatorial essay ‘Spirit of Friendship’ by Zoe Butt - [download here](../assets/docs/SOF_Essay_Friendship_EN.pdf)",
+    "resourceIntro": "This exhibition seeks to highlight the role and contribution of artist friendships in furthering the development of experimental languages in Vietnam, since 1975. As an educational display, it gives recognition to how ‘friendship’ continues to further the testing and encouraging of ideas among artists, beyond what was officially understood, taught, or predominantly exhibited in Vietnam at that time, believing their art worthy of more than catering to ideological/formal and touristic (commercial) demand.",
+    "essays": [
+      { "title": "Spirit of Friendship", "author": "Zoe Butt", "text": "Curatorial essay for the ‘Spirit of Friendship’ exhibition, 2017.", "file": "SOF_Essay_Friendship_EN.pdf" },
+      { "title": "In a manner of speaking… as a letter to myself", "author": "Đỗ Tường Linh", "text": "Commissioned for the ‘Spirit of Friendship’ exhibition, 2017.", "file": "SOF_Essay_DTL_EN.pdf" },
+      { "title": "Friends with disagreements", "author": "Lee Weng-Choy", "text": "Commissioned for the ‘Spirit of Friendship’ exhibition, 2017.", "file": "SOF_Essay_LWC_EN.pdf" },
+      { "title": "Practicing friendship: Respecting time as a curator", "author": "Zoe Butt", "text": "Commissioned by the Asia Art Archive, 2015.", "file": "SOF_Essay_Practicing_EN.pdf" },
+      { "title": "In Vietnam, an exhibition reveals how friendship nourishes artists", "author": "Ben Valentine", "text": "Article on the exhibition, November 17, 2017.", "file": "SOF_Valentine_EN.pdf" }
+    ],
+    "timelineText": "Historical, social and artistic milestones in Vietnam from 1975 to 2017.",
+    "timelineFile": "SOF_Web_HistorialTimeline_EN.pdf",
+    "projects": [
+      { "year": 2017, "name": "Spirit of Friendship", "text": "Exhibition at The Factory Contemporary Arts Centre, Ho Chi Minh City, 29 September - 26 November 2017.", "link": "resource.html" }
+    ]
+  }
+}

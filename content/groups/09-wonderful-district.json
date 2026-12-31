@@ -1,0 +1,67 @@
+{
+  "order": 9,
+  "slug": "wonderful-district",
+  "year": 2006,
+  "yearEnd": 2011,
+  "cities": [
+    "hcmc"
+  ],
+  "vi": {
+    "name": "Wonderful District",
+    "title": "Wonderful District",
+    "location": "TP. Hồ Chí Minh",
+    "established": "2006",
+    "disbanded": "2011",
+    "info": [
+      "Thành viên: Sandrine Llouquet và Bertrand Peret"
+    ],
+    "quotes": [
+      {
+        "text": [
+          "‘Cuộc bàn luận [về việc mở một không gian nghệ thuật ở TP. Hồ Chí Minh] mất quá nhiều thời gian, nên chúng tôi đã quyết định làm theo những gì mình vẫn thường làm - không đắn đo suy nghĩ, mà lập tức triển khai những gì mình muốn. Lúc bấy giờ, chúng tôi có thuê một căn hộ nhỏ trên đường Nguyễn Trãi (Quận 1), để sinh sống - căn gác lửng được dùng làm phòng ngủ, và toàn bộ không gian trống còn lại là nơi Atelier Wonderful bắt đầu nảy nở. Dự án đã chạy trong vòng 5 tháng trong năm 2006. Cứ mỗi cuối tuần, một nghệ sĩ lại thực hiện một ý tưởng nào đó: một buổi nói chuyện, một cuộc triển lãm, một vở biểu diễn, hay một chương trình âm nhạc. Trong tuần, nghệ sĩ làm việc [tại studio] và chúng tôi giúp họ sắp đặt… Atelier Wonderful không đòi hỏi quá nhiều chi phí để vận hành, nhưng cũng không tạo được thu nhập. Chúng tôi chỉ có sơn, rất nhiều sơn trắng, để có thể sơn lại căn hộ sau mỗi cuối tuần. Cộng đồng ở đây - từ nghệ sĩ, kiến trúc sư, nhà thiết kế tới nhạc sĩ và sinh viên - ai cũng đều hiểu tinh thần của chúng tôi; và vì thế tham gia và đóng góp không tính toán. Người mang đồ uống, người mang thức ăn. Nếu không có tiền, thì họ đóng góp bằng sức lực của bản thân. Chẳng ai quá bận tâm, vì mục tiêu chính là cùng tạo ra một không gian, một cơ hội để tất cả gặp gỡ và trò chuyện về nghệ thuật. Atelier Wonderful xuất phát từ mong muốn được kết nối của chính chúng tôi và của cả những người khác nữa, vì vậy cửa luôn mở rộng để chào đón mọi người. Sự dồn dập, nhịp điệu, vận tốc – đây chính là những đặc điểm làm nên Atelier Wonderful.’"
+        ],
+        "author": "Sandrine Llouquet"
+      }
+    ],
+    "credit": ""
+  },
+  "en": {
+    "name": "Wonderful District",
+    "title": "Wonderful District",
+    "location": "Ho Chi Minh City",
+    "established": "2006",
+    "disbanded": "2011",
+    "info": [
+      "Members: Sandrine Llouquet and Bertrand Peret"
+    ],
+    "quotes": [
+      {
+        "text": [
+          "‘It took us too long to discuss [opening an art space in Ho Chi Minh City] so we decided to come back to how we used to work - if we want to do something, we do it right away. We were renting this small apartment on Nguyen Trai (District 1, Ho Chi Minh City) and we built a mezzanine for our bed and let the rest be totally empty. It was here that the project Atelier Wonderful was born. It was a program of 5 months, every weekend one artist was doing something: an exhibition, a performance, a music show, always together with a talk. During the week the artist would work [at the studio] and we would help them set up the space.... We had no incomes at all, but Atelier Wonderful did not cost too much. We had big pots of white paint and every week we would repaint the apartment. Everyone - coming from a mix of the creative communities of architects, designers, composers, artists, art students - understood that we were doing this for the community and that we had no money. So they chipped in by bringing food and drink to the events, and by participating… Atelier Wonderful was this space, this opportunity for people to meet and discuss art. We opened our doors to everyone, because the need to meet and to be connected didn’t just came from us, it also came from everyone else. The density, the rhythm, the speed - this was the personality of this project.’"
+        ],
+        "author": "Sandrine Llouquet"
+      }
+    ],
+    "credit": ""
+  },
+  "images": [
+    {
+      "file": "09-1",
+      "width": 1131,
+      "height": 1600,
+      "caption": {
+        "vi": "‘AW' - một cuối tuần dành trọn để vinh danh Andy Warhol. Căn hộ của hai nhà sáng lập được sắp đặt lại, lấy cảm hứng từ không gian nghệ thuật nổi tiếng của Warhol, mang tên ‘Factory'; chương trình bao gồm trình chiếu các bộ phim thể nghiệm của Warhol, và tái dựng tác phẩm video mang tên ‘Mười lăm phút danh vọng’ cùng khán giả (Ảnh chụp cung cấp bởi Atelier Wonderful)",
+        "en": "‘AW’, a weekend dedicated to Andy Warhol, where the founders’ apartment was turned into Warhol’s infamous Factory, his experimental movies screened and the audience invited to take part in their ‘Fifteen Minutes of Fame’ screen tests (Photo courtesy of Atelier Wonderful)"
+      }
+    },
+    {
+      "file": "09-2",
+      "width": 1131,
+      "height": 1600,
+      "caption": {
+        "vi": "Trò chuyện với nghệ sĩ Tuấn Andrew Nguyễn về nghệ thuật graffiti (Ảnh chụp cung cấp bởi Atelier Wonderful)",
+        "en": "An artist talk by Tuan Andrew Nguyễn about graffiti art during a weekend dedicated to graffiti (Photo courtesy of Atelier Wonderful)"
+      }
+    }
+  ]
+}

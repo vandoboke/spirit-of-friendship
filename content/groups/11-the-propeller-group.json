@@ -1,0 +1,67 @@
+{
+  "order": 11,
+  "slug": "the-propeller-group",
+  "year": 2006,
+  "yearEnd": null,
+  "cities": [
+    "hcmc"
+  ],
+  "vi": {
+    "name": "The Propeller Group",
+    "title": "The Propeller Group",
+    "location": "Số 3 Đường Mê Linh, TP. Hồ Chí Minh (trong cùng toà nhà với Sàn Art)",
+    "established": "2006",
+    "disbanded": "",
+    "info": [
+      "Thành viên: Tuấn Andrew Nguyễn, Phunam, Matt Lucero"
+    ],
+    "quotes": [
+      {
+        "text": [
+          "‘Nếu bạn đã gặp các thành viên của The Propeller Group ở một buổi khai mạc triển lãm hay một trong những quán karaoke thân quen của họ, bạn sẽ không nghĩ rằng họ là những nghệ sĩ thị giác hay thậm chí họ là một tập thể làm việc chung với nhau. “Trông họ cũng có vẻ nghệ sĩ đấy,” mọi người nói, “nhưng nhìn họ không có gì nổi trội.” Điều này có lẽ bởi họ luôn ở vị trí đằng sau máy quay, cố gắng nắm bắt hình ảnh, điều chỉnh khung hình, ghi âm, và thử nghiệm các điểm cực mãn cho một cảnh quay. Họ lựa chọn vị trí của những người quan sát. Tuy nhiên, họ hiểu rằng, quan sát cũng là một hành động tham gia - một nhận định được tích hợp từ sự dung hoà giữa vật lý học và triết lý Phật giáo trong lời giảng của Thích Nhất Hạnh, và cả loại hình điện ảnh theo chủ nghĩa tự nhiên (verite). Có lần, trong một buổi diễn thuyết, khi được hỏi về đường lối nghệ thuật của nhóm, họ đã trả lời rằng “lĩnh vực quảng cáo là sự thuộc địa hoá các không gian công cộng và tinh thần của công chúng” và những người làm quảng cáo giống như “những con sói đội lốt cừu.” The Propeller Group, ngược lại, muốn tạo ra sự thay đổi bằng cách trở thành “những con cừu đội lốt sói”."
+        ],
+        "author": "Tuấn Andrew Nguyễn. Trích từ chương ‘The Mythology of Dying’ (tạm dịch: ‘Huyền thoại về Cái chết') trong cuốn ‘The Propeller Group’, Museum of Contemporary Art Chicago, Art Book, D.A.P, 2016"
+      }
+    ],
+    "credit": ""
+  },
+  "en": {
+    "name": "The Propeller Group",
+    "title": "The Propeller Group",
+    "location": "3 Me Linh, Ho Chi Minh City (with Sàn Art in the same building)",
+    "established": "2006",
+    "disbanded": "",
+    "info": [
+      "Members: Tuấn Andrew Nguyễn, Phunam, Matt Lucero"
+    ],
+    "quotes": [
+      {
+        "text": [
+          "‘If you’d met the members of The Propeller Group at an art opening or at one of the karaoke joints they frequented, you would not have guessed that they were visual artists or even that they were collectivized into a working unit. “They looked creative,” people said, “but they don’t really stand out.” It was as if they were always behind a camera, attempting to capture, reframe, record, and test vantage points. They chose to be observers. But they understood that even as observers they were participants, an understanding imparted in part by Thich Nhat Hanh’s eloquent merging of particular physics and Buddhist philosophy and in part by cinema verite. Once, during a lecture, when asked about their artistic strategy, they responded that “advertising was a colonization of public space and public psyche” and that advertisers were like “wolves in sheep’s clothing.” They explained that they wanted to affect change by becoming “sheep in wolves clothing”."
+        ],
+        "author": "excerpt from: Tuấn Andrew Nguyễn. ‘The Mythology of Dying’ in ‘The Propeller Group’. Museum of Contemporary Art Chicago, Art Book, D.A.P, 2016"
+      }
+    ],
+    "credit": ""
+  },
+  "images": [
+    {
+      "file": "11-1",
+      "width": 1280,
+      "height": 1600,
+      "caption": {
+        "vi": "Các nghệ sĩ Matt Lucero, Tuấn Andrew Nguyễn, Phunam, 2012 (Ảnh chụp cung cấp bởi The Propeller Group)",
+        "en": "Matt Lucero, Tuấn Andrew Nguyễn, Phunam, 2012 (Photo courtesy of The Propeller Group)"
+      }
+    },
+    {
+      "file": "11-2",
+      "width": 1600,
+      "height": 1066,
+      "caption": {
+        "vi": "‘Birds of No Nation: Shamsia and El Mac collaboration’ (tạm dịch: ‘Những cánh chim không tổ quốc: Dự án hợp tác giữa Shamisa và El Mac’), một phần của chương trình ‘Vietnam the World Tour’ trong Lễ hội Nghệ thuật đương đại thường niên Châu Á Thái Bình Dương lần thứ 7, Queensland Gallery of Modern Art, Brisbane, Úc, 2012. Từ bên trái: Tuấn Andrew Nguyễn, El Mac, Shamsia Hassani, Trà Bích Nguyễn, Nhật Nam, Nguyễn Xuân Phương, Phunam (Ảnh chụp cung cấp bởi The Propeller Group)",
+        "en": "‘Birds of No Nation: Shamsia and El Mac collaboration’ as part of ‘Vietnam the World Tour’ for the 7th Asia Pacific Triennial of Contemporary Art, Queensland Gallery of Modern Art, Brisbane, Australia, 2012. From left Tuấn Andrew Nguyễn, El Mac, Shamsia Hassani, Trà Bích Nguyễn, Nhật Nam, Nguyễn Xuân Phương, Phunam (Photo courtesy of The Propeller Group)"
+      }
+    }
+  ]
+}

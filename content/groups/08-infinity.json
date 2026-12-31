@@ -1,0 +1,76 @@
+{
+  "order": 8,
+  "slug": "infinity",
+  "year": 2005,
+  "yearEnd": 2008,
+  "cities": [
+    "hue"
+  ],
+  "vi": {
+    "name": "Vô cực",
+    "title": "Vô cực",
+    "location": "TP. Huế",
+    "established": "2005",
+    "disbanded": "2008",
+    "info": [
+      "Thành viên: thời gian đầu gồm Trương Thiện, Phan Hải Bằng, Phan Lê Chung, Nguyễn Văn Hè, Võ Đắc Nhân, Lê Văn Sơn; sau đó thêm Lê Nam Trân, Nguyễn Đăng Lướng, Lê Như Hiếu, Tuyến, Lê Thị Thanh Trúc, Trần Thế Vĩnh, Lê Việt Trung, Lê Thị Minh Nguyệt, Nguyễn Thanh Mai, Nguyễn Hóa, Trần Tuấn, Ngô Thùy Duyên…"
+    ],
+    "quotes": [
+      {
+        "text": [
+          "‘Tại một triển lãm ở PMStudio của anh Phan Hải Bằng, trong một cuộc thảo luận nhóm đã nổi lên vấn đề: các bạn sinh viên rất muốn làm nghệ thuật nhưng lại thiếu kiến thức về nghệ thuật, nhất là nghệ thuật đương đại. Có thể nói, đây chính là xuất phát điểm của Vô cực, của những buổi gặp gỡ - trao đổi về nghệ thuật giữa các bạn sinh viên, và sau này có thêm cả nghệ sỹ. Các buổi gặp gỡ này thường diễn ra vào sáng thứ Bảy hoặc Chủ nhật. Mọi người thường tới nhà uống nước, xem sách báo tạp chí và trao đổi. Các sự kiện và triển lãm được tổ chức dưới tên gọi của nhóm cũng diễn ra ‘thân mật' tương tự; đa số theo dạng thức các buổi thử nghiệm, trình diễn ngay tại nhà. Không ràng buộc, các thành viên trong nhóm thực hành độc lập (đôi khi còn chuyển đến các thành phố khác sinh sống và làm việc); khi có sự kiện hoặc triển lãm thì nhóm lại với nhau, hoặc với thành viên mới; đa dạng thành viên tham gia điều phối, chứ không chỉ có vài người chính điều hành, ví dụ ‘Cổng thơ’ (2006) do anh Phan Hải Bằng điều phối; ‘DELETE' (2008) do Lê Văn Sơn và Nguyễn Văn Hè điều phối - đây cũng là triển lãm cuối cùng của nhóm.’"
+        ],
+        "author": "Trương Thiện"
+      }
+    ],
+    "credit": ""
+  },
+  "en": {
+    "name": "Infinity",
+    "title": "Infinity",
+    "location": "Hue City",
+    "established": "2005",
+    "disbanded": "2008",
+    "info": [
+      "Members: Initially Trương Thiện, Phan Hải Bằng, Phan Lê Chung, Nguyễn Văn Hè, Võ Đắc Nhân, Lê Văn Sơn; eventually also including Lê Nam Trân, Nguyễn Đăng Lướng, Lê Như Hiếu, Tuyến, Lê Thị Thanh Trúc, Trần Thế Vĩnh, Lê Việt Trung, Lê Thị Minh Nguyệt, Nguyễn Thanh Mai, Nguyễn Hóa, Trần Tuấn, Ngô Thùy Duyên…"
+    ],
+    "quotes": [
+      {
+        "text": [
+          "‘At an exhibition in artist Phan Hải Bằng’s PMStudio, a concern was raised during the group discussion. We realized that the students [from the Hue School of Fine Arts] wanted to create artworks, yet lacked knowledge on the Arts, especially contemporary forms of Fine Arts. This gathering marks the beginning of ‘Infinity’ as a group, arranging discussions among art students, and later on artists. During the weekends, people would gather at each other’s houses for tea, read books and magazines, and exchange our thoughts. The events and exhibitions we host also retains this intimate atmosphere; most of them are experimental in nature and take place right in the artists’ home. Even though we work independently (some even move away to other cities), whenever there is an event or exhibition, or there are new members added, we would reassemble to work together. We also try to give opportunity to all in the organization of our exhibitions. For example, the exhibition ‘Cổng thơ’ (2006) was coordinated by Phan Hải Bằng while ‘DELETE' (2008) was coordinated by Lê Văn Sơn and Nguyễn Văn Hè (this is also the group’s last exhibition).’"
+        ],
+        "author": "Trương Thiện"
+      }
+    ],
+    "credit": ""
+  },
+  "images": [
+    {
+      "file": "08-1",
+      "width": 1600,
+      "height": 1200,
+      "caption": {
+        "vi": "Khai mạc ‘Giờ cao điểm’ (‘Rush Hours’) (2006). Từ trái sang phải: bạn, Lê Việt Trung, Lê Thị Thanh Trúc, Nguyễn Đăng Lướng, Lê Thị Minh Nguyệt, Trần Dân, Trần Tuấn, Bạn, Phan Lê Chung, Lê Văn Sơn (ngồi), Ngô Thuỳ Duyên, Trương Thiện, Nguyễn Hoá (Ảnh được cung cấp bởi Vô cực)",
+        "en": "Opening of the exhibition ‘Rush Hours’ (2006). From left to right: a friend, Lê Việt Trung, Lê Thị Thanh Trúc, Nguyễn Đăng Lướng, Lê Thị Minh Nguyệt, Trần Dân, Trần Tuấn, Bạn, Phan Lê Chung, Lê Văn Sơn (sitting), Ngô Thuỳ Duyên, Trương Thiện, Nguyễn Hoá (Photo courtesy of Infinity)"
+      }
+    },
+    {
+      "file": "08-2",
+      "width": 1600,
+      "height": 1068,
+      "caption": {
+        "vi": "Lê Văn Sơn trình diễn tại ‘Sneaky Week’ (2007) (Ảnh được cung cấp bởi Vô cực)",
+        "en": "Artist Lê Văn Sơn at the performance art festival ‘Sneaky Week’ (2007) (Photo courtesy of Infinity)"
+      }
+    },
+    {
+      "file": "08-3",
+      "width": 1600,
+      "height": 1200,
+      "caption": {
+        "vi": "Thảo luận tại triển lãm ‘Một vận Hai động’ (2005). Lê Như Hiếu (xoay lưng), Lê Thị Thanh Trúc, Nguyễn Đăng Lướng, Phan Hải Bằng (xoay lưng), Ngô Thuỳ Duyên, Phan Lê Chung, Nguyễn Văn Hè. (Ảnh được cung cấp bởi Vô cực)",
+        "en": "Discussion at the exhibition ‘One push Two move’ (2005). Lê Như Hiếu, Lê Thị Thanh Trúc, Nguyễn Đăng Lướng, Phan Hải Bằng, Ngô Thuỳ Duyên, Phan Lê Chung, Nguyễn Văn Hè. (Photo courtesy of Infinity)"
+      }
+    }
+  ]
+}

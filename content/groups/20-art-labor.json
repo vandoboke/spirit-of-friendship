@@ -1,0 +1,67 @@
+{
+  "order": 20,
+  "slug": "art-labor",
+  "year": 2012,
+  "yearEnd": null,
+  "cities": [
+    "hcmc"
+  ],
+  "vi": {
+    "name": "Art Labor",
+    "title": "Art Labor",
+    "location": "TP. Hồ Chí Minh",
+    "established": "2012",
+    "disbanded": "",
+    "info": [
+      "Thành viên: Trương Công Tùng, Phan Thảo Nguyên, Arlette Quỳnh-Anh Trần"
+    ],
+    "quotes": [
+      {
+        "text": [
+          "‘Tình bạn, tình yêu đôi lứa và tình cảm gia đình là yếu tố quan trọng trong quá trình vận hành và duy trì nhóm. Cả ba là bạn thân và cùng mong muốn làm việc chung với nhau, thực hành nghệ thuật vượt khỏi biên lề của nghệ thuật, muốn tham khảo và hợp tác với các nhân tố từ ngành nghề khác, môi trường khác. Thế nên việc bắt tay nhau, thành lập một nhóm để có sức mạnh và tiềm năng liên kết là một việc tất yếu… Khi chúng tôi triễn lãm ‘Giọt sương Jarai’ số 2 vào tháng 12/2016, sự kiện đã diễn ra ở sân rộng trước nhà của nghệ nhân Kpui Glơh. Tượng được bày ở một sân công cộng ngay trung tâm làng, thu hút sự quan tâm đông đảo của người dân. Một buổi tiệc lớn đã được chuẩn bị cho khai mạc triễn lãm, đương nhiên theo lệ của Tây Nguyên có rượu Cần. Sau khi ăn uống, mọi người say mèm, và do có rất nhiều người trong làng đến chung vui, một số người do uống say xảy ra mâu thuẫn. Mâu thuẫn dần căng thẳng, khiến chúng tôi phải tạm gác lại chương trình chiếu phim, di dời tất cả các vật dụng cụ, máy móc. Lúc đó chúng tôi cảm thấy rất buồn vì triễn lãm không diễn ra suôn sẻ như ý muốn. Ngay tối hôm đó, Art Labor quyết định dời toàn bộ tượng và chương trình chiếu phim để thực hiện ở làng Amo, nhà của nghệ nhân Dieh. Triển lãm chiếu phim di động đơn giản, chẳng có tiệc tùng nhưng hoá ra lại là một thành công lớn vì nhân được sự ủng hộ chân thành của dân làng… Chúng tôi học được từ những tai nạn nhỏ đó, để làm việc với những gì mình đang có và xoay chuyển tác phẩm theo một hướng khác, phục vụ được cho một cộng đồng lớn hơn.’"
+        ],
+        "author": "Art Labor"
+      }
+    ],
+    "credit": ""
+  },
+  "en": {
+    "name": "Art Labor",
+    "title": "Art Labor",
+    "location": "Ho Chi Minh City",
+    "established": "2012",
+    "disbanded": "",
+    "info": [
+      "Members: Trương Công Tùng, Phan Thảo Nguyên, Arlette Quỳnh-Anh Trần"
+    ],
+    "quotes": [
+      {
+        "text": [
+          "‘Friendship, love, and family are important materials that help us function and sustain our collective. Started as three best friends who wish to work together and practice arts beyond boundaries and off the margins, we also seek knowledge and collaboration with people from other disciplines and environments. This is why joining hands and creating a collective to us is an inevitable to fuel our energy and explore our potentials. When we organized the exhibition ‘Jarai Dew’ 2 in December 2016, the event took place in a wide field in front of artisan Kpui Glơh’s house. The sculptures were displayed in a public space in the middle of the village, attracting the attention of many. A grand feast was held as preparation for the exhibition with traditional wine in pots of the Central Highlands. After the feast was over, many people were inebriated and some conflict broke out between the party-goers. Things quickly escalated, to the point that we had to postpone our film screening and move all of our equipment away. We felt very disheartened that the exhibition could not go as planned. That night, Art Labor decided to move all of the sculptures and film screening tools to Amo village, home of artisan Dieh. The exhibition and mobile screening happened without any celebration, but it was a great success thanks to the wholehearted support from the villagers… We have learned so much from small incidents such as these, to work with what we have and conceive our artworks in a flexible manner to serve our larger community.’"
+        ],
+        "author": "Art Labor"
+      }
+    ],
+    "credit": ""
+  },
+  "images": [
+    {
+      "file": "20-1",
+      "width": 1600,
+      "height": 1068,
+      "caption": {
+        "vi": "Nhóm Art Labor chỉnh sửa các tác phẩm đặt hàng với các nghệ sĩ truyền thống người Jrai trong studio của họ (Ảnh chụp cung cấp bởi Rolex/ Ambroise Tézenas)",
+        "en": "Art Labor at their studio, fixing their artwork commissioned with Jrai folk artists (Photo courtesy of Rolex/ Ambroise Tézenas)"
+      }
+    },
+    {
+      "file": "20-2",
+      "width": 1600,
+      "height": 1067,
+      "caption": {
+        "vi": "Nhóm Art Labor cùng các bác sĩ và y tá của Khoa Nhi tại hành lang dẫn tới tác phẩm công cộng ‘Thuần Sắc Phiêu Lưu' ở Bệnh viện Mắt, Tháng Một 2015. (Ảnh chụp cung cấp bởi Art Labor)",
+        "en": "Art Labor with doctors and nurses of Paediatrics Department, at the corridor to the gesamtkunstwerk 'The Adventure of Color Wheel' at Eye Hospital, January 2015 (Photo courtesy of Art Labor)"
+      }
+    }
+  ]
+}

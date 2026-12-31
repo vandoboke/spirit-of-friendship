@@ -1,0 +1,67 @@
+{
+  "order": 1,
+  "slug": "gang-of-five",
+  "year": 1983,
+  "yearEnd": 1997,
+  "cities": [
+    "hanoi"
+  ],
+  "vi": {
+    "name": "Gang of Five",
+    "title": "Gang of Five",
+    "location": "Hà Nội",
+    "established": "1983",
+    "disbanded": "1997",
+    "info": [
+      "Thành viên: Hồng Việt Dũng, Phạm Quang Vinh, Đặng Xuân Hoà, Hà Trí Hiếu, Trần Lương"
+    ],
+    "quotes": [
+      {
+        "text": [
+          "'Các thành viên nhóm gần như bằng tuổi nhau, quen biết nhau từ rất sớm, thậm chí từ thời học luyện thi vào trường Mỹ thuật. Vì thế việc thành lập nhóm rất tự nhiên và thật sự vì tình bạn. Ngay khi vừa ra trường, các thành viên chợt nhận ra điều kiện sáng tác lúc đó rất khó khăn và không có tự do, cũng không có hạ tầng cơ sở; nên quyết định lập nhóm đơn giản chỉ để nuôi dưỡng ham muốn sáng tạo! Nếu không thì bỏ nghệ thuật đi sang Đông Âu (Đông Âu lúc đó là khả thi nhất với những ai muốn thoát khỏi đói nghèo, chiến tranh, vượt biển bằng thuyền đi Tây Âu nhiều bất trắc hơn và phải có nhiều tiền). Hầu như hàng ngày nhóm tụ tập uống trà, bia, rượu, đi thăm các studio, đi dã ngoại, nhẩy nhót (lúc đó là bất hợp pháp)'."
+        ],
+        "author": "Trần Lương"
+      }
+    ],
+    "credit": ""
+  },
+  "en": {
+    "name": "Gang of Five",
+    "title": "Gang of Five",
+    "location": "Hanoi",
+    "established": "1983",
+    "disbanded": "1997",
+    "info": [
+      "Members: Hồng Việt Dũng, Phạm Quang Vinh, Đặng Xuân Hoà, Hà Trí Hiếu, Trần Lương"
+    ],
+    "quotes": [
+      {
+        "text": [
+          "‘As members we are almost the same age, and have known each other for a very long time, ever since we applied to go to the University of Fine Arts. And because of that, establishing the group was really honestly based on friendship. After we graduated, we realized how rough and cramped the conditions were for making art. So we decided to start the group with a simple reason which was to nourish our desire to create. The other way was to quit art and go to Eastern Europe (which was the most promising place for those who wanted to escape from poverty and war. Western Europe was riskier and more expensive since you had to travel by ship). The group met up, drank tea and wine almost daily, we also went on picnics, visited some studios and went dancing! (which was illegal at that time)’"
+        ],
+        "author": "Trần Lương"
+      }
+    ],
+    "credit": ""
+  },
+  "images": [
+    {
+      "file": "01-1",
+      "width": 500,
+      "height": 364,
+      "caption": {
+        "vi": "Gang of Five, năm 1992 (Ảnh chụp cung cấp bởi Gerhard Joren)",
+        "en": "Gang of Five in 1992 (Photograph courtesy of Gerhard Joren)"
+      }
+    },
+    {
+      "file": "01-2",
+      "width": 1600,
+      "height": 1465,
+      "caption": {
+        "vi": "Buổi tiệc ở nhà của Đỗ Dũng, Hà Nội, 1992 (Ảnh chụp cung cấp bởi Gerhard Joren)",
+        "en": "Party at Đỗ Dũng's house, Hanoi, 1992 (Photograph courtesy of Gerhard Joren)"
+      }
+    }
+  ]
+}

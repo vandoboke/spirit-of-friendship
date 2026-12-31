@@ -1,0 +1,67 @@
+{
+  "order": 4,
+  "slug": "hanoi-triad",
+  "year": 1993,
+  "yearEnd": null,
+  "cities": [
+    "hanoi"
+  ],
+  "vi": {
+    "name": "Hanoi Triad",
+    "title": "Hanoi Triad",
+    "location": "Căn hộ kiểu Liên Xô của Nguyễn Quang Huy, phố Hàng Chuối, Hà Nội",
+    "established": "1993",
+    "disbanded": "",
+    "info": [
+      "Thành viên: Nguyễn Minh Thành, Nguyễn Quang Huy, Nguyễn Văn Cường"
+    ],
+    "quotes": [
+      {
+        "text": [
+          "‘Khi ấy, xem Trương Tân vẽ những tranh mới mẻ và táo bạo, xem tác phẩm của Veronika Radulovic [nghệ sĩ người Đức đã sinh sống và làm việc nhiều năm tại Hà Nội từ đầu những năm 1990], cùng những cuốn sách và video nghệ thuật đương đại nước ngoài mà Veronika mang qua, cộng thêm những bàn luận và chuyện trò... - tất cả đã tạo nên cảm hứng cho chúng tôi tập vẽ và sáng tác. Đồng thời, việc học ở trường cũng càng trở nên chểnh mảng và chán nản hơn. Mỗi khi gặp bạn bè mới, cả ba chúng tôi đều cho họ xem những bức vẽ được sáng tác tại căn phòng Hàng Chuối đó. Vì thế, ai đã gặp thì đều nhớ là đã gặp và xem tác phẩm của cả ba người. Rồi mỗi khi ai mời đi chơi hay đi ăn tiệc, thì cũng ba người đều được mời. Vậy nên hình ảnh nhóm ba người được tạo nên như thế…. Trong suốt thời gian này, trong thâm tâm tôi không coi chúng tôi là một nhóm, chẳng qua chỉ là hay được mời cùng nhau thôi, còn điều cốt yếu vẫn là, chúng tôi là ba người bạn thân với nhau… Vậy nên cái gọi là \"nhóm\" của chúng tôi không có ngày thành lập và cũng chẳng có ngày chia tay. Có lẽ sau này chúng tôi về già hơn nữa, sẽ thành lập cũng nên!’"
+        ],
+        "author": "Nguyễn Minh Thành"
+      }
+    ],
+    "credit": ""
+  },
+  "en": {
+    "name": "Hanoi Triad",
+    "title": "Hanoi Triad",
+    "location": "Nguyễn Quang Huy’s Soviet styled apartment, Hang Chuoi street, Hanoi",
+    "established": "1993",
+    "disbanded": "",
+    "info": [
+      "Members: Nguyễn Minh Thành, Nguyễn Quang Huy, Nguyễn Văn Cường"
+    ],
+    "quotes": [
+      {
+        "text": [
+          "‘At that time, seeing Trương Tân’s novel and daring paintings, looking at artworks of [resident German artist] Veronika Radulovic, along with foreign books and videos on contemporary art that she brought to Vietnam, and engaging in discussions and talks – all of these were inspirations for us to practice drawing and creating art. At the time, we were tired of the formal education at school and started slacking. Whenever we met new friends, we would show them the paintings that we did in that apartment on Hang Chuoi street. That’s why whoever visited would remember that they had seen works by all three of us. Whenever one was invited to go on a trip or a gathering, the invitation would always extend to the other two. The image of our triad was formed in that way … During this whole time, I didn’t think of ourselves as a collective; it just happened that we were often invited or addressed together. The crucial point was that, we are three close friends … So this “group” of ours doesn’t have a founding nor an end date. Maybe later when we become older, we might make an official introduction!’"
+        ],
+        "author": "Nguyễn Minh Thành"
+      }
+    ],
+    "credit": ""
+  },
+  "images": [
+    {
+      "file": "04-1",
+      "width": 768,
+      "height": 1143,
+      "caption": {
+        "vi": "Các nghệ sĩ Nguyễn Minh Thành, Nguyễn Quang Huy, Nguyễn Văn Cường, và người bạn Đinh Bảo Long (từ dưới lên trên, chiều kim đồng hồ) (Ảnh chụp cung cấp bởi Hanoi Triad)",
+        "en": "Nguyễn Minh Thành, Nguyễn Quang Huy, Nguyễn Văn Cường & artist friend Đinh Bảo Long (bottom to top, clockwise) (Photograph courtesy of Hanoi Triad)"
+      }
+    },
+    {
+      "file": "04-2",
+      "width": 1600,
+      "height": 957,
+      "caption": {
+        "vi": "Nguyễn Văn Cường, Nguyễn Minh Thành, và Nguyễn Quang Huy (từ trái qua phải) tại khai mạc triển lãm cá nhân ‘Naïve of Hanoi’ (tạm dịch: ‘Thơ ngây Hà Nội’) của nghệ sĩ Nguyễn Như Ý, Salon Natasha, 25/09/1998 (Ảnh chụp cung cấp bởi Natasha Kraevskaia)",
+        "en": "Nguyễn Văn Cường, Nguyễn Minh Thành & Nguyễn Quang Huy (from left to right) at the opening of Nguyễn Như Ý's solo exhibition 'Naïve of Hanoi', Salon Natasha, 25 September 1998 (Photograph courtesy of Natasha Kraevskaia)"
+      }
+    }
+  ]
+}

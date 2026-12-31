@@ -1,0 +1,67 @@
+{
+  "order": 12,
+  "slug": "hanoilink",
+  "year": 2006,
+  "yearEnd": null,
+  "cities": [
+    "hanoi"
+  ],
+  "vi": {
+    "name": "HanoiLink",
+    "title": "HanoiLink",
+    "location": "Hà Nội",
+    "established": "2006",
+    "disbanded": "",
+    "info": [
+      "Thành viên: Hoa Nguyễn, Nguyễn Hoài Văn, Nguyễn Trần Nam, Trương Thiện và Nguyễn Ban Ga là những thành viên sáng lập. Ngoài ra, lúc đầu nhóm còn 7 thành viên nữa"
+    ],
+    "quotes": [
+      {
+        "text": [
+          "‘Ngôn ngữ chính của HanoiLink trong khoảng thời gian từ 2007-2012 là video art. Một lí do quan trọng chúng tôi chọn video art là vì, nghệ thuật truyền thống trong thời điểm đó như tranh, tượng… không còn là phương tiện hữu hiệu để truyền tải thông điệp, phản ánh hiện thực đời sống xã hội nữa; không còn tạo thêm được giá trị mới hay theo kịp những thay đổi, phát triển trong xã hội. Video art, ngược lại, là một thể loại mang tính phổ quát, trừu tượng và đánh thức trực giác nhiều hơn. Nó không nỗ lực kể câu chuyện ra mà người xem vẫn có thể hiểu bằng trực giác (giống như một tri thức không cần học mà vẫn đạt được). Tôi không thể phủ nhận rằng lý do ban đầu chúng tôi đến với nhau hoàn toàn là vì mục đích thương mại. Tuy nhiên, thù lao từ những đơn đặt hàng này không nhiều. Những lần thất bại đó và việc chứng kiến “giấc mơ” của mình đổ vỡ đã thực sự khiến chúng tôi tỉnh ngộ. Không hề than phiền hay mặc cảm, chúng tôi chọn tiếp tục đồng hành với nhau… HanoiLink đã phát triển trong hơn một thập kỷ với tinh thần như vậy. Hiện tại, chúng tôi chỉ còn lại 5 thành viên, nên những cuộc gặp mặt thường niên của chúng tôi biến thành những chuyến du hành về với thiên nhiên.Tình bạn của chúng tôi trong sáng, dựa trên sự đồng cảm, bao dung, và tình yêu thương giữa những người chia sẻ cùng một nền tảng và một niềm đam mê nghệ thuật.’"
+        ],
+        "author": "Hoa Nguyễn"
+      }
+    ],
+    "credit": ""
+  },
+  "en": {
+    "name": "HanoiLink",
+    "title": "HanoiLink",
+    "location": "Hanoi",
+    "established": "2006",
+    "disbanded": "",
+    "info": [
+      "Members: Hoa Nguyễn, Nguyễn Hoài Văn, Nguyễn Trần Nam, Trương Thiện and Nguyễn Ban Ga as core members. Originally there were 7 extra members"
+    ],
+    "quotes": [
+      {
+        "text": [
+          "‘HanoiLink’s main artistic language from 2007-2012 is video art. One of the most important reasons why we chose video art is because other traditional art forms (painting, sculpture, etc) are no longer sufficient means to convey messages, depict social reality, generate new values, or accompany changes in societal development. In contrast, video art proves to be holistic, abstract, and intuitive. The audience can perceive and understand it using their intuitions without it trying to tell a narrative (like a tacit form of knowledge). I cannot deny that the initial reason for us to form was purely commercial; we had been commissioned by businesses to create visual events, but these didn’t bring in much money. Failing such affairs and having our “dream” broken, in fact, helped open our eyes. No complaint, no shame - we chose to stay together… HanoiLink has been developing for more than a decade in this spirit. As there are now only 5 members remaining, in recent years our annual meeting has changed into trips outside of the city and into the wild. This is pure friendship, built on empathy, compassion and love between people who share a common past and passion for art.’"
+        ],
+        "author": "Hoa Nguyễn"
+      }
+    ],
+    "credit": ""
+  },
+  "images": [
+    {
+      "file": "12-1",
+      "width": 604,
+      "height": 401,
+      "caption": {
+        "vi": "Các nghệ sĩ Ban Ga, Hoa Nguyễn, Nguyễn Hoài Văn, và Nguyễn Trần Nam tại Rừng quốc gia Ba Vì, 2010 (Ảnh chụp cung cấp bởi anh Đệ - nhiếp ảnh gia tự do/ từng-là thợ săn)",
+        "en": "Ban Ga, Hoa Nguyễn, Nguyễn Hoài Văn & Nguyễn Trần Nam at Ba Vi National Park, 2010 (Photo courtesy of Mr Đệ - freelance photographer/ex-animal hunter)"
+      }
+    },
+    {
+      "file": "12-2",
+      "width": 1600,
+      "height": 1063,
+      "caption": {
+        "vi": "Triển lãm ‘XSeconds’ tổ chức bởi HanoiLink, 2009, Viện Goethe (Ảnh chụp cung cấp bởi Nguyễn Hoài Văn)",
+        "en": "‘XSeconds’ group exhibition by HanoiLink, 2009, Goethe Institute (Photo courtesy of Nguyễn Hoài Văn)"
+      }
+    }
+  ]
+}

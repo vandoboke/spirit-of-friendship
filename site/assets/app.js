@@ -1,0 +1,102 @@
+(() => {
+  // Tabs on the home page
+  const views = [...document.querySelectorAll('.view')];
+  if (views.length) {
+    const show = () => {
+      const id = views.some((v) => '#' + v.id === location.hash) ? location.hash.slice(1) : 'time';
+      views.forEach((v) => v.classList.toggle('on', v.id === id));
+      document.querySelectorAll('.tabs a').forEach((a) => {
+        if (a.hash === '#' + id) {
+          a.setAttribute('aria-current', 'true');
+          a.parentElement.scrollLeft = a.offsetLeft - 20;
+        }
+        else a.removeAttribute('aria-current');
+      });
+      document.querySelectorAll('.langs a').forEach((a) => { a.hash = id === 'time' ? '' : id; });
+    };
+    document.querySelector('.tabs').addEventListener('click', (e) => {
+      const a = e.target.closest('a');
+      if (!a) return;
+      e.preventDefault();
+      history.replaceState(null, '', a.hash);
+      show();
+      if (matchMedia('(max-width: 899px)').matches) scrollTo(0, 0);
+    });
+    addEventListener('hashchange', show);
+    show();
+  }
+
+  // Slides on a group page (wide screens; phones get one scrolling page)
+  const panel = document.querySelector('.panel');
+  if (panel) {
+    const slides = [...panel.querySelectorAll('.slide')];
+    const count = panel.querySelector('.count');
+    let at = 0;
+    const go = (n) => {
+      if (n < 0) { location.href = panel.dataset.prev; return; }
+      if (n >= slides.length) { location.href = panel.dataset.next; return; }
+      at = n;
+      slides.forEach((s, i) => s.classList.toggle('on', i === at));
+      panel.classList.toggle('on-photo', at > 0);
+      count.textContent = `${at + 1}/${slides.length}`;
+    };
+    panel.querySelector('.prev').addEventListener('click', () => go(at - 1));
+    panel.querySelector('.next').addEventListener('click', () => go(at + 1));
+    addEventListener('keydown', (e) => {
+      if (e.target.matches('input') || e.altKey || e.ctrlKey || e.metaKey || !matchMedia('(min-width: 900px)').matches) return;
+      if (e.key === 'ArrowLeft') go(at - 1);
+      if (e.key === 'ArrowRight') go(at + 1);
+      if (e.key === 'Escape') location.href = panel.querySelector('.close').href;
+    });
+    go(0);
+  }
+
+  // Search, ignoring Vietnamese accents
+  const q = document.getElementById('q');
+  const box = document.getElementById('results');
+  if (q && window.SOF_INDEX) {
+    const plain = (s) => s.toLowerCase().replace(/đ/g, 'd').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    const tidy = (s) => ' ' + plain(s).replace(/[^a-z0-9]+/g, ' ');
+    const index = window.SOF_INDEX.map((g) => ({ ...g, name: tidy(g.n), all: tidy(`${g.n} ${g.i} ${g.k}`) }));
+    const run = () => {
+      const phrase = ' ' + plain(q.value).trim();
+      const words = phrase.split(/\s+/).filter(Boolean);
+      box.replaceChildren();
+      box.hidden = !words.length;
+      if (!words.length) return;
+      const hits = index.filter((g) => words.every((w) => g.all.includes(' ' + w)))
+        .map((g) => ({ ...g, rank: g.name.includes(phrase) * 2 + g.all.includes(phrase) }))
+        .sort((a, b) => b.rank - a.rank);
+      for (const g of hits) {
+        const li = document.createElement('li');
+        const a = document.createElement('a');
+        const small = document.createElement('small');
+        a.href = q.dataset.root + g.u;
+        a.textContent = g.n;
+        small.textContent = g.i;
+        a.append(small);
+        li.append(a);
+        box.append(li);
+      }
+      if (!hits.length) {
+        const li = document.createElement('li');
+        li.className = 'none';
+        li.textContent = q.dataset.empty;
+        box.append(li);
+      }
+    };
+    q.addEventListener('input', run);
+    q.addEventListener('focus', run);
+    q.parentElement.addEventListener('keydown', (e) => {
+      const items = [q, ...box.querySelectorAll('a')];
+      const i = items.indexOf(document.activeElement);
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+        e.preventDefault();
+        items[Math.min(items.length - 1, Math.max(0, i + (e.key === 'ArrowDown' ? 1 : -1)))].focus();
+      }
+      if (e.key === 'Enter' && i === 0 && items[1]) items[1].click();
+      if (e.key === 'Escape') { e.stopPropagation(); box.hidden = true; q.focus(); }
+    });
+    document.addEventListener('click', (e) => { if (!q.parentElement.contains(e.target)) box.hidden = true; });
+  }
+})();

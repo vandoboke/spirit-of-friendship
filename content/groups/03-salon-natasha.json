@@ -1,0 +1,67 @@
+{
+  "order": 3,
+  "slug": "salon-natasha",
+  "year": 1990,
+  "yearEnd": 2005,
+  "cities": [
+    "hanoi"
+  ],
+  "vi": {
+    "name": "Salon Natasha",
+    "title": "Salon Natasha",
+    "location": "30 Phố Hàng Bông, Hà Nội",
+    "established": "1990",
+    "disbanded": "2005",
+    "info": [
+      "Thành viên: Vũ Dân Tân, Natalia Kraevskaia, Đỗ Phấn, Trần Thiều Quang, Mai Chí Thanh, Eric Leroux, Bùi Việt Dũng"
+    ],
+    "quotes": [
+      {
+        "text": [
+          "‘Xây dựng nên một tập thể và một không gian nghệ thuật độc lập là ý tưởng của Vũ Dân Tân, người đã chuyển hoá studio của mình thành nơi hiện giờ được biết đến là ‘Salon Natasha’. Trong ba năm sống ở Liên Xô (1987 – 1990), Vũ Dân Tân được truyền cảm hứng bởi bước chuyển biến đột ngột và mạnh mẽ của nghệ thuật thị giác sau khi tổng bí thư Gorbachev ban hành chính sách cải cách Perestroika, được thể hiện qua sự tự do trong thử nghiệm, sự đa dạng trong biểu hiện, cũng như sự tách biệt hoàn toàn của nghệ thuật khỏi tư tưởng chính thống. Vũ Dân Tân nhanh chóng nhận ra rằng chính sách Đổi Mới của Việt Nam vào cuối những năm 1980 (một chính sách tương tự như Perestroika) chưa thực sự tạo ra những thay đổi đáng kể cho cục diện nghệ thuật của Việt Nam. Với niềm mong mỏi được cống hiến cho sự tự do phát triển của nghệ thuật ở quê hương, ông đã quyết định tạo dựng một không gian công cộng dựa trên những ý niệm về tự do, sáng tạo, và hiến dâng chân thành cho nghệ thuật trong chính ngôi nhà của mình. Từ đó, ‘Salon Natasha’ (đặt theo tên tôi, người vợ Nga của ông) mở cửa với mục tiêu trở thành một không gian nghệ thuật không bị gò bó bởi bất kì can thiệp nào. Nó được gọi là Salon theo phong cách Pháp-Nga, nhằm nhấn mạnh rằng đây không chỉ là một nơi thuần túy để trưng bày tác phẩm, mà còn là nơi cho những người đồng chí hướng gặp gỡ, đàm đạo, và trao đổi các ý tưởng.’"
+        ],
+        "author": "Natasha Kraevskaia"
+      }
+    ],
+    "credit": ""
+  },
+  "en": {
+    "name": "Salon Natasha",
+    "title": "Salon Natasha",
+    "location": "30 Hang Bong street, Hanoi",
+    "established": "1990",
+    "disbanded": "2005",
+    "info": [
+      "Members: Vũ Dân Tân, Natalia Kraevskaia, Đỗ Phấn, Trần Thiều Quang, Mai Chí Thanh, Eric Leroux, Bùi Việt Dũng"
+    ],
+    "quotes": [
+      {
+        "text": [
+          "‘To create a collective and an independent art space was an idea of Vũ Dân Tân who transformed his studio into what is now known as ‘Salon Natasha’. During his three years stay in the Soviet Union (1987 – 1990)Vũ Dân Tân had been inspired by the dramatic shift in visual art in Russia: newly acquired freedom, experimentations, variety in expression, and total disengagement from previously ruling ideology and state control, that happened soon after Perestroika was announced by Gorbachev. He soon realized that Vietnamese Doi Moi of the late 1980s (the analogue to Russian Perestroika) hadn't made significant changes on the Vietnamese art scene. Wishing to contribute to the freedom of art and its development in his native country he decided to create, from his own home, a kind of a public space based on ideas of freedom, innovation and true devotion to Art. Thus ‘Salon Natasha’ (named after me, his Russian wife) opened with the aim to become an art space that would be independent from any official interference. It was called Salon from the French-Russian style to accentuate that it is a place not only for exhibiting art, but also for people who share similar approach to meet, discuss and exchange ideas.’"
+        ],
+        "author": "Natasha Kraevskaia"
+      }
+    ],
+    "credit": ""
+  },
+  "images": [
+    {
+      "file": "03-1",
+      "width": 1600,
+      "height": 1050,
+      "caption": {
+        "vi": "Nghệ sĩ Vũ Dân Tân và vợ Natasha Kraevskaia ngồi trong không gian triển lãm phía trước của Salon Natasha, 1998 (Ảnh chụp cung cấp bởi Salon Natasha)",
+        "en": "Vũ Dân Tân and Natasha Kraevskaia sitting in the front gallery space of Salon Natasha, 1998 (Photograph courtesy of Salon Natasha)"
+      }
+    },
+    {
+      "file": "03-2",
+      "width": 1600,
+      "height": 1105,
+      "caption": {
+        "vi": "Trình diễn âm thanh của nghệ sĩ Vũ Dân Tân, Lê Hồng Thái, và Vũ Thị Nhusha, tại buổi khai mạc triển lãm ‘Thanh Sắc’, 04/03/2000 (Ảnh chụp cung cấp bởi Salon Natasha)",
+        "en": "Sound performance by Vũ Dân Tân, Lê Hồng Thái and Vũ Thị Nhusha, at the opening of the exhibition ‘Thanh Sac’, 4 March, 2000 (Photograph courtesy of Salon Natasha)"
+      }
+    }
+  ]
+}

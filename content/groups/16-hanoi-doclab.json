@@ -1,0 +1,67 @@
+{
+  "order": 16,
+  "slug": "hanoi-doclab",
+  "year": 2009,
+  "yearEnd": null,
+  "cities": [
+    "hanoi"
+  ],
+  "vi": {
+    "name": "Hanoi Doclab",
+    "title": "Hanoi Doclab",
+    "location": "Nằm trong khuôn viên Viện Goethe, phố Nguyễn Thái Học, Hà Nội",
+    "established": "2009",
+    "disbanded": "",
+    "info": [
+      "Thành viên: Nguyễn Trinh Thi, Bill Nguyễn và Đỗ Tường Linh là những thành viên chính thức đầu tiên; sau đó số lượng này tăng dần sau những đợt workshop tổ chức bởi Hanoi Doclab. Năm nay, Hanoi Doclab bao gồm 12 thành viên chính, mỗi người vận hành một khía cạnh của nhóm"
+    ],
+    "quotes": [
+      {
+        "text": [
+          "‘Tôi sáng lập Hanoi Doclab vào năm 2009 với sự hỗ trợ hào phóng của viện Goethe. Lúc đó, tôi nhận thấy rằng ở Hà Nội rất thiếu những cộng đồng nghệ sĩ và nhà làm phim độc lập, cũng như các không gian thảo luận và hỗ trợ cho việc tư duy phản biện và thử nghiệm nghệ thuật. Tôi còn nhớ trong bốn năm đầu tiên (2009-2012) khi tôi tự đứng ra tổ chức và giảng dạy các buổi workshop căn bản thường niên về làm phim tài liệu, chúng tôi đã định ra một quy trình tuyển chọn rất gắt gao cho các học viên tham gia. Chúng tôi chỉ có thể nhận 12 học sinh từ tổng số 150 đơn ứng tuyển cho một workshop kéo dài ba tháng. Điều đó cho thấy các bạn trẻ đang rất khao khát kiến thức mới và tìm hiểu những ngôn ngữ mới để thể hiện bản thân. Tôi luôn cảm thấy vô cùng phấn chấn khi nhìn vào một căn phòng đầy ắp những gương mặt trẻ tuổi, tuy còn ít trải nghiệm với phim tài liệu, nhưng đã ngồi lại rất lâu sau khi một buổi chiếu kết thúc để viết những bài luận về các bộ phim họ vừa mới xem, bao gồm cả những tác phẩm như ‘La Jetee’ của Chris Marker hay ‘S21’ của Rithy Panh.’"
+        ],
+        "author": "Nguyễn Trinh Thi"
+      }
+    ],
+    "credit": ""
+  },
+  "en": {
+    "name": "Hanoi Doclab",
+    "title": "Hanoi Doclab",
+    "location": "Housed within the grounds of the Goethe Institut, Nguyen Thai Hoc Street, Hanoi",
+    "established": "2009",
+    "disbanded": "",
+    "info": [
+      "Members: Nguyễn Trinh Thi, Bill Nguyễn, Đỗ Tường Linh as first core members that soon included students from the various workshops run by Hanoi Doclab. This year we currently have 12 core members who divide the tasks of running different aspects of the organization"
+    ],
+    "quotes": [
+      {
+        "text": [
+          "‘I founded Hanoi Doclab in 2009, with generous support from Goethe Institut, as I found that in Hanoi we lacked communities for artists, independent filmmakers, and lacked space for discussion and mutual support for critical thinking and artistic experimentation. I remember for the first four years (2009-2012), when I personally organized and taught the annual basic workshop for documentary filmmaking, we organized an extremely rigorous recruitment process for screening students. We could only admit about 12 students into the 3-month workshop while receiving 150 applications. That showed how young people were hungry for new knowledge and for learning new languages that could help them express themselves. It was always a very exciting scene for me to see a big room full of young people who hardly understood what documentary film was, staying for a long time after the screening to write essays about films they just watched, including the likes of Chris Marker’s ‘La Jetee’ and Rithy Panh’s ‘S21’.’"
+        ],
+        "author": "Nguyễn Trinh Thi"
+      }
+    ],
+    "credit": ""
+  },
+  "images": [
+    {
+      "file": "16-1",
+      "width": 1600,
+      "height": 1069,
+      "caption": {
+        "vi": "‘Lao động trong một cú máy’. Workshop, chiếu phim, và thảo luận với nhà làm phim người Đức Harun Farocki. Hanoi Doclab, 2013 (Ảnh chụp cung cấp bởi Hanoi Doclab)",
+        "en": "‘Labor in a Single Shot’. Workshop, screening and discussion with German filmmaker Harun Farocki. Hanoi Doclab, 2013 (Photo courtesy of Hanoi Doclab)"
+      }
+    },
+    {
+      "file": "16-2",
+      "width": 960,
+      "height": 640,
+      "caption": {
+        "vi": "‘Hà Nội Những thanh âm ta thấy’ (kết quả của workshop phim Super-8 với các nhạc sĩ địa phương), chương trình sắp đặt và trình diễn nhạc sống với phim được chiếu từ máy chiếu dành cho phim Super-8. Đây là một dự án cộng tác với Echo Park Film Center, Los Angeles. Hanoi Doclab, 2012 (Ảnh chụp cung cấp bởi Hanoi Doclab)",
+        "en": "‘Hanoi the Sounds We See’ (results from Super-8 film workshop with local musicians) film installation and live performance with Super-8 film projection, in collaboration with Echo Park Film Center, Los Angeles. Hanoi Doclab, 2012 (Photo courtesy of Hanoi Doclab)"
+      }
+    }
+  ]
+}
