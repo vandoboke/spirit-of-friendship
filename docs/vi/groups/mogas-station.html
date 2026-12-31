@@ -76,10 +76,11 @@ img, svg { display: block; }
 .criteria summary::-webkit-details-marker { display: none; }
 .criteria summary::after { content: ''; position: absolute; inset: -6px -12px; }
 .criteria summary:hover, .criteria[open] summary { color: var(--red); }
-.criteria > div { position: absolute; left: var(--side); top: calc(100% + 12px); width: min(600px, 100% - 2 * var(--side)); padding: 12px 16px 14px; border: 1px solid var(--rule); background: var(--paper); font: 300 13px/1.5 'SOF Text', 'Lexend', 'Helvetica Neue', Arial, sans-serif; letter-spacing: 0; text-transform: none; color: #444; }
-.criteria h2 { font: inherit; font-weight: 600; letter-spacing: 0; text-transform: none; margin: 0; }
-.criteria ul { list-style: disc; margin: 6px 0 0; padding-left: 16px; }
-.criteria li { padding: 0; margin-top: 3px; }
+.criteria > div { position: absolute; left: var(--side); top: calc(100% + 14px); width: min(560px, 100% - 2 * var(--side)); padding: 20px 26px 14px; border: 1px solid var(--ink); background: #fff; box-shadow: 0 10px 30px rgb(0 0 0 / .1); font: 300 13.5px/1.5 'SOF Text', 'Lexend', 'Helvetica Neue', Arial, sans-serif; letter-spacing: 0; text-transform: none; color: var(--ink); }
+.criteria h2 { font-size: 16px; color: var(--red); margin: 0 0 12px; }
+.criteria ul { list-style: none; margin: 0; padding: 0; }
+.criteria li { position: relative; padding: 7px 0 7px 20px; border-top: 1px solid #ddd8ca; }
+.criteria li::before { content: '*'; position: absolute; left: 2px; top: 9px; font: 900 16px/1.2 var(--display); color: var(--red); }
 .tools { display: flex; align-items: center; gap: 11px; }
 .search { position: relative; display: flex; align-items: center; gap: 10px; }
 .search svg { width: 24px; fill: none; stroke: var(--ink); stroke-width: 1.6; }
@@ -378,6 +379,8 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .menu li:has(.criteria) { display: flex; }
   .criteria summary { padding: 11px 0 8px; }
   .criteria summary::after { inset: 0 -14px 0 -7px; }
+  .criteria > div { padding: 18px 18px 10px; }
+  .criteria h2 { font-size: 15px; }
   .home main { flex-direction: column-reverse; justify-content: flex-end; }
   .tabs { position: sticky; top: 0; z-index: 4; background: var(--paper); border-bottom: 1px solid var(--rule); margin-top: 6px; justify-content: flex-start; gap: clamp(12px, 5vw, 26px); overflow-x: auto; scrollbar-width: none; padding: 0 var(--side); font-size: min(15px, 3.3vw); letter-spacing: .02em; white-space: nowrap; }
   [lang=vi] .tabs { font-size: min(15px, 4vw); }
@@ -469,7 +472,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Tìm nhóm hoặc nghệ sĩ" placeholder="Tìm nhóm hoặc nghệ sĩ" autocomplete="off" data-root="../" data-empty="Không tìm thấy nhóm nào.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/groups/mogas-station.html?v=1c4ea736" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/mogas-station.html?v=1c4ea736" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/groups/mogas-station.html?v=de1eeb41" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/mogas-station.html?v=de1eeb41" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
@@ -486,7 +489,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <div class="arrows"><button type="button" class="prev" aria-label="Trước"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="Tiếp"></button></div>
 </article>
 </main>
-<script src="../../assets/search-vi.js?v=1c4ea736" defer></script>
-<script src="../../assets/app.js?v=1c4ea736" defer></script>
+<script src="../../assets/search-vi.js?v=de1eeb41" defer></script>
+<script src="../../assets/app.js?v=de1eeb41" defer></script>
 </body>
 </html>

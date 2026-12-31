@@ -75,10 +75,11 @@ img, svg { display: block; }
 .criteria summary::-webkit-details-marker { display: none; }
 .criteria summary::after { content: ''; position: absolute; inset: -6px -12px; }
 .criteria summary:hover, .criteria[open] summary { color: var(--red); }
-.criteria > div { position: absolute; left: var(--side); top: calc(100% + 12px); width: min(600px, 100% - 2 * var(--side)); padding: 12px 16px 14px; border: 1px solid var(--rule); background: var(--paper); font: 300 13px/1.5 'SOF Text', 'Lexend', 'Helvetica Neue', Arial, sans-serif; letter-spacing: 0; text-transform: none; color: #444; }
-.criteria h2 { font: inherit; font-weight: 600; letter-spacing: 0; text-transform: none; margin: 0; }
-.criteria ul { list-style: disc; margin: 6px 0 0; padding-left: 16px; }
-.criteria li { padding: 0; margin-top: 3px; }
+.criteria > div { position: absolute; left: var(--side); top: calc(100% + 14px); width: min(560px, 100% - 2 * var(--side)); padding: 20px 26px 14px; border: 1px solid var(--ink); background: #fff; box-shadow: 0 10px 30px rgb(0 0 0 / .1); font: 300 13.5px/1.5 'SOF Text', 'Lexend', 'Helvetica Neue', Arial, sans-serif; letter-spacing: 0; text-transform: none; color: var(--ink); }
+.criteria h2 { font-size: 16px; color: var(--red); margin: 0 0 12px; }
+.criteria ul { list-style: none; margin: 0; padding: 0; }
+.criteria li { position: relative; padding: 7px 0 7px 20px; border-top: 1px solid #ddd8ca; }
+.criteria li::before { content: '*'; position: absolute; left: 2px; top: 9px; font: 900 16px/1.2 var(--display); color: var(--red); }
 .tools { display: flex; align-items: center; gap: 11px; }
 .search { position: relative; display: flex; align-items: center; gap: 10px; }
 .search svg { width: 24px; fill: none; stroke: var(--ink); stroke-width: 1.6; }
@@ -377,6 +378,8 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .menu li:has(.criteria) { display: flex; }
   .criteria summary { padding: 11px 0 8px; }
   .criteria summary::after { inset: 0 -14px 0 -7px; }
+  .criteria > div { padding: 18px 18px 10px; }
+  .criteria h2 { font-size: 15px; }
   .home main { flex-direction: column-reverse; justify-content: flex-end; }
   .tabs { position: sticky; top: 0; z-index: 4; background: var(--paper); border-bottom: 1px solid var(--rule); margin-top: 6px; justify-content: flex-start; gap: clamp(12px, 5vw, 26px); overflow-x: auto; scrollbar-width: none; padding: 0 var(--side); font-size: min(15px, 3.3vw); letter-spacing: .02em; white-space: nowrap; }
   [lang=vi] .tabs { font-size: min(15px, 4vw); }
@@ -468,7 +471,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Tìm nhóm hoặc nghệ sĩ" placeholder="Tìm nhóm hoặc nghệ sĩ" autocomplete="off" data-root="" data-empty="Không tìm thấy nhóm nào.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../vi/about.html?v=1c4ea736" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../en/about.html?v=1c4ea736" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../vi/about.html?v=de1eeb41" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../en/about.html?v=de1eeb41" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
@@ -479,7 +482,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <blockquote><p>“‘Tinh thần Bằng hữu’ chưa thể bao quát toàn bộ các luồng hoạt động nghệ thuật trên toàn quốc. Ngược lại, hãy coi triển lãm này là chương mở đầu cho dự án nghiên cứu dài hơi, với mong muốn khám phá và đào sâu lịch sử nghệ thuật Việt Nam; là chất xúc tác để cộng đồng nghệ thuật thấu hiểu hơn về cội nguồn của chính mình, từ đó để củng cố niềm tin, định hướng và tiếp tục tiến bước.</p><p>Dưới vai trò là dự án nghiên cứu và kho dữ liệu […], ‘Tinh thần Bằng hữu’ tôn vinh đầu óc ứng biến và sức mạnh bền bỉ của cộng đồng nghệ thuật Việt Nam, những người đã không ngừng tìm kiếm các phương thức đột phá để phục vụ công chúng quan tâm, trong bối cảnh xã hội - chính trị ít nhiều còn kiểm soát các hoạt động công khai (hay riêng tư) của họ. Triển lãm này đánh dấu những hồi tưởng về lao động nghệ thuật giữa những người bạn chí cốt, cũng như giữa những mạng lưới hỗ trợ họ. Nó cho thấy hoạt động của các nhóm nghệ thuật cùng lúc được thúc đẩy bởi, cũng như phản hồi trước: các xung đột liên tầng giữa những định kiến xã hội đến từ cả bên trong và bên ngoài, giữa những người còn ở lại và những người đã rời bỏ cuộc chơi, giữa những tư tưởng cấp tiến và quan điểm truyền thống, giữa hoài bão ước mơ và cơm áo gạo tiền. Đây chỉ là một phần trong số ít những thực tế đã và vẫn đang tiếp tục gây ảnh hưởng lên nền nghệ thuật thử nghiệm của Việt Nam.”</p><footer>Trích tiểu luận giám tuyển ‘Tinh thần bằng hữu’ của Zoe Butt - <a href="../assets/docs/SOF_Essay_Friendship_VN.pdf">tải về tại đây</a></footer></blockquote>
 </div></article>
 </main>
-<script src="../assets/search-vi.js?v=1c4ea736" defer></script>
-<script src="../assets/app.js?v=1c4ea736" defer></script>
+<script src="../assets/search-vi.js?v=de1eeb41" defer></script>
+<script src="../assets/app.js?v=de1eeb41" defer></script>
 </body>
 </html>

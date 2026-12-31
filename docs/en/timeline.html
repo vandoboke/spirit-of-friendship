@@ -75,10 +75,11 @@ img, svg { display: block; }
 .criteria summary::-webkit-details-marker { display: none; }
 .criteria summary::after { content: ''; position: absolute; inset: -6px -12px; }
 .criteria summary:hover, .criteria[open] summary { color: var(--red); }
-.criteria > div { position: absolute; left: var(--side); top: calc(100% + 12px); width: min(600px, 100% - 2 * var(--side)); padding: 12px 16px 14px; border: 1px solid var(--rule); background: var(--paper); font: 300 13px/1.5 'SOF Text', 'Lexend', 'Helvetica Neue', Arial, sans-serif; letter-spacing: 0; text-transform: none; color: #444; }
-.criteria h2 { font: inherit; font-weight: 600; letter-spacing: 0; text-transform: none; margin: 0; }
-.criteria ul { list-style: disc; margin: 6px 0 0; padding-left: 16px; }
-.criteria li { padding: 0; margin-top: 3px; }
+.criteria > div { position: absolute; left: var(--side); top: calc(100% + 14px); width: min(560px, 100% - 2 * var(--side)); padding: 20px 26px 14px; border: 1px solid var(--ink); background: #fff; box-shadow: 0 10px 30px rgb(0 0 0 / .1); font: 300 13.5px/1.5 'SOF Text', 'Lexend', 'Helvetica Neue', Arial, sans-serif; letter-spacing: 0; text-transform: none; color: var(--ink); }
+.criteria h2 { font-size: 16px; color: var(--red); margin: 0 0 12px; }
+.criteria ul { list-style: none; margin: 0; padding: 0; }
+.criteria li { position: relative; padding: 7px 0 7px 20px; border-top: 1px solid #ddd8ca; }
+.criteria li::before { content: '*'; position: absolute; left: 2px; top: 9px; font: 900 16px/1.2 var(--display); color: var(--red); }
 .tools { display: flex; align-items: center; gap: 11px; }
 .search { position: relative; display: flex; align-items: center; gap: 10px; }
 .search svg { width: 24px; fill: none; stroke: var(--ink); stroke-width: 1.6; }
@@ -377,6 +378,8 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .menu li:has(.criteria) { display: flex; }
   .criteria summary { padding: 11px 0 8px; }
   .criteria summary::after { inset: 0 -14px 0 -7px; }
+  .criteria > div { padding: 18px 18px 10px; }
+  .criteria h2 { font-size: 15px; }
   .home main { flex-direction: column-reverse; justify-content: flex-end; }
   .tabs { position: sticky; top: 0; z-index: 4; background: var(--paper); border-bottom: 1px solid var(--rule); margin-top: 6px; justify-content: flex-start; gap: clamp(12px, 5vw, 26px); overflow-x: auto; scrollbar-width: none; padding: 0 var(--side); font-size: min(15px, 3.3vw); letter-spacing: .02em; white-space: nowrap; }
   [lang=vi] .tabs { font-size: min(15px, 4vw); }
@@ -468,7 +471,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Search groups or artists" placeholder="Search groups or artists" autocomplete="off" data-root="" data-empty="No groups found.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../vi/timeline.html?v=1c4ea736" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../en/timeline.html?v=1c4ea736" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../vi/timeline.html?v=de1eeb41" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../en/timeline.html?v=de1eeb41" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
@@ -517,7 +520,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <section id="y2016"><h2>2016</h2><div><div class="event"><p>April: ‘The Factory Contemporary Arts Centre’ is founded by Vietnamese artist Ti-A in Ho Chi Minh City, the first purpose built space for contemporary art in the country.</p></div><div class="event"><p>September: ‘Open Doors: 30 Years of Fine Art after Doi Moi (1986-2016)’ exhibition takes place at Vietnam Fine Art Museum (Hanoi), organized by the Vietnamese Ministry of Culture, Sport and Tourism, featuring 50 artists from across the country, many of whom previously are not recognized by the Vietnamese government.</p></div><div class="event"><p>‘Salon Saigon’, a private art space, is founded in Ho Chi Minh City by collector/entrepreneur John Tuệ Nguyễn, and directed by artist Sandrine Llouquet, presenting contemporary creation and Vietnamese culture through art exhibitions, performances, screenings and educational programs.</p></div><div class="event"><p>‘Lạc Việt’, ‘Lý Thị’ and ‘Chọn' auction houses make their first moves in the local auction market of Vietnam, focusing on Vietnamese modern art. There are many dubious claims regarding their professional verification of authentic works of art.<sup><a href="#note38" id="ref38">38</a></sup></p><ol class="notes" start="38"><li id="note38"><a class="num" href="#ref38" aria-label="Back to reference 38">38</a><span>See: <a href="https://www.sggp.org.vn/thi-truong-tranh-viet-me-cung-that-gia-post445347.html" rel="noopener">Thị trường tranh Việt: Mê cung thật giả</a>; <a href="https://znews.vn/dau-gia-tranh-bui-xuan-phai-lai-xon-xao-that-gia-post765234.html" rel="noopener">Đấu giá tranh Bùi Xuân Phái: Lại xôn xao thật giả</a>; <a href="https://tienphong.vn/van-nghe/lo-pho-cu-cua-bui-xuan-phai-la-gia-1170013.tpo" rel="noopener">Lo ‘Phố cũ’ của Bùi Xuân Phái là giả</a></span></li></ol></div><div class="event"><div class="founded"><p>Groups founded this year:</p><ul><li><a href="groups/chaosdowntown.html"><img src="../assets/images/25-1-t.webp" data-big="25-1-m.webp" width="320" height="320" alt="" loading="lazy"><span>Chaosdowntown</span></a></li></ul></div></div></div></section>
 <section id="y2017"><h2>2017</h2><div><div class="event"><p>Family Life’ by Lê Phổ (born 1907) sold for US$1,172,080 at an auction held by the prestigious fine art auction house Sotheby's, smashing the previous record for a Vietnamese artwork of US$844,000 set by another work by Lê Phổ in 2014. However, Ngô Kim Khôi, a Paris-based art appraiser, ‘warned that Vietnamese artists will only get the credit they deserve if counterfeits are kept off the market. In 2016, for example, a painting supposedly by Bùi Xuân Phái sold for US$102,000 during a charity event in Saigon. The artwork was only discovered to be a fake after the fact. &quot;The true value of Vietnamese art will only be recognized if collectors, appraisers and those involved join hands in eradicating fakes.”<sup><a href="#note39" id="ref39">39</a></sup></p><ol class="notes" start="39"><li id="note39"><a class="num" href="#ref39" aria-label="Back to reference 39">39</a><span><a href="https://saigoneer.com/news/news-categories/9746-vietnamese-painting-sold-for-record-amount-at-hong-kong-auction" rel="noopener">Vietnamese Painting Sold for Record Amount at Hong Kong Auction</a></span></li></ol></div><div class="event"><p>‘Vincom Centre for Contemporary Art (VCCA)’ opens in Hanoi as the country’s largest space for art, occupying nearly 4,000m2 in the underground quarters of trade center and apartment compound Vincom Megamall.</p></div></div></section></div></article>
 </main>
-<script src="../assets/search-en.js?v=1c4ea736" defer></script>
-<script src="../assets/app.js?v=1c4ea736" defer></script>
+<script src="../assets/search-en.js?v=de1eeb41" defer></script>
+<script src="../assets/app.js?v=de1eeb41" defer></script>
 </body>
 </html>

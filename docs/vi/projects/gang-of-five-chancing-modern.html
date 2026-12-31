@@ -76,10 +76,11 @@ img, svg { display: block; }
 .criteria summary::-webkit-details-marker { display: none; }
 .criteria summary::after { content: ''; position: absolute; inset: -6px -12px; }
 .criteria summary:hover, .criteria[open] summary { color: var(--red); }
-.criteria > div { position: absolute; left: var(--side); top: calc(100% + 12px); width: min(600px, 100% - 2 * var(--side)); padding: 12px 16px 14px; border: 1px solid var(--rule); background: var(--paper); font: 300 13px/1.5 'SOF Text', 'Lexend', 'Helvetica Neue', Arial, sans-serif; letter-spacing: 0; text-transform: none; color: #444; }
-.criteria h2 { font: inherit; font-weight: 600; letter-spacing: 0; text-transform: none; margin: 0; }
-.criteria ul { list-style: disc; margin: 6px 0 0; padding-left: 16px; }
-.criteria li { padding: 0; margin-top: 3px; }
+.criteria > div { position: absolute; left: var(--side); top: calc(100% + 14px); width: min(560px, 100% - 2 * var(--side)); padding: 20px 26px 14px; border: 1px solid var(--ink); background: #fff; box-shadow: 0 10px 30px rgb(0 0 0 / .1); font: 300 13.5px/1.5 'SOF Text', 'Lexend', 'Helvetica Neue', Arial, sans-serif; letter-spacing: 0; text-transform: none; color: var(--ink); }
+.criteria h2 { font-size: 16px; color: var(--red); margin: 0 0 12px; }
+.criteria ul { list-style: none; margin: 0; padding: 0; }
+.criteria li { position: relative; padding: 7px 0 7px 20px; border-top: 1px solid #ddd8ca; }
+.criteria li::before { content: '*'; position: absolute; left: 2px; top: 9px; font: 900 16px/1.2 var(--display); color: var(--red); }
 .tools { display: flex; align-items: center; gap: 11px; }
 .search { position: relative; display: flex; align-items: center; gap: 10px; }
 .search svg { width: 24px; fill: none; stroke: var(--ink); stroke-width: 1.6; }
@@ -378,6 +379,8 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .menu li:has(.criteria) { display: flex; }
   .criteria summary { padding: 11px 0 8px; }
   .criteria summary::after { inset: 0 -14px 0 -7px; }
+  .criteria > div { padding: 18px 18px 10px; }
+  .criteria h2 { font-size: 15px; }
   .home main { flex-direction: column-reverse; justify-content: flex-end; }
   .tabs { position: sticky; top: 0; z-index: 4; background: var(--paper); border-bottom: 1px solid var(--rule); margin-top: 6px; justify-content: flex-start; gap: clamp(12px, 5vw, 26px); overflow-x: auto; scrollbar-width: none; padding: 0 var(--side); font-size: min(15px, 3.3vw); letter-spacing: .02em; white-space: nowrap; }
   [lang=vi] .tabs { font-size: min(15px, 4vw); }
@@ -469,12 +472,12 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Tìm nhóm hoặc nghệ sĩ" placeholder="Tìm nhóm hoặc nghệ sĩ" autocomplete="off" data-root="../" data-empty="Không tìm thấy nhóm nào.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/projects/gang-of-five-chancing-modern.html?v=1c4ea736" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/projects/gang-of-five-chancing-modern.html?v=1c4ea736" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/projects/gang-of-five-chancing-modern.html?v=de1eeb41" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/projects/gang-of-five-chancing-modern.html?v=de1eeb41" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
 <article class="work">
-<a class="close" href="../projects.html?v=1c4ea736" aria-label="Đóng, về danh sách dự án" title="Đóng, về danh sách dự án"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
+<a class="close" href="../projects.html?v=de1eeb41" aria-label="Đóng, về danh sách dự án" title="Đóng, về danh sách dự án"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
 <header><p class="year">2018</p><h1>Gang of Five Lạc bước tân kỳ</h1></header>
 <div class="sheet"><div><dl><dt>Thời gian</dt><dd>20/07 – 09/09/2018</dd><dt>Địa điểm</dt><dd>Trung tâm nghệ thuật đương đại The Factory, TP. Hồ Chí Minh</dd><dt>Giám tuyển</dt><dd>Lê Thuận Uyên</dd><dt>Nghệ sĩ</dt><dd>Hồng Việt Dũng, Hà Trí Hiếu, Đặng Xuân Hoà, Trần Lương, Phạm Quang Vinh</dd><dt>Tổ chức</dt><dd>Trung tâm nghệ thuật đương đại The Factory (TP. Hồ Chí Minh) và Art Vietnam (Hà Nội)</dd></dl>
 <div class="story"><p>Triển lãm khảo sát hơn ba thập kỷ sáng tác của năm hoạ sĩ Gang of Five, nhóm hình thành ở Hà Nội vào nửa sau thập niên 1980. Trong bối cảnh sau Đổi Mới, họ rời khỏi khuôn mẫu Hiện thực Xã hội chủ nghĩa để đi về phía trừu tượng và biểu hiện, với cái nhìn cá nhân về con người và đời thường.</p><p>Gần bốn mươi bức tranh được trưng bày cùng tư liệu lịch sử: bài phê bình và phỏng vấn, ảnh, sổ cảm tưởng, hai phim tư liệu ngắn và một dòng thời gian về sự ra đời, phát triển và ngày gặp lại của nhóm.</p></div></div>
@@ -488,7 +491,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 </article>
 <dialog class="viewer" aria-label="Ảnh"><img alt=""><button type="button" class="shut" aria-label="Đóng ảnh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></button><div class="arrows"><button type="button" class="prev" aria-label="Ảnh trước"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="Ảnh sau"></button></div></dialog>
 </main>
-<script src="../../assets/search-vi.js?v=1c4ea736" defer></script>
-<script src="../../assets/app.js?v=1c4ea736" defer></script>
+<script src="../../assets/search-vi.js?v=de1eeb41" defer></script>
+<script src="../../assets/app.js?v=de1eeb41" defer></script>
 </body>
 </html>
