@@ -317,6 +317,9 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 }
 
 @media (max-width: 899px) {
+  body { font-size: 14.5px; }
+  .programs p, .entry .about p { font-size: 13.5px; }
+  .entry .about .at { font-size: 13px; }
   .more { display: none; }
   :root { --side: 20px; }
   .top { flex-direction: column-reverse; padding-top: 18px; gap: 18px; }
