@@ -18,6 +18,10 @@
 @font-face { font-family: 'League Spartan'; src: url(../../assets/fonts/league-spartan-latin-ext-wght-normal.woff2) format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+100-130, U+134-148, U+14A-151, U+154-17E, U+1E80-1E85; }
 @font-face { font-family: 'League Spartan'; src: url(../../assets/fonts/league-spartan-latin-wght-normal.woff2) format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+20-7E, U+A0-FF, U+131, U+152-153, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026; }
 @font-face { font-family: 'League Spartan'; src: url(../../assets/fonts/league-spartan-vietnamese-wght-normal.woff2) format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+306, U+308-309, U+31B, U+323, U+1EA0-1EF9, U+20AB; }
+/* The original design's fonts, used only where the visitor's computer has them (Phosphate comes with macOS); no font files are published */
+@font-face { font-family: 'SOF Display'; src: local('Phosphate Solid'), local('Phosphate-Solid'); font-weight: 100 900; }
+@font-face { font-family: 'SOF Text'; src: local('Typ1451 Unicode'), local('Typ1451Unicode'); font-weight: 100 500; }
+@font-face { font-family: 'SOF Text'; src: local('Typ1451 Unicode-Bold'), local('Typ145Unicode-Bold'); font-weight: 600 900; }
 
 :root {
   --ink: #171717;
@@ -26,11 +30,11 @@
   --cream: #efe9cb;
   --khaki: #b6b39e;
   --side: 50px;
-  --display: 'League Spartan', 'Arial Black', sans-serif;
+  --display: 'SOF Display', 'League Spartan', 'Arial Black', sans-serif;
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
-body { margin: 0; color: var(--ink); background: #fff; font: 300 15.5px/1.6 'Lexend', 'Helvetica Neue', Arial, sans-serif; letter-spacing: 0; min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
+body { margin: 0; color: var(--ink); background: #fff; font: 300 15.5px/1.6 'SOF Text', 'Lexend', 'Helvetica Neue', Arial, sans-serif; letter-spacing: 0; min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
 main { flex: 1; display: flex; flex-direction: column; }
 h1, h2, h3, .menu, .tabs, .side, .sq-name, .landing nav, .siblings a { font-family: var(--display); font-weight: 900; letter-spacing: .05em; text-transform: uppercase; line-height: 1.2; }
 h1, h2, h3, p, ul { margin: 0; }
@@ -388,12 +392,12 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Tìm nhóm hoặc nghệ sĩ" placeholder="Tìm nhóm hoặc nghệ sĩ" autocomplete="off" data-root="../" data-empty="Không tìm thấy nhóm nào.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/projects/gang-of-five-chancing-modern.html?v=58f2f504" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/projects/gang-of-five-chancing-modern.html?v=58f2f504" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/projects/gang-of-five-chancing-modern.html?v=1b7b6069" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/projects/gang-of-five-chancing-modern.html?v=1b7b6069" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
 <article class="work">
-<a class="close" href="../projects.html?v=58f2f504" aria-label="Đóng, về danh sách dự án" title="Đóng, về danh sách dự án"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
+<a class="close" href="../projects.html?v=1b7b6069" aria-label="Đóng, về danh sách dự án" title="Đóng, về danh sách dự án"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
 <header><p class="year">2018</p><h1>Gang of Five Lạc bước tân kỳ</h1></header>
 <div class="sheet"><div><dl><dt>Thời gian</dt><dd>20/07 – 09/09/2018</dd><dt>Địa điểm</dt><dd>The Factory, Thành phố Hồ Chí Minh</dd><dt>Giám tuyển</dt><dd>Lê Thuận Uyên</dd><dt>Nghệ sĩ</dt><dd>Hồng Việt Dũng, Hà Trí Hiếu, Đặng Xuân Hoà, Trần Lương, Phạm Quang Vinh</dd><dt>Tổ chức</dt><dd>The Factory (Thành phố Hồ Chí Minh) và Art Vietnam (Hà Nội)</dd></dl>
 <div class="story"><p>Triển lãm khảo sát hơn ba thập kỷ sáng tác của năm hoạ sĩ Gang of Five, nhóm hình thành ở Hà Nội vào nửa sau thập niên 1980. Trong bối cảnh sau Đổi Mới, họ rời khỏi khuôn mẫu Hiện thực Xã hội chủ nghĩa để đi về phía trừu tượng và biểu hiện, với cái nhìn cá nhân về con người và đời thường.</p><p>Gần bốn mươi bức tranh được trưng bày cùng tư liệu lịch sử: bài phê bình và phỏng vấn, ảnh, sổ cảm tưởng, hai phim tư liệu ngắn và một dòng thời gian về sự ra đời, phát triển và ngày gặp lại của nhóm.</p><p>Phiên bản đầu tiên diễn ra ở Hà Nội tháng 10/2017, khi năm người bạn làm việc cùng nhau trở lại sau khoảng hai mươi năm. Phiên bản ở Thành phố Hồ Chí Minh giới thiệu tranh từ những năm 1990 đến 2000, và là dự án thứ hai của chương trình Tinh thần bằng hữu.</p></div></div>
@@ -407,7 +411,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <dialog class="viewer" aria-label="Ảnh"><img alt=""><button type="button" class="shut" aria-label="Đóng ảnh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></button><div class="arrows"><button type="button" class="prev" aria-label="Ảnh trước"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="Ảnh sau"></button></div></dialog>
 <nav class="siblings" aria-label="Dự án"><a href="spirit-of-friendship.html"><span>Dự án trước</span>Tinh thần bằng hữu</a><a href="trans-southeast-asia-triennial.html"><span>Dự án sau</span>Tinh thần bằng hữu tại Triển lãm tam niên Xuyên-Đông Nam Á lần thứ nhất</a></nav>
 </main>
-<script src="../../assets/search-vi.js?v=58f2f504" defer></script>
-<script src="../../assets/app.js?v=58f2f504" defer></script>
+<script src="../../assets/search-vi.js?v=1b7b6069" defer></script>
+<script src="../../assets/app.js?v=1b7b6069" defer></script>
 </body>
 </html>

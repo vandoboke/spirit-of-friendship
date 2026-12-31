@@ -18,6 +18,10 @@
 @font-face { font-family: 'League Spartan'; src: url(../../assets/fonts/league-spartan-latin-ext-wght-normal.woff2) format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+100-130, U+134-148, U+14A-151, U+154-17E, U+1E80-1E85; }
 @font-face { font-family: 'League Spartan'; src: url(../../assets/fonts/league-spartan-latin-wght-normal.woff2) format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+20-7E, U+A0-FF, U+131, U+152-153, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026; }
 @font-face { font-family: 'League Spartan'; src: url(../../assets/fonts/league-spartan-vietnamese-wght-normal.woff2) format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+306, U+308-309, U+31B, U+323, U+1EA0-1EF9, U+20AB; }
+/* The original design's fonts, used only where the visitor's computer has them (Phosphate comes with macOS); no font files are published */
+@font-face { font-family: 'SOF Display'; src: local('Phosphate Solid'), local('Phosphate-Solid'); font-weight: 100 900; }
+@font-face { font-family: 'SOF Text'; src: local('Typ1451 Unicode'), local('Typ1451Unicode'); font-weight: 100 500; }
+@font-face { font-family: 'SOF Text'; src: local('Typ1451 Unicode-Bold'), local('Typ145Unicode-Bold'); font-weight: 600 900; }
 
 :root {
   --ink: #171717;
@@ -26,11 +30,11 @@
   --cream: #efe9cb;
   --khaki: #b6b39e;
   --side: 50px;
-  --display: 'League Spartan', 'Arial Black', sans-serif;
+  --display: 'SOF Display', 'League Spartan', 'Arial Black', sans-serif;
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
-body { margin: 0; color: var(--ink); background: #fff; font: 300 15.5px/1.6 'Lexend', 'Helvetica Neue', Arial, sans-serif; letter-spacing: 0; min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
+body { margin: 0; color: var(--ink); background: #fff; font: 300 15.5px/1.6 'SOF Text', 'Lexend', 'Helvetica Neue', Arial, sans-serif; letter-spacing: 0; min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
 main { flex: 1; display: flex; flex-direction: column; }
 h1, h2, h3, .menu, .tabs, .side, .sq-name, .landing nav, .siblings a { font-family: var(--display); font-weight: 900; letter-spacing: .05em; text-transform: uppercase; line-height: 1.2; }
 h1, h2, h3, p, ul { margin: 0; }
@@ -388,12 +392,12 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Tìm nhóm hoặc nghệ sĩ" placeholder="Tìm nhóm hoặc nghệ sĩ" autocomplete="off" data-root="../" data-empty="Không tìm thấy nhóm nào.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/projects/trans-southeast-asia-triennial.html?v=58f2f504" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/projects/trans-southeast-asia-triennial.html?v=58f2f504" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/projects/trans-southeast-asia-triennial.html?v=1b7b6069" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/projects/trans-southeast-asia-triennial.html?v=1b7b6069" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
 <article class="work">
-<a class="close" href="../projects.html?v=58f2f504" aria-label="Đóng, về danh sách dự án" title="Đóng, về danh sách dự án"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
+<a class="close" href="../projects.html?v=1b7b6069" aria-label="Đóng, về danh sách dự án" title="Đóng, về danh sách dự án"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
 <header><p class="year">2021</p><h1>Tinh thần bằng hữu tại Triển lãm tam niên Xuyên-Đông Nam Á lần thứ nhất</h1></header>
 <div class="sheet"><div><dl><dt>Thời gian</dt><dd>08/03 – 10/05/2021</dd><dt>Địa điểm</dt><dd>Bảo tàng Nghệ thuật, Đại học Nghệ thuật Quảng Châu, Trung Quốc</dd><dt>Giám tuyển</dt><dd>Biljana Ciric</dd><dt>Tổ chức</dt><dd>Bảo tàng Nghệ thuật và Trung tâm Nghiên cứu về Bảo tàng cho các ngành Nghệ thuật mới, Đại học Nghệ thuật Quảng Châu</dd></dl>
 <div class="story"><p>Năm 2021, Tinh thần bằng hữu được giới thiệu trong ‘Lặp lại để lắng nghe sâu sắc’, triển lãm mở màn của Triển lãm tam niên Xuyên-Đông Nam Á lần thứ nhất, do giám tuyển Biljana Ciric xây dựng.</p><p>Thay vì xem Đông Nam Á là một khu vực thống nhất, triển lãm tìm đến những mối quan hệ đã làm nên đời sống nghệ thuật ở từng nơi, và coi nghệ thuật là một phần của đời sống hơn là một hệ thống. Biljana Ciric dựa trên nhiều thập kỷ nghiên cứu và kết bạn của chính mình trong vùng. Ở những nơi thiếu thể chế và sự hỗ trợ, tình bạn mở ra chỗ cho nghiên cứu, trò chuyện và lắng nghe.</p><p>Ra đời giữa đại dịch, dự án còn đặt câu hỏi triển lãm tạo ra tri thức thế nào khi con người phải xa cách, và làm sao để chăm sóc nhau từ xa. Lặp lại ở đây là một lựa chọn chủ động: dựng lại những triển lãm và sự kiện quan trọng để đọc lại chúng trong hiện tại, cùng với cộng đồng đã làm nên chúng.</p><p>Hai dự án được trình bày cạnh nhau. Womanifesto là sự kiện nghệ thuật quốc tế dành cho phụ nữ, do một nhóm nữ nghệ sĩ lập ra ở Thái Lan năm 1995. Tinh thần bằng hữu là dự án nghiên cứu và triển lãm do Zoe Butt, Bill Nguyễn và Lê Thiên Bảo khởi đầu tại The Factory năm 2017, với đóng góp sau này của Vân Đỗ và Lê Thuận Uyên, về vai trò của tình bạn giữa các nghệ sĩ trong nghệ thuật thử nghiệm ở Việt Nam từ năm 1975.</p><p>Triển lãm tam niên là nền tảng nghiên cứu của Bảo tàng Nghệ thuật, Đại học Nghệ thuật Quảng Châu, nối vùng châu thổ Châu Giang và miền nam Trung Quốc với Đông Nam Á qua triển lãm, thảo luận, lưu trữ và xuất bản. Chương trình dự kiến kéo dài một năm, với triển lãm này là dự án đầu tiên và dự án thứ hai vào cuối năm 2021.</p></div></div>
@@ -407,7 +411,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <dialog class="viewer" aria-label="Ảnh"><img alt=""><button type="button" class="shut" aria-label="Đóng ảnh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></button><div class="arrows"><button type="button" class="prev" aria-label="Ảnh trước"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="Ảnh sau"></button></div></dialog>
 <nav class="siblings" aria-label="Dự án"><a href="gang-of-five-chancing-modern.html"><span>Dự án trước</span>Gang of Five Lạc bước tân kỳ</a><a href="spirit-of-friendship.html"><span>Dự án sau</span>Tinh thần bằng hữu</a></nav>
 </main>
-<script src="../../assets/search-vi.js?v=58f2f504" defer></script>
-<script src="../../assets/app.js?v=58f2f504" defer></script>
+<script src="../../assets/search-vi.js?v=1b7b6069" defer></script>
+<script src="../../assets/app.js?v=1b7b6069" defer></script>
 </body>
 </html>
