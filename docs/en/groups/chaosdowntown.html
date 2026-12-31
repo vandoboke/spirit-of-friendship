@@ -234,7 +234,7 @@ a.lead { display: block; }
 .close { color: var(--ink); }
 .close svg { width: 30px; height: 30px; stroke: currentColor; stroke-width: 6.5; fill: none; }
 .close:hover { color: var(--red); }
-.frame { position: relative; border: 1px solid #c9a09c; }
+.frame { position: relative; border: 1px solid #c9a09c; background: var(--cream); }
 .frame::before { content: ''; position: absolute; z-index: 1; left: 0; top: 0; border: 7px solid var(--red); border-right-color: transparent; border-bottom-color: transparent; }
 .frame img { width: 100%; height: auto; }
 figure { margin: 0; }
@@ -397,6 +397,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .sq { transition: none; } }
 </style>
 <script>document.documentElement.classList.add('js')</script>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.pdf"}},{"not":{"href_matches":"/*.webp"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body class="group">
 <a class="skip" href="#main">Skip to main content</a>
@@ -413,23 +414,23 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Search groups or artists" placeholder="Search groups or artists" autocomplete="off" data-root="../" data-empty="No groups found.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/groups/chaosdowntown.html?v=2ac8b8e2" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/chaosdowntown.html?v=2ac8b8e2" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/groups/chaosdowntown.html?v=02e6efb7" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/chaosdowntown.html?v=02e6efb7" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
 <article class="panel" data-prev="sao-la.html" data-next="gang-of-five.html">
 <a class="close" href="../index.html" aria-label="Close, back to all groups" title="Close, back to all groups"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
 <p class="side" aria-hidden="true">Chaosdowntown</p>
-<div class="slide first"><figure><div class="hold" style="--ratio: 1.4147"><div class="frame"><img src="../../assets/images/25-1.webp" width="1600" height="1131" alt="Chaosdowntown, photo 1"></div></div><figcaption>An artwork by Nguyễn Uyên Minh in the event ‘NetKid’ (2016) at Ga0, Ho Chi Minh City<br>All photo courtesy of Chaosdowntown</figcaption></figure>
+<div class="slide first"><figure><div class="hold" style="--ratio: 1.4147"><div class="frame"><img src="../../assets/images/25-1.webp" srcset="../../assets/images/25-1-m.webp 1200w, ../../assets/images/25-1.webp 1600w" sizes="(min-width: 900px) 38vw, 90vw" width="1600" height="1131" alt="Chaosdowntown, photo 1" fetchpriority="high"></div></div><figcaption>An artwork by Nguyễn Uyên Minh in the event ‘NetKid’ (2016) at Ga0, Ho Chi Minh City<br>All photo courtesy of Chaosdowntown</figcaption></figure>
 <div class="text" tabindex="0"><h1>Chaosdowntown (or Chaos)</h1>
 <div class="facts"><p>Ho Chi Minh City</p><p>Established 2016</p></div>
 <div class="info"><p>Between January and May 2016: no physical space</p><p>Between May 2016 and May 2017: Chaos operates as an art space and hostel in Ho Chi Minh City</p><p>From May 2017 onwards: Chaos maintains their art space by renting the rest of the building to other creative businesses</p><p><b>Members:</b> Thanh (Nu) Mai and Xuân Hạ</p></div>
 <blockquote><p>‘Thanh (Nu) Mai works as a freelance photographer and co-founder of Vanguard Zine. Beginning in 2013, Nu has returned to Saigon to hold a launch party for each zine and has been working between New York City and Saigon until now. End of 2015, Thanh (Nu) Mai met Xuân Hạ and founded Chaosdowntown (Chaos), an art space-cum-hostel business, in an attempt to finance arts activities on the ground floor by the income from renting rooms upstairs. Both Thanh (Nu) Mai and I base our work on our instinct and connections to art, instead of a result of a formal art education. Since both of us are young artists with an impromptu approach, we notice that young artists tend to isolate themselves from society, thus we wanted to create maximum access and opportunity for experimentation for our community. In May 2016, we founded Chaos, an art space that incorporates a hostel business, with the intention of using the profits gained to run exhibitions and art programs (often in association with other community partners). This model, to me personally, is also effective in motivating me to create. The first and most memorable show I curated for Chaos was titled ‘Netkid’ – an intentional inflection of “naked” - hosted by ZeroStation in February 2016. We invited photographer Phương Thảo and Nguyễn Uyên Minh. Occupying two separate closed rooms, each artist asked their guest to undress and pose for a nude photograph - these photographs were then printed and exhibited during the show. This project was very successful and received enthusiastic support from the community. Chaos became known for diverse art programs that create an intimate and friendly environment for young artists to share their perspectives. We continue to support young talent who have never had the chance to exhibit before and are committed to their art.'</p><footer>Xuân Hạ</footer></blockquote></div></div>
-<div class="slide photo"><figure><div class="hold" style="--ratio: 1.7778"><div class="frame"><img src="../../assets/images/25-2.webp" width="1600" height="900" alt="Chaosdowntown, photo 2" loading="lazy"></div></div><figcaption>‘Netkid’ (2016) at Manzi Art Space (Hanoi) with installation artwork ‘Saturn underneath’ by artist Cao Hoàng Long.<br>All photo courtesy of Chaosdowntown</figcaption></figure></div>
+<div class="slide photo"><figure><div class="hold" style="--ratio: 1.7778"><div class="frame"><img src="../../assets/images/25-2.webp" srcset="../../assets/images/25-2-m.webp 1200w, ../../assets/images/25-2.webp 1600w" sizes="(min-width: 900px) 50vw, 90vw" width="1600" height="900" alt="Chaosdowntown, photo 2" loading="lazy"></div></div><figcaption>‘Netkid’ (2016) at Manzi Art Space (Hanoi) with installation artwork ‘Saturn underneath’ by artist Cao Hoàng Long.<br>All photo courtesy of Chaosdowntown</figcaption></figure></div>
 <div class="arrows"><button type="button" class="prev" aria-label="Previous"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="Next"></button></div>
 </article>
 </main>
-<script src="../../assets/search-en.js?v=2ac8b8e2" defer></script>
-<script src="../../assets/app.js?v=2ac8b8e2" defer></script>
+<script src="../../assets/search-en.js?v=02e6efb7" defer></script>
+<script src="../../assets/app.js?v=02e6efb7" defer></script>
 </body>
 </html>

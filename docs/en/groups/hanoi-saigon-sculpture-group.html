@@ -234,7 +234,7 @@ a.lead { display: block; }
 .close { color: var(--ink); }
 .close svg { width: 30px; height: 30px; stroke: currentColor; stroke-width: 6.5; fill: none; }
 .close:hover { color: var(--red); }
-.frame { position: relative; border: 1px solid #c9a09c; }
+.frame { position: relative; border: 1px solid #c9a09c; background: var(--cream); }
 .frame::before { content: ''; position: absolute; z-index: 1; left: 0; top: 0; border: 7px solid var(--red); border-right-color: transparent; border-bottom-color: transparent; }
 .frame img { width: 100%; height: auto; }
 figure { margin: 0; }
@@ -397,6 +397,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .sq { transition: none; } }
 </style>
 <script>document.documentElement.classList.add('js')</script>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.pdf"}},{"not":{"href_matches":"/*.webp"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body class="group">
 <a class="skip" href="#main">Skip to main content</a>
@@ -413,23 +414,23 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Search groups or artists" placeholder="Search groups or artists" autocomplete="off" data-root="../" data-empty="No groups found.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/groups/hanoi-saigon-sculpture-group.html?v=2ac8b8e2" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/hanoi-saigon-sculpture-group.html?v=2ac8b8e2" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/groups/hanoi-saigon-sculpture-group.html?v=02e6efb7" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/hanoi-saigon-sculpture-group.html?v=02e6efb7" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
 <article class="panel" data-prev="hanoi-doclab.html" data-next="phu-luc.html">
 <a class="close" href="../index.html" aria-label="Close, back to all groups" title="Close, back to all groups"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
 <p class="side" aria-hidden="true">Hanoi - Saigon Sculpture Group</p>
-<div class="slide first"><figure><div class="hold" style="--ratio: 1.7241"><div class="frame"><img src="../../assets/images/17-1.webp" width="1600" height="928" alt="Hanoi - Saigon Sculpture Group, photo 1"></div></div><figcaption>Group photo at their exhibition at the Ho Chi Minh City Fine Art Association in 2014. Upper row, left to right: Journalist Vũ Lâm, Curator Nguyễn Anh Tuấn, Đào Châu Hải, Trần Trọng Tri, Hoàng Tường Minh, artist Vũ Hà Nam, Bùi Hải Sơn, Khổng Đỗ Tuyền. Lower row, from left to right: Art critic Nguyễn Quân, Phan Kim Liên, Phạm Bảo Sơn, Thái Nhật Minh, Nguyễn Ngọc Lâm, Phạm Thái Bình, Vĩnh Đô, Trần Việt Hưng, Trần Mai Quốc Khánh, Lê Cang, Artist Nguyễn Bá Khanh.</figcaption></figure>
+<div class="slide first"><figure><div class="hold" style="--ratio: 1.7241"><div class="frame"><img src="../../assets/images/17-1.webp" srcset="../../assets/images/17-1-m.webp 1200w, ../../assets/images/17-1.webp 1600w" sizes="(min-width: 900px) 38vw, 90vw" width="1600" height="928" alt="Hanoi - Saigon Sculpture Group, photo 1" fetchpriority="high"></div></div><figcaption>Group photo at their exhibition at the Ho Chi Minh City Fine Art Association in 2014. Upper row, left to right: Journalist Vũ Lâm, Curator Nguyễn Anh Tuấn, Đào Châu Hải, Trần Trọng Tri, Hoàng Tường Minh, artist Vũ Hà Nam, Bùi Hải Sơn, Khổng Đỗ Tuyền. Lower row, from left to right: Art critic Nguyễn Quân, Phan Kim Liên, Phạm Bảo Sơn, Thái Nhật Minh, Nguyễn Ngọc Lâm, Phạm Thái Bình, Vĩnh Đô, Trần Việt Hưng, Trần Mai Quốc Khánh, Lê Cang, Artist Nguyễn Bá Khanh.</figcaption></figure>
 <div class="text" tabindex="0"><h1>Hanoi - Saigon Sculpture Group</h1>
 <div class="facts"><p>Established 2009</p></div>
 <div class="info"><p><b>North:</b> independent studios in Gia Lam, Hanoi.</p><p><b>Core members:</b> Đào Châu Hải, Vũ Quang Sáng, Nguyễn Huy Tính, Lương Văn Việt, Khổng Đỗ Tuyền, Lê Lạng Lương, Nguyễn Ngọc Lâm, Trần Trọng Tri, Phạm Thái Bình, Thái Nhật Minh.</p><p><b>South:</b> Sculpture studio at 42, Street 6, Hiep Binh Chanh, Thu Duc, Ho Chi Minh City is the coworking space for most artists in the group.</p><p><b>Core members:</b> Bùi Hải Sơn, Phan Nhất Phương, Hoàng Tường Minh, Trần Việt Hưng, Vĩnh Đô, Nguyễn Hoài Huyền Vũ, Trần Mai Quốc Khánh, Phạm Đình Tiến.</p></div>
 <blockquote><p>‘The Hanoi - Saigon Sculpture Group was officially established as a bridge between Northern and Southern artists. The limited working conditions of the Vietnamese sculpture landscape has made it difficult for sculptors to work independently. Our formation came from a need for an open working environment for sculpture, aiming toward new concepts in composition and breaking free from restrictive events organized by official associations. Artists in both North and South rent studios close to one another, partly to mitigate the cost of maintaining working spaces and to facilitate easier exchange. In 2010, the group organized their first exhibition at the Ho Chi Minh City University of Fine Arts, which became a recurring event every 2 years. Over the last 7 years, the members organized many exchange trips (Northern artists go South to Ong Chuong Isle in the Mekong Delta; while Southern artists head Northwest to Ha Giang, Dong Van, Lao Cai or Lang Son). This enhances the connection between members while evoking new creative energy. After their exhibition in 2016, recognizing their issues in human resources and exhibition organization, the group is now intent on a new way of function, with emphasis on curatorial and investment in social media promotion to catch up with recent developments in the contemporary art scene.’</p><footer>Bùi Hải Sơn</footer></blockquote></div></div>
-<div class="slide photo"><figure><div class="hold" style="--ratio: 1.7778"><div class="frame"><img src="../../assets/images/17-2.webp" width="1600" height="900" alt="Hanoi - Saigon Sculpture Group, photo 2" loading="lazy"></div></div><figcaption>A corner of the artists' sculpture studio in Hiep Binh Chanh, Thu Duc, Ho Chi Minh City</figcaption></figure></div>
+<div class="slide photo"><figure><div class="hold" style="--ratio: 1.7778"><div class="frame"><img src="../../assets/images/17-2.webp" srcset="../../assets/images/17-2-m.webp 1200w, ../../assets/images/17-2.webp 1600w" sizes="(min-width: 900px) 50vw, 90vw" width="1600" height="900" alt="Hanoi - Saigon Sculpture Group, photo 2" loading="lazy"></div></div><figcaption>A corner of the artists' sculpture studio in Hiep Binh Chanh, Thu Duc, Ho Chi Minh City</figcaption></figure></div>
 <div class="arrows"><button type="button" class="prev" aria-label="Previous"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="Next"></button></div>
 </article>
 </main>
-<script src="../../assets/search-en.js?v=2ac8b8e2" defer></script>
-<script src="../../assets/app.js?v=2ac8b8e2" defer></script>
+<script src="../../assets/search-en.js?v=02e6efb7" defer></script>
+<script src="../../assets/app.js?v=02e6efb7" defer></script>
 </body>
 </html>

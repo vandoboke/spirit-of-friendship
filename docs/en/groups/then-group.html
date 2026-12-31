@@ -234,7 +234,7 @@ a.lead { display: block; }
 .close { color: var(--ink); }
 .close svg { width: 30px; height: 30px; stroke: currentColor; stroke-width: 6.5; fill: none; }
 .close:hover { color: var(--red); }
-.frame { position: relative; border: 1px solid #c9a09c; }
+.frame { position: relative; border: 1px solid #c9a09c; background: var(--cream); }
 .frame::before { content: ''; position: absolute; z-index: 1; left: 0; top: 0; border: 7px solid var(--red); border-right-color: transparent; border-bottom-color: transparent; }
 .frame img { width: 100%; height: auto; }
 figure { margin: 0; }
@@ -397,6 +397,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .sq { transition: none; } }
 </style>
 <script>document.documentElement.classList.add('js')</script>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.pdf"}},{"not":{"href_matches":"/*.webp"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body class="group">
 <a class="skip" href="#main">Skip to main content</a>
@@ -413,23 +414,23 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Search groups or artists" placeholder="Search groups or artists" autocomplete="off" data-root="../" data-empty="No groups found.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/groups/then-group.html?v=2ac8b8e2" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/then-group.html?v=2ac8b8e2" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/groups/then-group.html?v=02e6efb7" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/then-group.html?v=02e6efb7" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
 <article class="panel" data-prev="new-form.html" data-next="xem.html">
 <a class="close" href="../index.html" aria-label="Close, back to all groups" title="Close, back to all groups"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
 <p class="side" aria-hidden="true">Then Group</p>
-<div class="slide first"><figure><div class="hold" style="--ratio: 1.4995"><div class="frame"><img src="../../assets/images/22-1.webp" width="1600" height="1067" alt="Then Group, photo 1"></div></div><figcaption>Artist Nguyễn Văn Hè performing in front of the work ‘The Silent Knives’ by artist Trần Tuấn at the event ‘Art Party: Mumbo Jumbo II’, 2016.<br>Photo courtesy of artist Trần Tuấn - Then café.</figcaption></figure>
+<div class="slide first"><figure><div class="hold" style="--ratio: 1.4995"><div class="frame"><img src="../../assets/images/22-1.webp" srcset="../../assets/images/22-1-m.webp 1200w, ../../assets/images/22-1.webp 1600w" sizes="(min-width: 900px) 38vw, 90vw" width="1600" height="1067" alt="Then Group, photo 1" fetchpriority="high"></div></div><figcaption>Artist Nguyễn Văn Hè performing in front of the work ‘The Silent Knives’ by artist Trần Tuấn at the event ‘Art Party: Mumbo Jumbo II’, 2016.<br>Photo courtesy of artist Trần Tuấn - Then café.</figcaption></figure>
 <div class="text" tabindex="0"><h1>Then Group</h1>
 <div class="facts"><p>Hue City</p><p>Established 2012</p></div>
 <div class="info"><p><b>Members:</b> Nguyễn Văn Duy, Nguyễn Văn Hè, Nguyễn Thị Hà My, Nguyễn Hoàng Việt, Nguyễn Văn An, Nguyễn Hóa, Lê Thanh, Hồng Thiện Quốc, Trương Thế Linh, Hoàng Ngọc Tú, Phạm Anh, Vũ Duy Tâm, Trần Ngọc Bảy, Chung Tử Dạ, Ana Fortuna, Tôn Thất Minh Nhật, Trần Hữu Nhật, Trần Tuấn</p></div>
 <blockquote><p>‘Friendship is the determining factor that connects the relations between members of Then Group, which was the main motivation for my establishing Then Café as a space for us all to meet. After I opened the café, artist friends in our community would “nudge” me to organize art events here. Sharing our group’s spirit and style - discussing artwork and sharing ideas over drinks - Then Cafe’s events are typically celebrated with joviality as ‘Art Parties’ (“Art Party: Mumbo Jumbo” and “Art Party: Mumbo Jumbo 2”). For these projects, we established a more open selection process, accepting artworks that were incomplete. The participating artists could bring any artworks they have and take them back after the exhibition closed. This means we encouraged experimentation from the artists, instead of focusing on the display of their final works. After a similar event “Ba Hồi Ri Ba Hồi Rứa” in 2015 (which translates as ‘Here like this There like that’, an idiom in Hue that refers to something constantly changing) we decided a different format for our events was necessary to ensure our groups’ flexibility (due to difficulties in management and organization, as well as the lack of time commitment from members to ensure continuous programming). Today each artist works independently but still united in our purpose under the name ‘Then Group’.</p><footer>Trần Tuấn</footer></blockquote></div></div>
-<div class="slide photo"><figure><div class="hold" style="--ratio: 1.4967"><div class="frame"><img src="../../assets/images/22-2.webp" width="1600" height="1069" alt="Then Group, photo 2" loading="lazy"></div></div><figcaption>Then Group on an exchange trip with artist group Chiang Mai, Chiang Mai, Thailand, 2016. From left to right: Nguyễn An (blue shirt), Hà My, Monrat Chasungnern, two Thai university students studying fine arts (names unknown), Yupha (with curly hair, teacher at University of Fine Arts Chiang Mai), Trần Tuấn, Hồng Thiện Quốc, and Hoàng Ngọc Tú.<br>Photo courtesy of artist Trần Tuấn - Then café.</figcaption></figure></div>
+<div class="slide photo"><figure><div class="hold" style="--ratio: 1.4967"><div class="frame"><img src="../../assets/images/22-2.webp" srcset="../../assets/images/22-2-m.webp 1200w, ../../assets/images/22-2.webp 1600w" sizes="(min-width: 900px) 50vw, 90vw" width="1600" height="1069" alt="Then Group, photo 2" loading="lazy"></div></div><figcaption>Then Group on an exchange trip with artist group Chiang Mai, Chiang Mai, Thailand, 2016. From left to right: Nguyễn An (blue shirt), Hà My, Monrat Chasungnern, two Thai university students studying fine arts (names unknown), Yupha (with curly hair, teacher at University of Fine Arts Chiang Mai), Trần Tuấn, Hồng Thiện Quốc, and Hoàng Ngọc Tú.<br>Photo courtesy of artist Trần Tuấn - Then café.</figcaption></figure></div>
 <div class="arrows"><button type="button" class="prev" aria-label="Previous"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="Next"></button></div>
 </article>
 </main>
-<script src="../../assets/search-en.js?v=2ac8b8e2" defer></script>
-<script src="../../assets/app.js?v=2ac8b8e2" defer></script>
+<script src="../../assets/search-en.js?v=02e6efb7" defer></script>
+<script src="../../assets/app.js?v=02e6efb7" defer></script>
 </body>
 </html>

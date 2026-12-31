@@ -234,7 +234,7 @@ a.lead { display: block; }
 .close { color: var(--ink); }
 .close svg { width: 30px; height: 30px; stroke: currentColor; stroke-width: 6.5; fill: none; }
 .close:hover { color: var(--red); }
-.frame { position: relative; border: 1px solid #c9a09c; }
+.frame { position: relative; border: 1px solid #c9a09c; background: var(--cream); }
 .frame::before { content: ''; position: absolute; z-index: 1; left: 0; top: 0; border: 7px solid var(--red); border-right-color: transparent; border-bottom-color: transparent; }
 .frame img { width: 100%; height: auto; }
 figure { margin: 0; }
@@ -397,6 +397,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .sq { transition: none; } }
 </style>
 <script>document.documentElement.classList.add('js')</script>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.pdf"}},{"not":{"href_matches":"/*.webp"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body class="group">
 <a class="skip" href="#main">Tới nội dung chính</a>
@@ -413,14 +414,14 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Tìm nhóm hoặc nghệ sĩ" placeholder="Tìm nhóm hoặc nghệ sĩ" autocomplete="off" data-root="../" data-empty="Không tìm thấy nhóm nào.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/groups/wonderful-district.html?v=2ac8b8e2" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/wonderful-district.html?v=2ac8b8e2" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/groups/wonderful-district.html?v=02e6efb7" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/wonderful-district.html?v=02e6efb7" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
 <article class="panel" data-prev="infinity.html" data-next="zenei-gang-of-five.html">
 <a class="close" href="../index.html" aria-label="Đóng, về danh sách nhóm" title="Đóng, về danh sách nhóm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
 <p class="side" aria-hidden="true">Wonderful District</p>
-<div class="slide first"><figure><div class="hold" style="--ratio: 0.7069"><div class="frame"><img src="../../assets/images/09-1.webp" width="1131" height="1600" alt="Wonderful District, ảnh 1"></div></div><figcaption>‘AW' - một cuối tuần dành trọn để vinh danh Andy Warhol. Căn hộ của hai nhà sáng lập được sắp đặt lại, lấy cảm hứng từ không gian nghệ thuật nổi tiếng của Warhol, mang tên ‘Factory'; chương trình bao gồm trình chiếu các bộ phim thể nghiệm của Warhol, và tái dựng tác phẩm video mang tên ‘Mười lăm phút danh vọng’ cùng khán giả<br>(Ảnh chụp cung cấp bởi Atelier Wonderful)</figcaption></figure>
+<div class="slide first"><figure><div class="hold" style="--ratio: 0.7069"><div class="frame"><img src="../../assets/images/09-1.webp" width="1131" height="1600" alt="Wonderful District, ảnh 1" fetchpriority="high"></div></div><figcaption>‘AW' - một cuối tuần dành trọn để vinh danh Andy Warhol. Căn hộ của hai nhà sáng lập được sắp đặt lại, lấy cảm hứng từ không gian nghệ thuật nổi tiếng của Warhol, mang tên ‘Factory'; chương trình bao gồm trình chiếu các bộ phim thể nghiệm của Warhol, và tái dựng tác phẩm video mang tên ‘Mười lăm phút danh vọng’ cùng khán giả<br>(Ảnh chụp cung cấp bởi Atelier Wonderful)</figcaption></figure>
 <div class="text" tabindex="0"><h1>Wonderful District</h1>
 <div class="facts"><p>Thành phố Hồ Chí Minh</p><p>Thành lập 2006</p><p>Ngưng hoạt động 2011</p></div>
 <div class="info"><p><b>Thành viên:</b> Sandrine Llouquet và Bertrand Peret</p></div>
@@ -429,7 +430,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <div class="arrows"><button type="button" class="prev" aria-label="Trước"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="Tiếp"></button></div>
 </article>
 </main>
-<script src="../../assets/search-vi.js?v=2ac8b8e2" defer></script>
-<script src="../../assets/app.js?v=2ac8b8e2" defer></script>
+<script src="../../assets/search-vi.js?v=02e6efb7" defer></script>
+<script src="../../assets/app.js?v=02e6efb7" defer></script>
 </body>
 </html>

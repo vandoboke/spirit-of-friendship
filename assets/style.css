@@ -220,7 +220,7 @@ a.lead { display: block; }
 .close { color: var(--ink); }
 .close svg { width: 30px; height: 30px; stroke: currentColor; stroke-width: 6.5; fill: none; }
 .close:hover { color: var(--red); }
-.frame { position: relative; border: 1px solid #c9a09c; }
+.frame { position: relative; border: 1px solid #c9a09c; background: var(--cream); }
 .frame::before { content: ''; position: absolute; z-index: 1; left: 0; top: 0; border: 7px solid var(--red); border-right-color: transparent; border-bottom-color: transparent; }
 .frame img { width: 100%; height: auto; }
 figure { margin: 0; }

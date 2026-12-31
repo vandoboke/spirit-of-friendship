@@ -234,7 +234,7 @@ a.lead { display: block; }
 .close { color: var(--ink); }
 .close svg { width: 30px; height: 30px; stroke: currentColor; stroke-width: 6.5; fill: none; }
 .close:hover { color: var(--red); }
-.frame { position: relative; border: 1px solid #c9a09c; }
+.frame { position: relative; border: 1px solid #c9a09c; background: var(--cream); }
 .frame::before { content: ''; position: absolute; z-index: 1; left: 0; top: 0; border: 7px solid var(--red); border-right-color: transparent; border-bottom-color: transparent; }
 .frame img { width: 100%; height: auto; }
 figure { margin: 0; }
@@ -397,6 +397,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .sq { transition: none; } }
 </style>
 <script>document.documentElement.classList.add('js')</script>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.pdf"}},{"not":{"href_matches":"/*.webp"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body class="group">
 <a class="skip" href="#main">Tới nội dung chính</a>
@@ -413,23 +414,23 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Tìm nhóm hoặc nghệ sĩ" placeholder="Tìm nhóm hoặc nghệ sĩ" autocomplete="off" data-root="../" data-empty="Không tìm thấy nhóm nào.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/groups/hanoi-triad.html?v=2ac8b8e2" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/hanoi-triad.html?v=2ac8b8e2" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/groups/hanoi-triad.html?v=02e6efb7" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/hanoi-triad.html?v=02e6efb7" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
 <article class="panel" data-prev="salon-natasha.html" data-next="nha-san.html">
 <a class="close" href="../index.html" aria-label="Đóng, về danh sách nhóm" title="Đóng, về danh sách nhóm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
 <p class="side" aria-hidden="true">Hanoi Triad</p>
-<div class="slide first"><figure><div class="hold" style="--ratio: 0.6719"><div class="frame"><img src="../../assets/images/04-1.webp" width="768" height="1143" alt="Hanoi Triad, ảnh 1"></div></div><figcaption>Các nghệ sĩ Nguyễn Minh Thành, Nguyễn Quang Huy, Nguyễn Văn Cường, và người bạn Đinh Bảo Long (từ dưới lên trên, chiều kim đồng hồ)<br>(Ảnh chụp cung cấp bởi Hanoi Triad)</figcaption></figure>
+<div class="slide first"><figure><div class="hold" style="--ratio: 0.6719"><div class="frame"><img src="../../assets/images/04-1.webp" width="768" height="1143" alt="Hanoi Triad, ảnh 1" fetchpriority="high"></div></div><figcaption>Các nghệ sĩ Nguyễn Minh Thành, Nguyễn Quang Huy, Nguyễn Văn Cường, và người bạn Đinh Bảo Long (từ dưới lên trên, chiều kim đồng hồ)<br>(Ảnh chụp cung cấp bởi Hanoi Triad)</figcaption></figure>
 <div class="text" tabindex="0"><h1>Hanoi Triad</h1>
 <div class="facts"><p>Căn hộ kiểu Liên Xô của Nguyễn Quang Huy, phố Hàng Chuối, Hà Nội</p><p>Thành lập 1993</p></div>
 <div class="info"><p><b>Thành viên:</b> Nguyễn Minh Thành, Nguyễn Quang Huy, Nguyễn Văn Cường</p></div>
 <blockquote><p>‘Khi ấy, xem Trương Tân vẽ những tranh mới mẻ và táo bạo, xem tác phẩm của Veronika Radulovic [nghệ sĩ người Đức đã sinh sống và làm việc nhiều năm tại Hà Nội từ đầu những năm 1990], cùng những cuốn sách và video nghệ thuật đương đại nước ngoài mà Veronika mang qua, cộng thêm những bàn luận và chuyện trò... - tất cả đã tạo nên cảm hứng cho chúng tôi tập vẽ và sáng tác. Đồng thời, việc học ở trường cũng càng trở nên chểnh mảng và chán nản hơn. Mỗi khi gặp bạn bè mới, cả ba chúng tôi đều cho họ xem những bức vẽ được sáng tác tại căn phòng Hàng Chuối đó. Vì thế, ai đã gặp thì đều nhớ là đã gặp và xem tác phẩm của cả ba người. Rồi mỗi khi ai mời đi chơi hay đi ăn tiệc, thì cũng ba người đều được mời. Vậy nên hình ảnh nhóm ba người được tạo nên như thế…. Trong suốt thời gian này, trong thâm tâm tôi không coi chúng tôi là một nhóm, chẳng qua chỉ là hay được mời cùng nhau thôi, còn điều cốt yếu vẫn là, chúng tôi là ba người bạn thân với nhau… Vậy nên cái gọi là &quot;nhóm&quot; của chúng tôi không có ngày thành lập và cũng chẳng có ngày chia tay. Có lẽ sau này chúng tôi về già hơn nữa, sẽ thành lập cũng nên!’</p><footer>Nguyễn Minh Thành</footer></blockquote></div></div>
-<div class="slide photo"><figure><div class="hold" style="--ratio: 1.6719"><div class="frame"><img src="../../assets/images/04-2.webp" width="1600" height="957" alt="Hanoi Triad, ảnh 2" loading="lazy"></div></div><figcaption>Nguyễn Văn Cường, Nguyễn Minh Thành, và Nguyễn Quang Huy (từ trái qua phải) tại khai mạc triển lãm cá nhân ‘Naïve of Hanoi’ (tạm dịch: ‘Thơ ngây Hà Nội’) của nghệ sĩ Nguyễn Như Ý, Salon Natasha, 25/09/1998<br>(Ảnh chụp cung cấp bởi Natasha Kraevskaia)</figcaption></figure></div>
+<div class="slide photo"><figure><div class="hold" style="--ratio: 1.6719"><div class="frame"><img src="../../assets/images/04-2.webp" srcset="../../assets/images/04-2-m.webp 1200w, ../../assets/images/04-2.webp 1600w" sizes="(min-width: 900px) 50vw, 90vw" width="1600" height="957" alt="Hanoi Triad, ảnh 2" loading="lazy"></div></div><figcaption>Nguyễn Văn Cường, Nguyễn Minh Thành, và Nguyễn Quang Huy (từ trái qua phải) tại khai mạc triển lãm cá nhân ‘Naïve of Hanoi’ (tạm dịch: ‘Thơ ngây Hà Nội’) của nghệ sĩ Nguyễn Như Ý, Salon Natasha, 25/09/1998<br>(Ảnh chụp cung cấp bởi Natasha Kraevskaia)</figcaption></figure></div>
 <div class="arrows"><button type="button" class="prev" aria-label="Trước"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="Tiếp"></button></div>
 </article>
 </main>
-<script src="../../assets/search-vi.js?v=2ac8b8e2" defer></script>
-<script src="../../assets/app.js?v=2ac8b8e2" defer></script>
+<script src="../../assets/search-vi.js?v=02e6efb7" defer></script>
+<script src="../../assets/app.js?v=02e6efb7" defer></script>
 </body>
 </html>

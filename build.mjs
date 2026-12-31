@@ -52,6 +52,7 @@ ${image ? `<meta property="og:image" content="${site.baseUrl}/assets/images/${im
 <link rel="icon" href="${up}assets/favicon.svg?v=2" type="image/svg+xml">
 ${styles(up)}
 <script>document.documentElement.classList.add('js')</script>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.pdf"}},{"not":{"href_matches":"/*.webp"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body class="${cls}">
 <a class="skip" href="#main">${t.labels.skip}</a>
@@ -86,7 +87,7 @@ const videoId = (url) => new URL(url).searchParams.get('v');
 const frame = (url) => { const u = `https://i.ytimg.com/vi/${videoId(url)}/`; return `<img src="${u}mqdefault.jpg" srcset="${u}mqdefault.jpg 320w, ${u}maxresdefault.jpg 1280w" sizes="(min-width: 900px) 340px, 90vw" width="320" height="180" alt="" referrerpolicy="no-referrer">`; };
 const square = (g, lang) => {
   const t = g[lang];
-  return `<li><a class="sq" href="groups/${g.slug}.html"><span class="sq-name">${esc(t.name)}</span><img src="../assets/images/${g.images[0].file}-t.webp" width="320" height="320" alt=""></a></li>`;
+  return `<li><a class="sq" href="groups/${g.slug}.html"><span class="sq-name">${esc(t.name)}</span><img src="../assets/images/${g.images[0].file}-t.webp" data-big="${big(g.images[0])}" width="320" height="320" alt=""></a></li>`;
 };
 const columns = (entries, lang) => `<div class="cols">${entries.map(([k, list]) =>
   `<section class="col"><h3>${k}</h3><ul>${list.map((g) => square(g, lang)).join('')}</ul></section>`).join('')}</div>`;
@@ -118,10 +119,13 @@ const labelled = (s) => {
   return m ? `<p><b>${m[1]}:</b> ${esc(m[2])}</p>` : `<p>${esc(s)}</p>`;
 };
 
+// The file a group page opens with, named on its thumbnail so that app.js can load it ahead
+const big = (im) => `${im.file}${im.width > 1200 ? '-m' : ''}.webp`;
+
 function group(g, i, lang) {
   const t = site[lang], L = t.labels, d = g[lang];
   const prev = groups[(i + groups.length - 1) % groups.length], next = groups[(i + 1) % groups.length];
-  const fig = (im, n, lead) => `<figure><div class="hold" style="--ratio: ${(im.width / im.height).toFixed(4)}"><div class="frame"><img src="../../assets/images/${im.file}.webp" width="${im.width}" height="${im.height}" alt="${esc(`${d.name}, ${L.photo.toLowerCase()} ${n + 1}`)}"${lead ? '' : ' loading="lazy"'}></div></div><figcaption>${caption(im.caption[lang])}${d.credit ? `<br>${esc(d.credit)}` : ''}</figcaption></figure>`;
+  const fig = (im, n, lead) => `<figure><div class="hold" style="--ratio: ${(im.width / im.height).toFixed(4)}"><div class="frame"><img src="../../assets/images/${im.file}.webp"${im.width > 1200 ? ` srcset="../../assets/images/${im.file}-m.webp 1200w, ../../assets/images/${im.file}.webp ${im.width}w" sizes="(min-width: 900px) ${lead ? 38 : 50}vw, 90vw"` : ''} width="${im.width}" height="${im.height}" alt="${esc(`${d.name}, ${L.photo.toLowerCase()} ${n + 1}`)}"${lead ? ' fetchpriority="high"' : ' loading="lazy"'}></div></div><figcaption>${caption(im.caption[lang])}${d.credit ? `<br>${esc(d.credit)}` : ''}</figcaption></figure>`;
   const quotes = d.quotes.map((q) => `<blockquote>${q.text.map((p) => `<p>${esc(p)}</p>`).join('')}<footer>${esc(q.author)}</footer></blockquote>`).join('');
   const body = `<article class="panel" data-prev="${prev.slug}.html" data-next="${next.slug}.html">
 <a class="close" href="../index.html" aria-label="${L.close}" title="${L.close}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
@@ -173,7 +177,7 @@ function projectPage(p, i, lang) {
 <figure>${lead}</figure></div>
 <section><h2>${L.install}</h2>${gallery(p.slug, p.name)}</section>
 ${p.programs ? `<section><h2>${L.programs}</h2><ol class="programs">${p.programs.map(program).join('')}</ol></section>` : ''}
-${p.groups ? `<section><h2>${(p.groups.length === 1 && L.takingOne) || L.taking}</h2><ul class="faces${p.groups.length === 1 ? ' one' : ''}">${p.groups.map((s) => `<li><a href="../groups/${s}.html"><img src="../../assets/images/${bySlug(s).images[0].file}-t.webp" width="320" height="320" alt="" loading="lazy"><span>${esc(bySlug(s)[lang].name)}</span></a>${p.groups.length === 1 ? bySlug(s)[lang].info.map((x) => `<p>${esc(x)}</p>`).join('') : ''}</li>`).join('')}</ul></section>` : ''}
+${p.groups ? `<section><h2>${(p.groups.length === 1 && L.takingOne) || L.taking}</h2><ul class="faces${p.groups.length === 1 ? ' one' : ''}">${p.groups.map((s) => `<li><a href="../groups/${s}.html"><img src="../../assets/images/${bySlug(s).images[0].file}-t.webp" data-big="${big(bySlug(s).images[0])}" width="320" height="320" alt="" loading="lazy"><span>${esc(bySlug(s)[lang].name)}</span></a>${p.groups.length === 1 ? bySlug(s)[lang].info.map((x) => `<p>${esc(x)}</p>`).join('') : ''}</li>`).join('')}</ul></section>` : ''}
 ${p.essays ? `<section><h2>${L.essays}</h2><ul class="papers">${t.essays.map((e) => `<li><a href="../../assets/docs/${e.file}">${esc(e.title)}</a><span>${esc(e.author)}</span></li>`).join('')}</ul></section>` : ''}
 <section class="sources"><h2>${L.source}</h2><ul>${p.sources.map((s) => `<li><a href="${s.url}" rel="noopener">${esc(s.name)}</a></li>`).join('')}</ul></section>
 </article>
@@ -241,7 +245,7 @@ function timelinePage(lang) {
   const t = site[lang], L = t.labels, years = timeline[lang];
   const founded = (y) => {
     const list = groups.filter((g) => g.year === y);
-    return list.length ? `<div class="event"><div class="founded"><p>${L.founded}</p><ul>${list.map((g) => `<li><a href="groups/${g.slug}.html"><img src="../assets/images/${g.images[0].file}-t.webp" width="320" height="320" alt="" loading="lazy"><span>${esc(g[lang].name)}</span></a></li>`).join('')}</ul></div></div>` : '';
+    return list.length ? `<div class="event"><div class="founded"><p>${L.founded}</p><ul>${list.map((g) => `<li><a href="groups/${g.slug}.html"><img src="../assets/images/${g.images[0].file}-t.webp" data-big="${big(g.images[0])}" width="320" height="320" alt="" loading="lazy"><span>${esc(g[lang].name)}</span></a></li>`).join('')}</ul></div></div>` : '';
   };
   let count = 0;
   const entries = (items) => {
@@ -277,7 +281,7 @@ ${styles('')}
 <body class="landing">
 <main>
 <h1 class="vh">Tinh thần bằng hữu | Spirit of Friendship</h1>
-<img src="assets/images/landing-2400.webp" srcset="assets/images/landing-1200.webp 1200w, assets/images/landing-2400.webp 2400w" sizes="100vw" width="2400" height="1600" alt="Khai mạc triển lãm Tinh thần bằng hữu, 29/09/2017">
+<img src="assets/images/landing-2400.webp" srcset="assets/images/landing-1200.webp 1200w, assets/images/landing-2400.webp 2400w" sizes="100vw" width="2400" height="1600" fetchpriority="high" alt="Khai mạc triển lãm Tinh thần bằng hữu, 29/09/2017">
 <nav><a href="vi/index.html" lang="vi">Tiếng Việt</a><a href="en/index.html" lang="en">English</a></nav>
 </main>
 </body>

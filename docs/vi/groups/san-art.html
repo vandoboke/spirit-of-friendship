@@ -234,7 +234,7 @@ a.lead { display: block; }
 .close { color: var(--ink); }
 .close svg { width: 30px; height: 30px; stroke: currentColor; stroke-width: 6.5; fill: none; }
 .close:hover { color: var(--red); }
-.frame { position: relative; border: 1px solid #c9a09c; }
+.frame { position: relative; border: 1px solid #c9a09c; background: var(--cream); }
 .frame::before { content: ''; position: absolute; z-index: 1; left: 0; top: 0; border: 7px solid var(--red); border-right-color: transparent; border-bottom-color: transparent; }
 .frame img { width: 100%; height: auto; }
 figure { margin: 0; }
@@ -397,6 +397,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .sq { transition: none; } }
 </style>
 <script>document.documentElement.classList.add('js')</script>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.pdf"}},{"not":{"href_matches":"/*.webp"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body class="group">
 <a class="skip" href="#main">Tới nội dung chính</a>
@@ -413,24 +414,24 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Tìm nhóm hoặc nghệ sĩ" placeholder="Tìm nhóm hoặc nghệ sĩ" autocomplete="off" data-root="../" data-empty="Không tìm thấy nhóm nào.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/groups/san-art.html?v=2ac8b8e2" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/san-art.html?v=2ac8b8e2" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/groups/san-art.html?v=02e6efb7" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/san-art.html?v=02e6efb7" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
 <article class="panel" data-prev="hanoilink.html" data-next="om.html">
 <a class="close" href="../index.html" aria-label="Đóng, về danh sách nhóm" title="Đóng, về danh sách nhóm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
 <p class="side" aria-hidden="true">Sàn Art</p>
-<div class="slide first"><figure><div class="hold" style="--ratio: 1.4995"><div class="frame"><img src="../../assets/images/13-1.webp" width="1600" height="1067" alt="Sàn Art, ảnh 1"></div></div><figcaption>Các thành viên Hội đồng quản trị của Sàn Art năm 2011: từ trái qua phải - Phunam, Đinh Q Lê, Matt Lucero, Zoe Butt, và Tuấn Andrew Nguyễn<br>(Ảnh cung cấp bởi Sàn Art)</figcaption></figure>
+<div class="slide first"><figure><div class="hold" style="--ratio: 1.4995"><div class="frame"><img src="../../assets/images/13-1.webp" srcset="../../assets/images/13-1-m.webp 1200w, ../../assets/images/13-1.webp 1600w" sizes="(min-width: 900px) 38vw, 90vw" width="1600" height="1067" alt="Sàn Art, ảnh 1" fetchpriority="high"></div></div><figcaption>Các thành viên Hội đồng quản trị của Sàn Art năm 2011: từ trái qua phải - Phunam, Đinh Q Lê, Matt Lucero, Zoe Butt, và Tuấn Andrew Nguyễn<br>(Ảnh cung cấp bởi Sàn Art)</figcaption></figure>
 <div class="text" tabindex="0"><h1>Sàn Art</h1>
 <div class="facts"><p>Ban đầu, Sàn Art toạ lạc ở một cửa tiệm trên đường Lý Tự Trọng, Quận 1. Sau đó, chuyển về một căn villa ở số 3 Mê Linh, quận Bình Thạnh vào năm 2009. Từ năm 2017, chuyển địa bàn về Nam Kỳ Khởi Nghĩa, Quận 1 (lầu ba của Cà phê Thứ Bảy)</p><p>Thành lập 2007</p></div>
 <div class="info"><p><b>Thành viên:</b> Đồng sáng lập bởi Đinh Q Lê, Tuấn Andrew Nguyễn, Tiffany Chung và Phunam. Các thành viên sau đó bao gồm Zoe Butt, Võ Quỳnh Hoa, Matt Lucero, Nhung Lê, Trần Minh Đức, Arlette Quỳnh-Anh Trần, Trà Bích Nguyễn, Dương Mạnh Hùng, Ngọc Nâu, Phương Nguyễn và Ngọc Asari. Sàn Art được hỗ trợ bởi Ban Điều hành và Ban Cố vấn quốc tế (cho từng chương trình nhất định) và một đội ngũ các thực tập sinh và tình nguyện viên tuyệt vời.</p></div>
 <blockquote><p>‘Quá trình phôi thai của Sàn Art đã chiếm nhiều tâm trí của nghệ sĩ Đinh Q Lê trong một thời gian dài trước khi anh đề xuất ý tưởng đó với tôi vào đầu năm 2007. Bên cạnh những mối lo ngại về xuất thân nghệ sĩ và không có kinh nghiệm trong việc vận hành một không gian nghệ thuật (chúng tôi đều không phải giám tuyển hay người điều hành nghệ thuật), nỗi sợ lớn nhất của chúng tôi là danh tính Việt kiều của mình (thường không được xem là có một kết nối lâu dài và bền chặt với Việt Nam) sẽ trở thành một chướng ngại ngăn cản chúng tôi chia sẻ trải nghiệm với cộng đồng nghệ thuật. Tuy vậy, tất cả các nhà đồng sáng lập của Sàn Art đều cảm thấy tầm quan trọng của việc xây dựng và đóng góp cho cộng đồng đó. Mục đích của chúng tôi là để gặp gỡ và gìn giữ mối quan hệ với những người bạn, cả mới và cũ. Mỗi cuộc thảo luận nảy lửa của chúng tôi đều kết thúc với lòng quyết tâm rằng cách duy nhất để Sàn Art vận hành là dựa trên tính bền vững. Đó là cam kết của chúng tôi với cộng đồng.</p><p>Tôi vẫn còn nhớ triển lãm thứ ba, ‘Ranh giới mong manh’, mà tôi làm giám tuyển cho Sàn Art vào năm 2007 – một triển lãm nơi tinh thần bằng hữu trở thành nền tảng quan trọng. Khi ấy, tôi vừa thực hiện xong các dự án với cộng đồng vẽ graffiti mới manh nha thành lập ở Sài Gòn. Tôi đã mời những người bạn mới ấy đến tham gia vào triển lãm, bao gồm một buổi biểu diễn của một nhóm rapper trẻ tên là SouthGanz, với trưởng nhóm là một nghệ sĩ graffiti và rapper tên Wowy. Anh cũng là một người bạn thân mà tôi đã làm việc cùng trong nhiều năm sau đó. Giây phút khi tôi chứng kiến buổi diễn của họ, với không gian diễn chật cứng bên trong bên ngoài, là giây phút tôi cảm nhận một sự hào hứng phấn khích chảy qua huyết quản, bắt nguồn từ những hi vọng về tương lai của cộng đồng nghệ thuật nơi đây.’</p><footer>Tuấn Andrew Nguyễn</footer></blockquote></div></div>
-<div class="slide photo"><figure><div class="hold" style="--ratio: 1.7372"><div class="frame"><img src="../../assets/images/13-2.webp" width="1600" height="921" alt="Sàn Art, ảnh 2" loading="lazy"></div></div><figcaption>Buổi diễn thuyết khai mạc ‘Trí/ Thức' của giáo sư Ngô Bảo Châu tại Đại học Khoa học Xã hội và Nhân văn, Thành phố Hồ Chí Minh; mở màn cho dự án mang tính đối thoại kéo dài 3 năm ‘Nhận thức Thực tại’ tổ chức bởi Sàn Art, 2013.<br>(Ảnh cung cấp bởi Nguyen Thanh Tuan)</figcaption></figure></div>
+<div class="slide photo"><figure><div class="hold" style="--ratio: 1.7372"><div class="frame"><img src="../../assets/images/13-2.webp" srcset="../../assets/images/13-2-m.webp 1200w, ../../assets/images/13-2.webp 1600w" sizes="(min-width: 900px) 50vw, 90vw" width="1600" height="921" alt="Sàn Art, ảnh 2" loading="lazy"></div></div><figcaption>Buổi diễn thuyết khai mạc ‘Trí/ Thức' của giáo sư Ngô Bảo Châu tại Đại học Khoa học Xã hội và Nhân văn, Thành phố Hồ Chí Minh; mở màn cho dự án mang tính đối thoại kéo dài 3 năm ‘Nhận thức Thực tại’ tổ chức bởi Sàn Art, 2013.<br>(Ảnh cung cấp bởi Nguyen Thanh Tuan)</figcaption></figure></div>
 <div class="slide photo"><figure><div class="hold" style="--ratio: 1.4222"><div class="frame"><img src="../../assets/images/13-3.webp" width="960" height="675" alt="Sàn Art, ảnh 3" loading="lazy"></div></div><figcaption>Các thành viên của Sàn Art năm 2015: (từ trái qua phải): Thục Anh, Lê Xuân Hồng Nhung, Zoe Butt, Nguyễn Bích Trà, Trần Minh Đức, Arlette Quỳnh Anh Trần, Ngọc Nâu, Phạm D. Quỳnh (người mặc áo xanh là nghệ sĩ ƯuĐàm Trần Nguyễn)</figcaption></figure></div>
 <div class="arrows"><button type="button" class="prev" aria-label="Trước"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="Tiếp"></button></div>
 </article>
 </main>
-<script src="../../assets/search-vi.js?v=2ac8b8e2" defer></script>
-<script src="../../assets/app.js?v=2ac8b8e2" defer></script>
+<script src="../../assets/search-vi.js?v=02e6efb7" defer></script>
+<script src="../../assets/app.js?v=02e6efb7" defer></script>
 </body>
 </html>

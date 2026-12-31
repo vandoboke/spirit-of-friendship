@@ -234,7 +234,7 @@ a.lead { display: block; }
 .close { color: var(--ink); }
 .close svg { width: 30px; height: 30px; stroke: currentColor; stroke-width: 6.5; fill: none; }
 .close:hover { color: var(--red); }
-.frame { position: relative; border: 1px solid #c9a09c; }
+.frame { position: relative; border: 1px solid #c9a09c; background: var(--cream); }
 .frame::before { content: ''; position: absolute; z-index: 1; left: 0; top: 0; border: 7px solid var(--red); border-right-color: transparent; border-bottom-color: transparent; }
 .frame img { width: 100%; height: auto; }
 figure { margin: 0; }
@@ -397,6 +397,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .sq { transition: none; } }
 </style>
 <script>document.documentElement.classList.add('js')</script>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.pdf"}},{"not":{"href_matches":"/*.webp"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body class="group">
 <a class="skip" href="#main">Tới nội dung chính</a>
@@ -413,23 +414,23 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Tìm nhóm hoặc nghệ sĩ" placeholder="Tìm nhóm hoặc nghệ sĩ" autocomplete="off" data-root="../" data-empty="Không tìm thấy nhóm nào.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/groups/phu-luc.html?v=2ac8b8e2" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/phu-luc.html?v=2ac8b8e2" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/groups/phu-luc.html?v=02e6efb7" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/phu-luc.html?v=02e6efb7" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
 <article class="panel" data-prev="hanoi-saigon-sculpture-group.html" data-next="chaap-collective.html">
 <a class="close" href="../index.html" aria-label="Đóng, về danh sách nhóm" title="Đóng, về danh sách nhóm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
 <p class="side" aria-hidden="true">Phụ Lục</p>
-<div class="slide first"><figure><div class="hold" style="--ratio: 1.4953"><div class="frame"><img src="../../assets/images/18-1.webp" width="1600" height="1070" alt="Phụ Lục, ảnh 1"></div></div><figcaption>Hậu trường tác phẩm ‘Phẫu tích của một dây chuyền bị lỗi’ (Nhà Sàn Studio, 2011). Sáu thành viên của Phụ Lục đang kiểm tra đạo cụ và ánh sáng<br>(Ảnh chụp cung cấp bởi Phụ Lục)</figcaption></figure>
+<div class="slide first"><figure><div class="hold" style="--ratio: 1.4953"><div class="frame"><img src="../../assets/images/18-1.webp" srcset="../../assets/images/18-1-m.webp 1200w, ../../assets/images/18-1.webp 1600w" sizes="(min-width: 900px) 38vw, 90vw" width="1600" height="1070" alt="Phụ Lục, ảnh 1" fetchpriority="high"></div></div><figcaption>Hậu trường tác phẩm ‘Phẫu tích của một dây chuyền bị lỗi’ (Nhà Sàn Studio, 2011). Sáu thành viên của Phụ Lục đang kiểm tra đạo cụ và ánh sáng<br>(Ảnh chụp cung cấp bởi Phụ Lục)</figcaption></figure>
 <div class="text" tabindex="0"><h1>Phụ Lục</h1>
 <div class="facts"><p>Hà Nội</p><p>Thành lập 2010</p></div>
 <div class="info"><p><b>Thành viên:</b> Hoàng Minh Đức (đồng sáng lập), Nguyễn Văn Song, Nguyễn Huy An (đồng sáng lập), Nguyễn Dương Hải Đăng, Ngô Thành Bắc và Vũ Đức Toàn (đồng sáng lập)</p></div>
 <blockquote><p>‘Từ 2008 đến 2012, Hà Nội có khá nhiều hội nhóm và không gian nghệ thuật được lập ra chóng vánh, kèm theo những hưng phấn, sự kiện, tuyên ngôn, tranh luận hăng hái, có vẻ dồi dào. Bối cảnh có phần hỗn mang này một phần đã trở thành động lực để Phụ Lục ra đời. Thời gian đầu, những thể nghiệm giữa Toàn, An và Đức thực chất xuất phát từ những hạn chế trong ý tưởng của từng cá nhân: khi đơn lẻ, một trình diễn solo trở nên luẩn quẩn và không phát huy được hết năng lượng. Chính sự cộng tác cho thấy một triển vọng: khi ba ý tưởng đồng hiện trong một bố cục, thì sẽ tạo ra sự bổ sung và cộng hưởng. Thực hành của Phụ Lục bắt đầu thay đổi khi tham gia chương trình ‘Những Chân trời có Người bay 2’ (do Nhà Sàn Collective khởi xướng, 2012), suy nghĩ nhiều về những hướng đi mở, hơn là chỉ tập trung vào những trình diễn có tính sân khấu. Cụ thể là với ‘Lữ trình I’ (hay, 4 phương 8 hướng), nhóm di cư cùng đồ vật theo hướng la bàn chỉ: người đi về Đông, Tây, kẻ theo Nam, Bắc. Việc giải quyết tổng thể dự án như thế nào trở nên quan trọng hơn việc mình có đang làm trình diễn hay không… Tuy nhiên, tất cả những gì diễn ra với Phụ Lục đều là một quá trình tiệm tiến, không có gì là đột khởi, lật ngược hay cách mạng; vì nhóm vẫn luôn tìm tòi và nghiên cứu thực hành theo lối cũ có tính sân khấu (các niêm luật về không gian và thời gian; tiêu chí về đồ vật và cách con người hiện diện, vẫn là những yếu tố quan trọng). Đối với Phụ Lục, mỗi sự chuyển biến có nhiều lý do và chúng tồn tại cùng lúc; tất cả phụ thuộc vào từng ý tưởng và từng đề xuất cụ thể, dẫn đến việc Phụ Lục sẽ chọn dạng thức thực hành nào cho phù hợp. Khi Phụ Lục được cho là chuyển mình từ phương pháp thực hành A sang phương pháp thực hành B, thì thực tế không hẳn như vậy, mà chỉ có cái A - A’.’</p><footer>Phụ Lục</footer></blockquote></div></div>
-<div class="slide photo"><figure><div class="hold" style="--ratio: 1.7778"><div class="frame"><img src="../../assets/images/18-2.webp" width="1600" height="900" alt="Phụ Lục, ảnh 2" loading="lazy"></div></div><figcaption>Bốn chiếc la bàn trong ‘Lữ trình I’ (thuộc chương trình ‘Những Chân trời có Người bay 2’, Nhà Sàn Collective, 2012). Bốn thành viên của Phụ Lục bốc thăm Đông - Tây - Nam - Bắc; ai bốc phải hướng nào thì đi theo hướng đó theo chỉ dẫn của la bàn<br>(Ảnh chụp cung cấp bởi Phụ Lục)</figcaption></figure></div>
+<div class="slide photo"><figure><div class="hold" style="--ratio: 1.7778"><div class="frame"><img src="../../assets/images/18-2.webp" srcset="../../assets/images/18-2-m.webp 1200w, ../../assets/images/18-2.webp 1600w" sizes="(min-width: 900px) 50vw, 90vw" width="1600" height="900" alt="Phụ Lục, ảnh 2" loading="lazy"></div></div><figcaption>Bốn chiếc la bàn trong ‘Lữ trình I’ (thuộc chương trình ‘Những Chân trời có Người bay 2’, Nhà Sàn Collective, 2012). Bốn thành viên của Phụ Lục bốc thăm Đông - Tây - Nam - Bắc; ai bốc phải hướng nào thì đi theo hướng đó theo chỉ dẫn của la bàn<br>(Ảnh chụp cung cấp bởi Phụ Lục)</figcaption></figure></div>
 <div class="arrows"><button type="button" class="prev" aria-label="Trước"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="Tiếp"></button></div>
 </article>
 </main>
-<script src="../../assets/search-vi.js?v=2ac8b8e2" defer></script>
-<script src="../../assets/app.js?v=2ac8b8e2" defer></script>
+<script src="../../assets/search-vi.js?v=02e6efb7" defer></script>
+<script src="../../assets/app.js?v=02e6efb7" defer></script>
 </body>
 </html>

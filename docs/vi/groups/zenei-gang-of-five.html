@@ -234,7 +234,7 @@ a.lead { display: block; }
 .close { color: var(--ink); }
 .close svg { width: 30px; height: 30px; stroke: currentColor; stroke-width: 6.5; fill: none; }
 .close:hover { color: var(--red); }
-.frame { position: relative; border: 1px solid #c9a09c; }
+.frame { position: relative; border: 1px solid #c9a09c; background: var(--cream); }
 .frame::before { content: ''; position: absolute; z-index: 1; left: 0; top: 0; border: 7px solid var(--red); border-right-color: transparent; border-bottom-color: transparent; }
 .frame img { width: 100%; height: auto; }
 figure { margin: 0; }
@@ -397,6 +397,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .sq { transition: none; } }
 </style>
 <script>document.documentElement.classList.add('js')</script>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.pdf"}},{"not":{"href_matches":"/*.webp"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body class="group">
 <a class="skip" href="#main">Tới nội dung chính</a>
@@ -413,23 +414,23 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Tìm nhóm hoặc nghệ sĩ" placeholder="Tìm nhóm hoặc nghệ sĩ" autocomplete="off" data-root="../" data-empty="Không tìm thấy nhóm nào.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/groups/zenei-gang-of-five.html?v=2ac8b8e2" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/zenei-gang-of-five.html?v=2ac8b8e2" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/groups/zenei-gang-of-five.html?v=02e6efb7" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/zenei-gang-of-five.html?v=02e6efb7" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
 <article class="panel" data-prev="wonderful-district.html" data-next="the-propeller-group.html">
 <a class="close" href="../index.html" aria-label="Đóng, về danh sách nhóm" title="Đóng, về danh sách nhóm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
 <p class="side" aria-hidden="true">Zenei Gang of Five</p>
-<div class="slide first"><figure><div class="hold" style="--ratio: 1.4804"><div class="frame"><img src="../../assets/images/10-1.webp" width="604" height="408" alt="Zenei Gang of Five, ảnh 1"></div></div><figcaption>Zenei Gang of Five (từ trái qua phải): các nghệ sĩ Lê Quốc Việt, Nguyễn Quang Thắng, Trần Trọng Dương, Nguyễn Đức Dũng, Phạm Văn Tuấn tại triển lãm ‘Điện tâm đồ (L'Oscilloscope)’, bao gồm các tác phẩm của Lê Quốc Việt, Trần Trọng Dương, và Vũ Kim Thư, L'Espace, Hà Nội, 2008<br>(Ảnh chụp cung cấp bởi Zenei Gang of Five)</figcaption></figure>
+<div class="slide first"><figure><div class="hold" style="--ratio: 1.4804"><div class="frame"><img src="../../assets/images/10-1.webp" width="604" height="408" alt="Zenei Gang of Five, ảnh 1" fetchpriority="high"></div></div><figcaption>Zenei Gang of Five (từ trái qua phải): các nghệ sĩ Lê Quốc Việt, Nguyễn Quang Thắng, Trần Trọng Dương, Nguyễn Đức Dũng, Phạm Văn Tuấn tại triển lãm ‘Điện tâm đồ (L'Oscilloscope)’, bao gồm các tác phẩm của Lê Quốc Việt, Trần Trọng Dương, và Vũ Kim Thư, L'Espace, Hà Nội, 2008<br>(Ảnh chụp cung cấp bởi Zenei Gang of Five)</figcaption></figure>
 <div class="text" tabindex="0"><h1>Zenei Gang of Five</h1>
 <div class="facts"><p>Studio của Lê Quốc Việt, bên sông Đuống, Hà Nội</p><p>Thành lập 2006</p><p>Ngưng hoạt động 2010</p></div>
 <div class="info"><p><b>Thành viên:</b> Trần Trọng Dương, Nguyễn Đức Dũng, Nguyễn Quang Thắng, Phạm Văn Tuấn, Lê Quốc Việt</p></div>
 <blockquote><p>‘Vào năm 2003, khi Lê Quốc Việt và tôi tới xem buổi triển lãm và biểu diễn của nhóm nghệ thuật thư pháp Mainichi đến từ Nhật Bản [lúc đó được trưng bày và công diễn tại Bảo tàng Mỹ thuật Việt Nam], chúng tôi vô cùng sửng sốt và tự hỏi bản thân rất nhiều câu hỏi: “Tại sao họ lại làm thế? Họ làm như thế nào? Bằng những cách nào mà thư pháp có thể phát triển được?” Sau đó chúng tôi nghiên cứu về nhóm và xem rất nhiều ca-ta-lô của họ. Chúng tôi đọc và biên dịch các văn bản về thư pháp hiện đại và các phong cách khác nhau trong khu vực Đông Á. Lê Quốc Việt bắt đầu khuyến khích các bạn bè của chúng tôi sáng tạo các tác phẩm sử dụng thư pháp. Ban đầu, có rất nhiều người thử làm điều này nhưng cuối cùng chỉ còn lại năm người chúng tôi hỗ trợ lẫn nhau. Đó là cách mà nhóm được thành lập. Với tôi, triết học, tri thức, và lý tưởng là rất quan trọng. Nhưng tình bạn có vai trò kết nối và gắn bó chúng tôi lại với nhau trong cùng một định hướng sáng tác nghệ thuật. Cho tới bây giờ, tuy không còn triển lãm chung nữa, chúng tôi vẫn duy trì tình bạn đó.’</p><footer>Nguyễn Quang Thắng</footer></blockquote><blockquote><p>‘Việt thuê một căn studio bên bờ sông Đuống. Nó là một căn nhà phổ biến ở miền quê với một khu vườn rộng với nhiều cây chuối, cây khế, và một căn bếp tách rời. Chúng tôi thường tới đó mỗi cuối tuần để nhậu nhẹt và thực hành thi pháp hiện đại. Một số người tập trung vào việc chơi đùa với mực trông khi những người khác bận bịu nấu cơm dưới bếp. Họ bàn luận về các tác phẩm của nhau chỉ sau khi tất cả đã hoàn thành. Trong lúc làm việc, không một ai nói chuyện hay làm ồn để duy trì bầu không khí tĩnh lặng, giúp cho mọi người có thể thả hồn tự tại vào trạng thái thiền định khi thực hành thư pháp. Khi chiều tới, đôi khi tất cả nhảy ùm xuống sông bơi lội.’</p><footer>Trang Vũ (bạn thân và cộng sự)</footer></blockquote></div></div>
-<div class="slide photo"><figure><div class="hold" style="--ratio: 1.4995"><div class="frame"><img src="../../assets/images/10-2.webp" width="1600" height="1067" alt="Zenei Gang of Five, ảnh 2" loading="lazy"></div></div><figcaption>‘Book Tomb (Books in Concrete)’, Zenei Gang of Five (tạm dịch: ‘Mộ Sách (Những cuốn sách trong xi-măng), 2009. Tác phẩm sắp đặt tại chùa Ngọc Quán (chùa Cót), Hà Nội.<br>(Ảnh chụp cung cấp bởi Zenei Gang of Five)</figcaption></figure></div>
+<div class="slide photo"><figure><div class="hold" style="--ratio: 1.4995"><div class="frame"><img src="../../assets/images/10-2.webp" srcset="../../assets/images/10-2-m.webp 1200w, ../../assets/images/10-2.webp 1600w" sizes="(min-width: 900px) 50vw, 90vw" width="1600" height="1067" alt="Zenei Gang of Five, ảnh 2" loading="lazy"></div></div><figcaption>‘Book Tomb (Books in Concrete)’, Zenei Gang of Five (tạm dịch: ‘Mộ Sách (Những cuốn sách trong xi-măng), 2009. Tác phẩm sắp đặt tại chùa Ngọc Quán (chùa Cót), Hà Nội.<br>(Ảnh chụp cung cấp bởi Zenei Gang of Five)</figcaption></figure></div>
 <div class="arrows"><button type="button" class="prev" aria-label="Trước"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="Tiếp"></button></div>
 </article>
 </main>
-<script src="../../assets/search-vi.js?v=2ac8b8e2" defer></script>
-<script src="../../assets/app.js?v=2ac8b8e2" defer></script>
+<script src="../../assets/search-vi.js?v=02e6efb7" defer></script>
+<script src="../../assets/app.js?v=02e6efb7" defer></script>
 </body>
 </html>

@@ -64,7 +64,22 @@
       if (e.key === 'Escape') location.href = panel.querySelector('.close').href;
     });
     go(0);
+    // The other photos of the group load once the page is up, so the arrows show them at once
+    const rest = () => slides.forEach((s) => { s.querySelector('img').loading = 'eager'; });
+    if (matchMedia('(min-width: 900px)').matches) document.readyState === 'complete' ? rest() : addEventListener('load', rest);
   }
+
+  // Pointing at a group starts loading its photo before the page opens
+  const warmed = new Set();
+  const warm = (e) => {
+    const a = e.target.closest && e.target.closest('a[href*="groups/"]');
+    const t = a && a.querySelector('img[data-big]');
+    if (!t || warmed.has(t.dataset.big)) return;
+    warmed.add(t.dataset.big);
+    new Image().src = new URL(t.dataset.big, t.src).href;
+  };
+  addEventListener('pointerover', warm, { passive: true });
+  addEventListener('touchstart', warm, { passive: true });
 
   // Videos load from YouTube only when someone presses play
   document.querySelectorAll('.play').forEach((a) => a.addEventListener('click', (e) => {
@@ -81,7 +96,13 @@
   }));
 
   // Program photos slide a row at a time, and go round at the ends
+  const near = new IntersectionObserver((seen) => seen.forEach((s) => {
+    if (!s.isIntersecting) return;
+    near.unobserve(s.target);
+    s.target.querySelectorAll('img').forEach((i) => { i.loading = 'eager'; });
+  }), { rootMargin: '800px' });
   document.querySelectorAll('.reel').forEach((reel) => {
+    near.observe(reel);
     const strip = reel.querySelector('.shots');
     const slide = (way) => {
       const end = strip.scrollWidth - strip.clientWidth, x = strip.scrollLeft;
@@ -100,6 +121,7 @@
     const go = (n) => {
       at = (n + set.length) % set.length;
       img.src = set[at].href;
+      [at + 1, at - 1].forEach((k) => { new Image().src = set[(k + set.length) % set.length].href; });
       img.alt = set[at].querySelector('img').alt;
       viewer.querySelector('.count').textContent = `${at + 1}/${set.length}`;
     };
