@@ -199,7 +199,9 @@ a.lead { display: block; }
 .js .reel .arrows { display: flex; }
 .reel .arrows button { position: relative; }
 .reel .arrows button::after { content: ''; position: absolute; inset: -18px -7px; }
-.sources ul { display: flex; flex-wrap: wrap; gap: 6px 26px; }
+.work .sources { padding-top: 14px; }
+.work .sources h2 { font-size: 12px; margin-bottom: 6px; }
+.sources ul { display: flex; flex-wrap: wrap; gap: 2px 20px; font-size: 12px; line-height: 1.5; }
 .viewer { width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 60px 24px; border: 0; background: var(--paper); color: var(--ink); }
 .viewer::backdrop { background: var(--paper); }
 .viewer img { width: 100%; height: 100%; object-fit: contain; }
@@ -438,6 +440,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .reel { grid-template-columns: minmax(0, 1fr); }
   .reel li { flex-basis: 40%; }
   .js .reel .arrows { display: none; }
+  .sources a { display: inline-block; padding: 5px 0; }
   .papers li { display: block; }
   .papers span { display: block; font-size: 14px; }
   .prose, .resource, .timeline { padding-top: 30px; padding-bottom: 60px; }
@@ -484,7 +487,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Tìm nhóm hoặc nghệ sĩ" placeholder="Tìm nhóm hoặc nghệ sĩ" autocomplete="off" data-root="" data-empty="Không tìm thấy nhóm nào.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../vi/about.html?v=e22a8f64" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../en/about.html?v=e22a8f64" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../vi/about.html?v=ad42589e" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../en/about.html?v=ad42589e" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
@@ -497,7 +500,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <section class="credits"><h2>Lời cảm ơn</h2><div class="thanks"><div><h3>Salon Natasha</h3><ul><li>Natasha Kraevskaia</li><li>Fabiola Buchele</li><li>Bonny Bombach</li></ul></div><div><h3>Zenei Gang of Five</h3><ul><li>Trang Vũ</li><li>Suzanne Lecht</li></ul></div><div><h3>OM</h3><ul><li>Võ Quỳnh Hoa</li></ul></div><div><h3>Gang of Five</h3><ul><li>Lê Thuận Uyên</li></ul></div><div><h3>Hanoi Doclab</h3><ul><li>Nguyễn Trinh Thi</li></ul></div><div><h3>Hỗ trợ giám tuyển</h3><ul><li>Đỗ Tường Linh</li><li>Lee Weng Choy</li></ul></div><div><h3>Nghiên cứu</h3><ul><li>Boitran Huynh-Beattie</li></ul></div><div><h3>Niên biểu lịch sử</h3><ul><li>Bùi Kim Đĩnh</li><li>Trần Thị Huỳnh Nga</li></ul></div><div><h3>Trang web và thiết kế</h3><ul><li>Nhật Q. Võ</li></ul></div><div><h3>Nghệ sĩ nhìn về Nghệ sĩ</h3><ul><li>Trần Mỹ Hà</li><li>Đỗ Hoàng Tường</li><li>Nguyễn Quang Huy</li><li>Tạ Minh Đức</li><li>The Propeller Group</li></ul></div><div><h3>Nhóm 10 Người</h3><ul><li>Đỗ Hoàng Tường</li><li>Nguyễn Tấn Cương</li><li>Nguyễn Trung Tín</li><li>Nguyễn Thanh Bình</li><li>Hứa Thanh Bình</li><li>Nguyễn Trung</li><li>Ca Lê Thắng</li><li>Vũ Hà Nam</li><li>Đào Minh Tri</li></ul></div><div><h3>Đặc biệt cảm ơn</h3><ul><li>Trần Mỹ Hà</li><li>Trâm Vũ</li><li>Hương Huỳnh</li><li>Nguyễn Thế Sơn</li></ul></div></div></section>
 </div></article>
 </main>
-<script src="../assets/search-vi.js?v=e22a8f64" defer></script>
-<script src="../assets/app.js?v=e22a8f64" defer></script>
+<script src="../assets/search-vi.js?v=ad42589e" defer></script>
+<script src="../assets/app.js?v=ad42589e" defer></script>
 </body>
 </html>
