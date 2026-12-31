@@ -67,6 +67,18 @@
     f.focus();
   }));
 
+  // Program photos slide a row at a time, and go round at the ends
+  document.querySelectorAll('.reel').forEach((reel) => {
+    const strip = reel.querySelector('.shots');
+    const slide = (way) => {
+      const end = strip.scrollWidth - strip.clientWidth, x = strip.scrollLeft;
+      const to = way > 0 ? (x > end - 5 ? 0 : x + strip.clientWidth + 8) : (x < 5 ? end : x - strip.clientWidth - 8);
+      strip.scrollTo({ left: to, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    };
+    reel.querySelector('.prev').addEventListener('click', () => slide(-1));
+    reel.querySelector('.next').addEventListener('click', () => slide(1));
+  });
+
   // Project photos open large, one gallery at a time
   const viewer = document.querySelector('.viewer');
   if (viewer) {

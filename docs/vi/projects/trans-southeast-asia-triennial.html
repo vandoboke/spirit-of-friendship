@@ -140,8 +140,15 @@ a.lead { display: block; }
 .programs p { max-width: 42em; }
 .programs .tile { aspect-ratio: 3 / 2; }
 .programs .shots { grid-template-columns: repeat(3, 130px); margin-top: 12px; }
-/* One row here; the rest of the set opens in the photo viewer */
-.programs .shots li:nth-child(n + 4) { display: none; }
+.reel { display: grid; grid-template-columns: minmax(0, 406px) auto; gap: 18px; align-items: center; margin-top: 12px; }
+.programs .reel .shots { display: flex; margin: 0; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.programs .reel .shots::-webkit-scrollbar { display: none; }
+.reel li { flex: 0 0 calc((100% - 16px) / 3); scroll-snap-align: start; }
+.reel .shots a:hover, .reel .shots a:focus-visible { outline-offset: -3px; }
+.reel .arrows { display: none; gap: 14px; }
+.js .reel .arrows { display: flex; }
+.reel .arrows button { position: relative; }
+.reel .arrows button::after { content: ''; position: absolute; inset: -18px -7px; }
 .sources ul { display: flex; flex-wrap: wrap; gap: 6px 26px; }
 .viewer { width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 60px 24px; border: 0; background: #fff; color: var(--ink); }
 .viewer::backdrop { background: #fff; }
@@ -249,7 +256,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .hue { grid-column: 3; grid-row: 1 / 3; justify-content: center; }
 
   .group main { padding: 24px var(--side) 0; }
-  .group .text { font-size: 14px; line-height: 1.5; }
+  .group .text { font-size: 14.5px; line-height: 1.5; }
   .group .text h1 { font-size: 26px; margin-bottom: 12px; }
   .group .text blockquote { margin-top: 1.1em; }
   .group .text blockquote p + p { margin-top: .7em; }
@@ -321,6 +328,9 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .programs > li { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   .talks ol { grid-template-columns: minmax(0, 1fr); gap: 26px; }
   .programs .shots { grid-template-columns: repeat(3, 1fr); }
+  .reel { grid-template-columns: minmax(0, 1fr); }
+  .reel li { flex-basis: 40%; }
+  .js .reel .arrows { display: none; }
   .papers li { display: block; }
   .papers span { display: block; font-size: 14px; }
   .prose, .resource, .timeline { padding-top: 30px; padding-bottom: 60px; }
@@ -357,12 +367,12 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Tìm nhóm hoặc nghệ sĩ" placeholder="Tìm nhóm hoặc nghệ sĩ" autocomplete="off" data-root="../" data-empty="Không tìm thấy nhóm nào.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/projects/trans-southeast-asia-triennial.html?v=08e8771f" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/projects/trans-southeast-asia-triennial.html?v=08e8771f" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/projects/trans-southeast-asia-triennial.html?v=c2669811" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/projects/trans-southeast-asia-triennial.html?v=c2669811" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
 <article class="work">
-<a class="close" href="../projects.html?v=08e8771f" aria-label="Đóng, về danh sách dự án" title="Đóng, về danh sách dự án"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
+<a class="close" href="../projects.html?v=c2669811" aria-label="Đóng, về danh sách dự án" title="Đóng, về danh sách dự án"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
 <header><p class="year">2021</p><h1>Tinh thần bằng hữu tại Triển lãm tam niên Xuyên-Đông Nam Á lần thứ nhất</h1></header>
 <div class="sheet"><div><dl><dt>Thời gian</dt><dd>08/03 – 10/05/2021</dd><dt>Địa điểm</dt><dd>Bảo tàng Nghệ thuật, Đại học Nghệ thuật Quảng Châu, Trung Quốc</dd><dt>Giám tuyển</dt><dd>Biljana Ciric</dd><dt>Tổ chức</dt><dd>Bảo tàng Nghệ thuật và Trung tâm Nghiên cứu về Bảo tàng cho các ngành Nghệ thuật mới, Đại học Nghệ thuật Quảng Châu</dd></dl>
 <div class="story"><p>Năm 2021, Tinh thần bằng hữu được giới thiệu trong ‘Lặp lại để lắng nghe sâu sắc’, triển lãm mở màn của Triển lãm tam niên Xuyên-Đông Nam Á lần thứ nhất, do giám tuyển Biljana Ciric xây dựng.</p><p>Thay vì xem Đông Nam Á là một khu vực thống nhất, triển lãm tìm đến những mối quan hệ đã làm nên đời sống nghệ thuật ở từng nơi, và coi nghệ thuật là một phần của đời sống hơn là một hệ thống. Biljana Ciric dựa trên nhiều thập kỷ nghiên cứu và kết bạn của chính mình trong vùng. Ở những nơi thiếu thể chế và sự hỗ trợ, tình bạn mở ra chỗ cho nghiên cứu, trò chuyện và lắng nghe.</p><p>Ra đời giữa đại dịch, dự án còn đặt câu hỏi triển lãm tạo ra tri thức thế nào khi con người phải xa cách, và làm sao để chăm sóc nhau từ xa. Lặp lại ở đây là một lựa chọn chủ động: dựng lại những triển lãm và sự kiện quan trọng để đọc lại chúng trong hiện tại, cùng với cộng đồng đã làm nên chúng.</p><p>Hai dự án được trình bày cạnh nhau. Womanifesto là sự kiện nghệ thuật quốc tế dành cho phụ nữ, do một nhóm nữ nghệ sĩ lập ra ở Thái Lan năm 1995. Tinh thần bằng hữu là dự án nghiên cứu và triển lãm do Zoe Butt, Bill Nguyễn và Lê Thiên Bảo khởi đầu tại The Factory năm 2017, với đóng góp sau này của Vân Đỗ và Lê Thuận Uyên, về vai trò của tình bạn giữa các nghệ sĩ trong nghệ thuật thử nghiệm ở Việt Nam từ năm 1975.</p><p>Triển lãm tam niên là nền tảng nghiên cứu của Bảo tàng Nghệ thuật, Đại học Nghệ thuật Quảng Châu, nối vùng châu thổ Châu Giang và miền nam Trung Quốc với Đông Nam Á qua triển lãm, thảo luận, lưu trữ và xuất bản. Chương trình dự kiến kéo dài một năm, với triển lãm này là dự án đầu tiên và dự án thứ hai vào cuối năm 2021.</p></div></div>
@@ -376,7 +386,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <dialog class="viewer" aria-label="Ảnh"><img alt=""><button type="button" class="shut" aria-label="Đóng ảnh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></button><div class="arrows"><button type="button" class="prev" aria-label="Ảnh trước"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="Ảnh sau"></button></div></dialog>
 <nav class="siblings" aria-label="Dự án"><a href="gang-of-five-chancing-modern.html"><span>Dự án trước</span>Gang of Five Lạc bước tân kỳ</a><a href="spirit-of-friendship.html"><span>Dự án sau</span>Tinh thần bằng hữu</a></nav>
 </main>
-<script src="../../assets/search-vi.js?v=08e8771f" defer></script>
-<script src="../../assets/app.js?v=08e8771f" defer></script>
+<script src="../../assets/search-vi.js?v=c2669811" defer></script>
+<script src="../../assets/app.js?v=c2669811" defer></script>
 </body>
 </html>
