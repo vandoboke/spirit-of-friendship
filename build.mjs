@@ -159,9 +159,11 @@ function projectPage(p, i, lang) {
   // A set longer than its row slides sideways
   const carousel = (key, name) => (photos[key].length > 4 ? `<div class="reel">${gallery(key, name)}<div class="arrows"><button type="button" class="prev" aria-label="${L.prevPhoto}"></button><button type="button" class="next" aria-label="${L.nextPhoto}"></button></div></div>` : gallery(key, name));
   const player = (url, title, still = frame(url)) => `<a class="play" href="${url}" data-video="${videoId(url)}" aria-label="${esc(`${L.play}: ${title}`)}">${still}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></a>`;
+  // An animated picture, with a still one for people who ask for less motion
+  const moving = (key, name) => `<picture class="tile motion"><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/images/projects/${key}-still.webp"><img src="../../assets/images/projects/${key}-motion.webp" width="720" height="400" alt="${esc(name)}" loading="lazy"></picture>`;
   // Every program is a row: picture or video on the left, words on the right. The talks within one sit two by two below it, each with its name and speakers above its picture
   const program = (v, talk) => {
-    const media = v.url ? player(v.url, v.name, v.still ? shot(p.slug, v.still - 1, '').small : undefined) : `<span class="tile">${shot(v.photos, 0, v.name).small}</span>`;
+    const media = v.url ? player(v.url, v.name, v.still ? shot(p.slug, v.still - 1, '').small : undefined) : v.motion ? moving(v.motion, v.name) : `<span class="tile">${shot(v.photos, 0, v.name).small}</span>`;
     const head = `<p class="time">${esc(v.when)}</p><h3>${esc(v.name)}</h3>`, people = v.people ? `<p class="people">${esc(v.people)}</p>` : '', about = `${v.text ? `<p>${esc(v.text)}</p>` : ''}${v.photos ? carousel(v.photos, v.name) : ''}`;
     if (talk === true) return `<li${v.id ? ` id="${v.id}"` : ''}><div>${head}${people}</div>${media}<div>${about}</div></li>`;
     const row = `<li${v.id ? ` id="${v.id}"` : ''}><div>${media}</div><div>${head}${people}${about}</div></li>`;

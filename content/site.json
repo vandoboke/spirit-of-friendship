@@ -166,6 +166,7 @@
             "text": "Chuỗi toạ đàm nằm trong chương trình cộng đồng của triển lãm Tinh thần bằng hữu, nhìn lại nghệ thuật thử nghiệm ở Việt Nam từ sau năm 1975. Nghệ sĩ, chủ phòng tranh, nhà sưu tập và người làm văn hoá từ nhiều nơi trong nước chia sẻ kinh nghiệm, động lực làm nghề, và những khó khăn kéo dài khi hạ tầng hỗ trợ văn hoá còn thiếu. Ngày toạ đàm gồm bốn phiên và khép lại bằng phần tổng kết của Lee Weng-Choy.",
             "id": "talk-fest",
             "photos": "talk-fest",
+          "motion": "talk-fest",
             "talks": [
               {
                 "name": "Việt Nam cuối những năm 1990: Khai phá chất liệu mới, cơ thể mới, không gian mới",
@@ -459,6 +460,7 @@
             "text": "Part of the public programme of the Spirit of Friendship exhibition, the talks looked at experimental art in Vietnam since 1975. Artists, gallerists, collectors and cultural workers from across the country shared their experience, what drives them, and the lasting difficulty of working with little supporting infrastructure. The day was made up of four panels and closed with a summary by Lee Weng-Choy.",
             "id": "talk-fest",
             "photos": "talk-fest",
+          "motion": "talk-fest",
             "talks": [
               {
                 "name": "Vietnam in the late 1990s: Discovering new media, new bodies, new space",

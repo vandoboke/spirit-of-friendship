@@ -144,6 +144,8 @@ a.lead { display: block; }
 .programs .time { font-weight: 600; }
 .programs p { max-width: 42em; }
 .programs .tile { aspect-ratio: 3 / 2; }
+.programs .motion { background: #fff; aspect-ratio: 9 / 5; }
+.programs .motion img { object-fit: contain; }
 .programs .shots { grid-template-columns: repeat(4, 130px); margin-top: 12px; }
 .reel { display: grid; grid-template-columns: minmax(0, 544px) auto; gap: 18px; align-items: center; margin-top: 12px; }
 .programs .reel .shots { display: flex; margin: 0; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
