@@ -171,9 +171,6 @@ a.lead { display: block; }
 .faces a:hover img { outline: 3px solid var(--dot); }
 .faces img { width: 100%; height: auto; margin-bottom: 6px; }
 /* A single group: its details stand beside the photo */
-.faces.one { display: block; }
-.faces.one li { display: grid; grid-template-columns: 130px minmax(0, 1fr); column-gap: 20px; align-content: center; grid-auto-rows: min-content; font-size: 14.5px; line-height: 1.5; }
-.faces.one a { grid-row: 1 / span 6; }
 .papers li { display: flex; justify-content: space-between; gap: 24px; padding: 8px 0; border-bottom: 1px solid var(--khaki); }
 .papers span { flex: none; }
 

@@ -179,7 +179,7 @@ function projectPage(p, i, lang) {
 <figure>${lead}</figure></div>
 <section><h2>${L.install}</h2>${gallery(p.slug, p.name)}</section>
 ${p.programs ? `<section><h2>${L.programs}</h2><ol class="programs">${p.programs.map((v) => program(v)).join('')}</ol></section>` : ''}
-${p.groups ? `<section><h2>${(p.groups.length === 1 && L.takingOne) || L.taking}</h2><ul class="faces${p.groups.length === 1 ? ' one' : ''}">${p.groups.map((s) => `<li><a href="../groups/${s}.html"><img src="../../assets/images/${bySlug(s).images[0].file}-t.webp" data-big="${big(bySlug(s).images[0])}" width="320" height="320" alt="" loading="lazy"><span>${esc(bySlug(s)[lang].name)}</span></a>${p.groups.length === 1 ? bySlug(s)[lang].info.map((x) => `<p>${esc(x)}</p>`).join('') : ''}</li>`).join('')}</ul></section>` : ''}
+${p.groups ? `<section><h2>${(p.groups.length === 1 && L.takingOne) || L.taking}</h2><ul class="faces">${p.groups.map((s) => `<li><a href="../groups/${s}.html"><img src="../../assets/images/${bySlug(s).images[0].file}-t.webp" data-big="${big(bySlug(s).images[0])}" width="320" height="320" alt="" loading="lazy"><span>${esc(bySlug(s)[lang].name)}</span></a></li>`).join('')}</ul></section>` : ''}
 ${p.essays ? `<section><h2>${L.essays}</h2><ul class="papers">${t.essays.filter((e) => e.file).map((e) => `<li><a href="../../assets/docs/${e.file}">${esc(e.title)}</a><span>${esc(e.author)}</span></li>`).join('')}</ul></section>` : ''}
 <section class="sources"><h2>${L.source}</h2><ul>${p.sources.map((s) => `<li><a href="${s.url}" rel="noopener">${esc(s.name)}</a></li>`).join('')}</ul></section>
 </article>
