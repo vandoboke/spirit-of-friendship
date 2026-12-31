@@ -49,7 +49,7 @@ function page({ lang, file, title, active, body, cls = '', image, up = '../' }) 
 ${image ? `<meta property="og:image" content="${site.baseUrl}/assets/images/${image}.webp">\n` : ''}<link rel="canonical" href="${url(lang)}">
 <link rel="alternate" hreflang="${lang}" href="${url(lang)}">
 <link rel="alternate" hreflang="${other}" href="${url(other)}">
-<link rel="icon" href="${up}assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="${up}assets/favicon.svg?v=2" type="image/svg+xml">
 ${styles(up)}
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -155,7 +155,7 @@ function projectPage(p, i, lang) {
   };
   const gallery = (key, name) => `<ul class="shots">${photos[key].map((_, n) => { const s = shot(key, n, `${name}, ${L.photo.toLowerCase()} ${n + 1}`); return `<li><a href="${s.full}">${s.small}</a></li>`; }).join('')}</ul>`;
   // A set longer than its row slides sideways
-  const carousel = (key, name) => (photos[key].length > 3 ? `<div class="reel">${gallery(key, name)}<div class="arrows"><button type="button" class="prev" aria-label="${L.prevPhoto}"></button><button type="button" class="next" aria-label="${L.nextPhoto}"></button></div></div>` : gallery(key, name));
+  const carousel = (key, name) => (photos[key].length > 4 ? `<div class="reel">${gallery(key, name)}<div class="arrows"><button type="button" class="prev" aria-label="${L.prevPhoto}"></button><button type="button" class="next" aria-label="${L.nextPhoto}"></button></div></div>` : gallery(key, name));
   const player = (url, title, still = frame(url)) => `<a class="play" href="${url}" data-video="${videoId(url)}" aria-label="${esc(`${L.play}: ${title}`)}">${still}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></a>`;
   // Every program is a row: picture or video on the left, words on the right. The talks within one sit two by two below it
   const program = (v) => {
@@ -175,7 +175,7 @@ function projectPage(p, i, lang) {
 <figure>${lead}</figure></div>
 <section><h2>${L.install}</h2>${gallery(p.slug, p.name)}</section>
 ${p.programs ? `<section><h2>${L.programs}</h2><ol class="programs">${p.programs.map(program).join('')}</ol></section>` : ''}
-${p.groups ? `<section><h2>${L.taking}</h2><ul class="faces">${p.groups.map((s) => `<li><a href="../groups/${s}.html"><img src="../../assets/images/${bySlug(s).images[0].file}-t.webp" width="320" height="320" alt="" loading="lazy"><span>${esc(bySlug(s)[lang].name)}</span></a></li>`).join('')}</ul></section>` : ''}
+${p.groups ? `<section><h2>${(p.groups.length === 1 && L.takingOne) || L.taking}</h2><ul class="faces${p.groups.length === 1 ? ' one' : ''}">${p.groups.map((s) => `<li><a href="../groups/${s}.html"><img src="../../assets/images/${bySlug(s).images[0].file}-t.webp" width="320" height="320" alt="" loading="lazy"><span>${esc(bySlug(s)[lang].name)}</span></a>${p.groups.length === 1 ? bySlug(s)[lang].info.map((x) => `<p>${esc(x)}</p>`).join('') : ''}</li>`).join('')}</ul></section>` : ''}
 ${p.essays ? `<section><h2>${L.essays}</h2><ul class="papers">${t.essays.map((e) => `<li><a href="../../assets/docs/${e.file}">${esc(e.title)}</a><span>${esc(e.author)}</span></li>`).join('')}</ul></section>` : ''}
 <section class="sources"><h2>${L.source}</h2><ul>${p.sources.map((s) => `<li><a href="${s.url}" rel="noopener">${esc(s.name)}</a></li>`).join('')}</ul></section>
 </article>
@@ -274,7 +274,7 @@ const landing = `<!DOCTYPE html>
 <meta name="description" content="${esc(site.vi.description)}">
 <link rel="canonical" href="${site.baseUrl}/">
 <meta property="og:image" content="${site.baseUrl}/assets/images/landing-1200.webp">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml">
 ${styles('')}
 </head>
 <body class="landing">

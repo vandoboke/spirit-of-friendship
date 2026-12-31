@@ -44,7 +44,7 @@
       "date": "Thời gian",
       "organisers": "Tổ chức",
       "artists": "Nghệ sĩ",
-      "taking": "Các nhóm nghệ sĩ tham gia",
+      "taking": "Các nhóm nghệ sĩ tham gia", "takingOne": "Nhóm nghệ sĩ tham gia",
       "aboutGroup": "Về nhóm nghệ sĩ",
       "closeProject": "Đóng, về danh sách dự án",
       "prevProject": "Dự án trước",
@@ -205,6 +205,7 @@
         "place": "The Factory, Thành phố Hồ Chí Minh",
         "dates": "20/07 – 09/09/2018",
         "slug": "gang-of-five-chancing-modern",
+        "groups": ["gang-of-five"],
         "organisers": "The Factory (Thành phố Hồ Chí Minh) và Art Vietnam (Hà Nội)",
         "artists": "Hồng Việt Dũng, Hà Trí Hiếu, Đặng Xuân Hoà, Trần Lương, Phạm Quang Vinh",
         "text": [
@@ -318,7 +319,7 @@
       "date": "Date",
       "organisers": "Organised by",
       "artists": "Artists",
-      "taking": "Participating artist groups",
+      "taking": "Participating artist groups", "takingOne": "Participating artist group",
       "aboutGroup": "About the group",
       "closeProject": "Close, back to projects",
       "prevProject": "Previous project",
@@ -482,6 +483,7 @@
         "place": "The Factory, Ho Chi Minh City",
         "dates": "20 July – 9 September 2018",
         "slug": "gang-of-five-chancing-modern",
+        "groups": ["gang-of-five"],
         "organisers": "The Factory (Ho Chi Minh City) and Art Vietnam (Hanoi)",
         "artists": "Hồng Việt Dũng, Hà Trí Hiếu, Đặng Xuân Hoà, Trần Lương, Phạm Quang Vinh",
         "text": [

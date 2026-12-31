@@ -10,17 +10,17 @@
 <link rel="canonical" href="https://vandoboke.github.io/spirit-of-friendship/vi/timeline.html">
 <link rel="alternate" hreflang="vi" href="https://vandoboke.github.io/spirit-of-friendship/vi/timeline.html">
 <link rel="alternate" hreflang="en" href="https://vandoboke.github.io/spirit-of-friendship/en/timeline.html">
-<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon.svg?v=2" type="image/svg+xml">
 <style>@font-face { font-family: 'Lexend'; src: url(../assets/fonts/lexend-latin-ext-wght-normal.woff2) format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+100-130, U+134-148, U+14A-151, U+154-17E, U+1E80-1E85; }
 @font-face { font-family: 'Lexend'; src: url(../assets/fonts/lexend-latin-wght-normal.woff2) format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+20-7E, U+A0-FF, U+131, U+152-153, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026; }
 @font-face { font-family: 'Lexend'; src: url(../assets/fonts/lexend-vietnamese-wght-normal.woff2) format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+306, U+308-309, U+31B, U+323, U+1EA0-1EF9, U+20AB; }
 @font-face { font-family: 'League Spartan'; src: url(../assets/fonts/league-spartan-latin-ext-wght-normal.woff2) format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+100-130, U+134-148, U+14A-151, U+154-17E, U+1E80-1E85; }
 @font-face { font-family: 'League Spartan'; src: url(../assets/fonts/league-spartan-latin-wght-normal.woff2) format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+20-7E, U+A0-FF, U+131, U+152-153, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026; }
 @font-face { font-family: 'League Spartan'; src: url(../assets/fonts/league-spartan-vietnamese-wght-normal.woff2) format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+306, U+308-309, U+31B, U+323, U+1EA0-1EF9, U+20AB; }
-/* The original design's fonts, used only where the visitor's computer has them (Phosphate comes with macOS); no font files are published */
+/* The original design's fonts. Phosphate comes with macOS and is used only where the visitor's computer has it; Typ1451 is served from here */
 @font-face { font-family: 'SOF Display'; src: local('Phosphate Solid'), local('Phosphate-Solid'); font-weight: 100 900; }
-@font-face { font-family: 'SOF Text'; src: local('Typ1451 Unicode'), local('Typ1451Unicode'); font-weight: 100 500; }
-@font-face { font-family: 'SOF Text'; src: local('Typ1451 Unicode-Bold'), local('Typ145Unicode-Bold'); font-weight: 600 900; }
+@font-face { font-family: 'SOF Text'; src: url(../assets/fonts/typ1451-regular.woff2) format('woff2'); font-weight: 100 500; font-display: swap; }
+@font-face { font-family: 'SOF Text'; src: url(../assets/fonts/typ1451-bold.woff2) format('woff2'); font-weight: 600 900; font-display: swap; }
 
 :root {
   --ink: #171717;
@@ -151,11 +151,12 @@ a.lead { display: block; }
 .programs .time { font-weight: 600; }
 .programs p { max-width: 42em; }
 .programs .tile { aspect-ratio: 3 / 2; }
-.programs .shots { grid-template-columns: repeat(3, 130px); margin-top: 12px; }
-.reel { display: grid; grid-template-columns: minmax(0, 406px) auto; gap: 18px; align-items: center; margin-top: 12px; }
+.programs .shots { grid-template-columns: repeat(4, 130px); margin-top: 12px; }
+.reel { display: grid; grid-template-columns: minmax(0, 544px) auto; gap: 18px; align-items: center; margin-top: 12px; }
 .programs .reel .shots { display: flex; margin: 0; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .programs .reel .shots::-webkit-scrollbar { display: none; }
-.reel li { flex: 0 0 calc((100% - 16px) / 3); scroll-snap-align: start; }
+.reel li { flex: 0 0 calc((100% - 24px) / 4); scroll-snap-align: start; }
+@media (max-width: 1040px) { .reel li { flex-basis: calc((100% - 16px) / 3); } }
 .reel .shots a:hover, .reel .shots a:focus-visible { outline-offset: -3px; }
 .reel .arrows { display: none; gap: 14px; }
 .js .reel .arrows { display: flex; }
@@ -177,6 +178,10 @@ a.lead { display: block; }
 .faces a:hover { color: var(--red); }
 .faces a:hover img { outline: 3px solid var(--dot); }
 .faces img { width: 100%; height: auto; margin-bottom: 6px; }
+/* A single group: its details stand beside the photo */
+.faces.one { display: block; }
+.faces.one li { display: grid; grid-template-columns: 130px minmax(0, 1fr); column-gap: 20px; align-content: center; grid-auto-rows: min-content; font-size: 14.5px; line-height: 1.5; }
+.faces.one a { grid-row: 1 / span 6; }
 .papers li { display: flex; justify-content: space-between; gap: 24px; padding: 8px 0; border-bottom: 1px solid var(--khaki); }
 .papers span { flex: none; }
 .project .siblings { width: 100%; max-width: 1130px; margin: 0 auto; }
@@ -199,7 +204,7 @@ a.lead { display: block; }
 .years { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 26px 0 10px; }
 .years a { color: var(--ink); text-decoration: none; padding: 4px 0; }
 .years a:hover { color: var(--red); text-decoration: underline; }
-.events section { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 30px; border-top: 2px solid var(--ink); padding: 24px 0 34px; scroll-margin-top: 10px; }
+.events section { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 30px; border-top: 1px solid #d6d6d6; padding: 24px 0 34px; scroll-margin-top: 10px; }
 .events h2 { font-size: 34px; line-height: 1; color: var(--red); position: sticky; top: 20px; align-self: start; }
 .event { display: grid; grid-template-columns: minmax(0, 660px) minmax(0, 280px); gap: 0 46px; justify-content: space-between; }
 .event + .event { margin-top: 1em; }
@@ -244,7 +249,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 .siblings a { color: var(--ink); text-decoration: none; font-size: 16px; }
 .siblings a:last-child { text-align: right; }
 .siblings a:hover { color: var(--red); }
-.siblings span { display: block; font: 300 13px/1.5 'Lexend', Arial, sans-serif; letter-spacing: .02em; text-transform: none; }
+.siblings span { display: block; font: 300 13px/1.5 'SOF Text', 'Lexend', Arial, sans-serif; letter-spacing: .02em; text-transform: none; }
 
 @media (min-width: 900px) {
   /* The picture is as tall as the words and small photos beside it, cropped to fit */
@@ -370,6 +375,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .text { margin-top: 24px; }
   .side, .panel .arrows { display: none; }
   .siblings { border-top: 2px solid var(--ink); margin: 0 var(--side); padding: 20px 0 36px; }
+  .project .siblings { width: auto; margin: 0 var(--side); }
   .siblings a { flex: 1; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .sq { transition: none; } }
@@ -391,7 +397,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Tìm nhóm hoặc nghệ sĩ" placeholder="Tìm nhóm hoặc nghệ sĩ" autocomplete="off" data-root="" data-empty="Không tìm thấy nhóm nào.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../vi/timeline.html?v=1b7b6069" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../en/timeline.html?v=1b7b6069" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../vi/timeline.html?v=de071f6c" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../en/timeline.html?v=de071f6c" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
@@ -440,7 +446,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <section id="y2016"><h2>2016</h2><div><div class="event"><p>Tháng 4: Trung tâm Nghệ thuật Đương đại ‘The Factory’ được thành lập bởi nghệ sĩ người Việt Nam, Ti-A, tại Thành phố Hồ Chí Minh. Đây là không gian đầu tiên được xây dựng tại Việt Nam với chủ đích dành riêng cho nghệ thuật đương đại.</p></div><div class="event"><p>Tháng 9: Triển lãm ‘Mở cửa: Mỹ thuật 30 năm thời kỳ Đổi mới (1986-2016)’ diễn ra tại Bảo tàng Mỹ thuật Việt Nam (Hà Nội), được tổ chức bởi Bộ Văn hoá, Thể thao và Du lịch Việt Nam, với sự tham gia của 50 nghệ sĩ từ khắp mọi miền đất nước - ghi nhận cả các nghệ sĩ trước đó từng bị lãng quên.</p></div><div class="event"><p>‘Salon Sài Gòn’, một không gian nghệ thuật tư nhân, được thành lập bởi nhà sưu tập / doanh nhân John Tuệ Nguyễn tại Thành phố Hồ Chí Minh, do nghệ sĩ Sandrine Llouquet điều hành. Không gian trưng bày các sáng tạo đương đại và văn hoá Việt Nam qua các triển lãm nghệ thuật, biểu diễn, chiếu phim, và các chương trình giáo dục.</p></div><div class="event"><p>Các tổ chức bán đấu giá 'Lạc Việt', 'Lý Thị', và 'Chọn' bắt đầu thực hiện những phiên đấu giá tại thị trường nghệ thuật địa phương, tập trung vào nghệ thuật hiện đại. Vẫn còn nhiều tranh luận và luồng thông tin trái chiều về sự chuyên nghiệp trong việc xác minh tính nguyên tác của các tác phẩm trong các buổi đấu giá của các tổ chức này.<sup><a href="#note36" id="ref36">36</a></sup></p><ol class="notes" start="36"><li id="note36"><a class="num" href="#ref36" aria-label="Về lại chỗ chú thích 36">36</a><span>Xem: <a href="https://www.sggp.org.vn/thi-truong-tranh-viet-me-cung-that-gia-post445347.html" rel="noopener">Thị trường tranh Việt: Mê cung thật giả</a>; <a href="https://znews.vn/dau-gia-tranh-bui-xuan-phai-lai-xon-xao-that-gia-post765234.html" rel="noopener">Đấu giá tranh Bùi Xuân Phái: Lại xôn xao thật giả</a>; <a href="https://tienphong.vn/van-nghe/lo-pho-cu-cua-bui-xuan-phai-la-gia-1170013.tpo" rel="noopener">Lo ‘Phố cũ’ của Bùi Xuân Phái là giả</a></span></li></ol></div><div class="event"><div class="founded"><p>Nhóm thành lập năm này:</p><ul><li><a href="groups/chaosdowntown.html"><img src="../assets/images/25-1-t.webp" width="320" height="320" alt="" loading="lazy"><span>Chaosdowntown</span></a></li></ul></div></div></div></section>
 <section id="y2017"><h2>2017</h2><div><div class="event"><p>Bức 'Đời sống gia đình' của Lê Phổ (sinh năm 1907), được bán với giá 1,172,080 đô la Mỹ tại một cuộc đấu giá do công ty đấu giá mỹ thuật danh tiếng Sotheby's tổ chức. Tổng giá trị tác phẩm đã phá kỷ lục về giá bán của nghệ thuật Việt Nam (giá bán cao nhất trước đó là 844.000 USD, cũng của một tác phẩm của Lê Phổ, được bán vào năm 2014). Tuy nhiên, Ngô Kim Khôi, một nhà định giá nghệ thuật ở Paris ‘cảnh báo rằng các nghệ sỹ Việt Nam sẽ chỉ nhận được sự tín nhiệm mà họ xứng đáng được hưởng, nếu các bức tranh giả bị ngăn không cho thâm nhập thị trường. Ví dụ, năm 2016, một bức tranh được cho là của Bùi Xuân Phái đã bán với giá 102,000 USD tại một sự kiện từ thiện ở Thành phố Hồ Chí Minh. Tác phẩm này chỉ được phát hiện là giả sau khi bán. &quot;Giá trị thực sự của nghệ thuật Việt Nam sẽ chỉ được công nhận nếu các nhà sưu tầm, thẩm định viên, và những người có liên quan cùng chung sức loại bỏ tranh giả.”<sup><a href="#note37" id="ref37">37</a></sup></p><ol class="notes" start="37"><li id="note37"><a class="num" href="#ref37" aria-label="Về lại chỗ chú thích 37">37</a><span><a href="https://saigoneer.com/news/news-categories/9746-vietnamese-painting-sold-for-record-amount-at-hong-kong-auction" rel="noopener">Vietnamese Painting Sold for Record Amount at Hong Kong Auction</a></span></li></ol></div><div class="event"><p>‘Vincom Center for Contemporary Art (VCCA)’ khai trương tại Hà Nội và trở thành không gian nghệ thuật đương đại lớn nhất cả nước, chiếm gần 4.000m2 trong tầng hầm khu trung tâm thương mại và căn hộ chung cư Vincom Megamall.</p></div></div></section></div></article>
 </main>
-<script src="../assets/search-vi.js?v=1b7b6069" defer></script>
-<script src="../assets/app.js?v=1b7b6069" defer></script>
+<script src="../assets/search-vi.js?v=de071f6c" defer></script>
+<script src="../assets/app.js?v=de071f6c" defer></script>
 </body>
 </html>
