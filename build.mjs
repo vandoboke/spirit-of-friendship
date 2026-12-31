@@ -179,10 +179,10 @@ ${p.essays ? `<section><h2>${L.essays}</h2><ul class="papers">${t.essays.map((e)
 
 function about(lang) {
   const t = site[lang];
-  const body = `<article class="prose"><h1>${t.menu.about}</h1>
+  const body = `<article class="prose with-logo"><img class="logo" src="../assets/logo.svg" width="420" height="420" alt="Spirit of Friendship, Tinh thần bằng hữu"><div><h1>${t.menu.about}</h1>
 ${t.about.map((p) => `<p>${links(p)}</p>`).join('\n')}
 ${t.aboutQuote.length ? `<blockquote>${t.aboutQuote.map((p) => `<p>${esc(p)}</p>`).join('')}<footer>${links(t.aboutSource)}</footer></blockquote>` : ''}
-</article>`;
+</div></article>`;
   return page({ lang, file: 'about.html', title: t.menu.about, active: 'about', body });
 }
 
