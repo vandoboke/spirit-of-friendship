@@ -42,12 +42,19 @@ img, svg { display: block; }
 .skip { position: absolute; left: -999px; z-index: 20; background: #fff; padding: 10px; }
 .skip:focus { left: 10px; top: 10px; }
 
-/* Landing */
-.landing main { align-items: center; justify-content: center; gap: 40px; padding: 30px; }
-.landing img { width: min(420px, 78vw); height: auto; }
-.landing nav { display: flex; gap: 24px; flex-wrap: wrap; justify-content: center; }
-.landing nav a { border: 2px solid var(--ink); color: var(--ink); text-decoration: none; min-width: 190px; padding: 15px 20px 12px; text-align: center; font-size: 18px; }
+/* Landing: the opening-night photo fills the window; the language links rest on the empty floor */
+.landing main { position: relative; }
+.landing main > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
+.landing nav { position: absolute; left: 0; right: 0; bottom: 34px; display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; }
+.landing nav a { background: #fff; border: 2px solid var(--ink); color: var(--ink); text-decoration: none; min-width: 190px; padding: 15px 20px 12px; text-align: center; font-size: 18px; }
 .landing nav a:hover { background: var(--red); border-color: var(--red); color: #fff; }
+/* On upright screens the whole photo shows, with the links below it */
+@media (max-aspect-ratio: 1/1) {
+  .landing main { justify-content: center; gap: 30px; }
+  .landing main > img, .landing nav { position: static; height: auto; }
+  .landing nav { padding: 0 20px; gap: 14px; }
+  .landing nav a { flex: 1; min-width: 130px; }
+}
 
 /* Header */
 .top { display: flex; justify-content: space-between; align-items: flex-start; padding: 50px var(--side) 0; gap: 30px; }
@@ -367,7 +374,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Tìm nhóm hoặc nghệ sĩ" placeholder="Tìm nhóm hoặc nghệ sĩ" autocomplete="off" data-root="../" data-empty="Không tìm thấy nhóm nào.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/groups/new-form.html?v=c2669811" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/new-form.html?v=c2669811" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/groups/new-form.html?v=6cf012bb" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/new-form.html?v=6cf012bb" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
@@ -384,7 +391,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 </article>
 <nav class="siblings" aria-label="Nhóm nghệ sĩ"><a href="art-labor.html"><span>Nhóm trước</span>Art Labor</a><a href="then-group.html"><span>Nhóm sau</span>Then Group</a></nav>
 </main>
-<script src="../../assets/search-vi.js?v=c2669811" defer></script>
-<script src="../../assets/app.js?v=c2669811" defer></script>
+<script src="../../assets/search-vi.js?v=6cf012bb" defer></script>
+<script src="../../assets/app.js?v=6cf012bb" defer></script>
 </body>
 </html>

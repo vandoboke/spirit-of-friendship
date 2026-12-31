@@ -224,12 +224,14 @@ const landing = `<!DOCTYPE html>
 <title>Tinh thần bằng hữu | Spirit of Friendship</title>
 <meta name="description" content="${esc(site.vi.description)}">
 <link rel="canonical" href="${site.baseUrl}/">
+<meta property="og:image" content="${site.baseUrl}/assets/images/landing-1200.webp">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 ${styles('')}
 </head>
 <body class="landing">
 <main>
-<h1><img src="assets/logo.svg" width="420" height="420" alt="Spirit of Friendship, Tinh thần bằng hữu"></h1>
+<h1 class="vh">Tinh thần bằng hữu | Spirit of Friendship</h1>
+<img src="assets/images/landing-2400.webp" srcset="assets/images/landing-1200.webp 1200w, assets/images/landing-2400.webp 2400w" sizes="100vw" width="2400" height="1600" alt="Khai mạc triển lãm Tinh thần bằng hữu, 29/09/2017">
 <nav><a href="vi/index.html" lang="vi">Tiếng Việt</a><a href="en/index.html" lang="en">English</a></nav>
 </main>
 </body>
