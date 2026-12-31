@@ -3,13 +3,43 @@
   "vi": {
     "siteName": "Tinh thần bằng hữu",
     "description": "Kho lưu trữ song ngữ về tình bạn giữa các nghệ sĩ và sự phát triển của ngôn ngữ nghệ thuật thử nghiệm ở Việt Nam.",
-    "menu": { "about": "Giới thiệu", "resource": "Tham khảo", "groups": "Nhóm nghệ sĩ" },
-    "tabs": { "time": "Thời gian", "alpha": "Bảng chữ cái", "geo": "Địa lý", "projects": "Dự án" },
-    "cities": { "hanoi": "Hà Nội", "hue": "Huế", "hcmc": "TP. Hồ Chí Minh" },
+    "menu": {
+      "about": "Giới thiệu",
+      "resource": "Tham khảo",
+      "groups": "Nhóm nghệ sĩ"
+    },
+    "tabs": {
+      "time": "Thời gian",
+      "alpha": "Bảng chữ cái",
+      "geo": "Địa lý",
+      "projects": "Dự án"
+    },
+    "cities": {
+      "hanoi": "Hà Nội",
+      "hue": "Huế",
+      "hcmc": "TP. Hồ Chí Minh"
+    },
     "labels": {
-      "established": "Thành lập", "disbanded": "Ngưng hoạt động", "search": "Tìm nhóm hoặc nghệ sĩ", "noResults": "Không tìm thấy nhóm nào.",
-      "close": "Đóng, về danh sách nhóm", "prev": "Trước", "next": "Tiếp", "prevGroup": "Nhóm trước", "nextGroup": "Nhóm sau",
-      "timeline": "Niên biểu lịch sử", "pdf": "Đọc toàn văn (PDF)", "timelinePdf": "Tải niên biểu (PDF)", "viewTimeline": "Xem niên biểu", "founded": "Nhóm thành lập năm này:", "skip": "Tới nội dung chính", "years": "Chọn năm", "photo": "Ảnh"
+      "established": "Thành lập",
+      "disbanded": "Ngưng hoạt động",
+      "search": "Tìm nhóm hoặc nghệ sĩ",
+      "noResults": "Không tìm thấy nhóm nào.",
+      "close": "Đóng, về danh sách nhóm",
+      "prev": "Trước",
+      "next": "Tiếp",
+      "prevGroup": "Nhóm trước",
+      "nextGroup": "Nhóm sau",
+      "timeline": "Niên biểu lịch sử",
+      "pdf": "Đọc toàn văn (PDF)",
+      "timelinePdf": "Tải niên biểu (PDF)",
+      "viewTimeline": "Xem niên biểu",
+      "founded": "Nhóm thành lập năm này:",
+      "skip": "Tới nội dung chính",
+      "years": "Chọn năm",
+      "photo": "Ảnh",
+      "source": "Xem trên trang The Factory",
+      "program": "Giới thiệu dự án",
+      "essays": "Đọc các bài viết"
     },
     "about": [
       "Được kiến tạo trên ‘tinh thần bằng hữu’, trang web song ngữ này mong muốn hoạt động như một kho lưu trữ mang tính lịch sử - biên khảo vẫn đang được tiếp diễn, nhằm ghi chép lại và vinh danh vai trò cũng như đóng góp của tình bạn giữa các nghệ sĩ như là chất dẫn đã và vẫn đang tiếp tục thúc đẩy sự phát triển của ngôn ngữ nghệ thuật thử nghiệm ở Việt Nam.",
@@ -20,28 +50,150 @@
     "aboutSource": "",
     "resourceIntro": "Triển lãm này mong muốn tôn vinh những đóng góp cũng như vai trò của tình bạn giữa các nghệ sĩ trong việc thúc đẩy sự phát triển của ngôn ngữ nghệ thuật thử nghiệm ở Việt Nam từ năm 1975 tới nay. Là một trưng bày mang tính giáo dục, triển lãm ghi nhận ‘tình bằng hữu’ như một động lực đã và vẫn đang tiếp sức cho các ý tưởng sáng tạo, khích lệ nghệ sĩ tiếp tục nới rộng đường biên của những định chuẩn về cách nghệ thuật được định nghĩa, giảng dạy, thực hành và triển lãm ở Việt Nam. Qua đó, tình bằng hữu củng cố niềm tin cho các nghệ sĩ vào một mục đích nghệ thuật cao cả, vượt trên tầm những khuôn mẫu cứng nhắc và giá trị thương mại đơn thuần.",
     "essays": [
-      { "title": "Tinh thần bằng hữu", "author": "Zoe Butt", "text": "Tiểu luận giám tuyển của triển lãm ‘Tinh thần bằng hữu’, 2017.", "file": "SOF_Essay_Friendship_VN.pdf" },
-      { "title": "Theo một cách nói nào đó… hay, lá thư mình gửi mình", "author": "Đỗ Tường Linh", "text": "Bài viết được đặt hàng cho triển lãm ‘Tinh thần bằng hữu’, 2017.", "file": "SOF_Essay_DTL_VN.pdf" },
-      { "title": "Bất đồng bằng hữu", "author": "Lee Weng-Choy", "text": "Bài viết được đặt hàng cho triển lãm ‘Tinh thần bằng hữu’, 2017.", "file": "SOF_Essay_LWC_VN.pdf" },
-      { "title": "Thực hành tình bạn: Tôn trọng thời gian ở vai trò một giám tuyển", "author": "Zoe Butt", "text": "Bài viết do Asia Art Archive đặt hàng, 2015.", "file": "SOF_Essay_Practicing_VN.pdf" },
-      { "title": "Một triển lãm ở Việt Nam hé lộ cách tình bạn nuôi dưỡng tâm hồn nghệ sĩ", "author": "Ben Valentine", "text": "Bài viết về triển lãm, 17/11/2017.", "file": "SOF_Valentine_VN.pdf" }
+      {
+        "title": "Tinh thần bằng hữu",
+        "author": "Zoe Butt",
+        "text": "Tiểu luận giám tuyển của triển lãm ‘Tinh thần bằng hữu’, 2017.",
+        "file": "SOF_Essay_Friendship_VN.pdf"
+      },
+      {
+        "title": "Theo một cách nói nào đó… hay, lá thư mình gửi mình",
+        "author": "Đỗ Tường Linh",
+        "text": "Bài viết được đặt hàng cho triển lãm ‘Tinh thần bằng hữu’, 2017.",
+        "file": "SOF_Essay_DTL_VN.pdf"
+      },
+      {
+        "title": "Bất đồng bằng hữu",
+        "author": "Lee Weng-Choy",
+        "text": "Bài viết được đặt hàng cho triển lãm ‘Tinh thần bằng hữu’, 2017.",
+        "file": "SOF_Essay_LWC_VN.pdf"
+      },
+      {
+        "title": "Thực hành tình bạn: Tôn trọng thời gian ở vai trò một giám tuyển",
+        "author": "Zoe Butt",
+        "text": "Bài viết do Asia Art Archive đặt hàng, 2015.",
+        "file": "SOF_Essay_Practicing_VN.pdf"
+      },
+      {
+        "title": "Một triển lãm ở Việt Nam hé lộ cách tình bạn nuôi dưỡng tâm hồn nghệ sĩ",
+        "author": "Ben Valentine",
+        "text": "Bài viết về triển lãm, 17/11/2017.",
+        "file": "SOF_Valentine_VN.pdf"
+      }
     ],
     "timelineText": "Các cột mốc lịch sử, xã hội và nghệ thuật ở Việt Nam từ năm 1975 đến 2017.",
     "timelineFile": "SOF_Web_HistorialTimeline_VN.pdf",
     "projects": [
-      { "year": 2017, "name": "Tinh thần bằng hữu", "text": "Triển lãm tại Trung tâm Nghệ thuật Đương đại The Factory, TP. Hồ Chí Minh, 29/09 - 26/11/2017.", "link": "resource.html" }
+      {
+        "year": 2017,
+        "name": "Tinh thần bằng hữu",
+        "text": [
+          "Triển lãm mở đầu dự án, giới thiệu hoạt động của các nhóm nghệ sĩ Việt Nam từ năm 1975.",
+          "Giám tuyển: Zoe Butt, Bill Nguyễn, Lê Thiên Bảo",
+          "The Factory, TP. Hồ Chí Minh, 29/09 - 26/11/2017"
+        ],
+        "links": [
+          [
+            "source",
+            "https://factoryartscentre.com/event/tinh-than-bang-huu/"
+          ],
+          [
+            "program",
+            "https://factoryartscentre.com/chuong-trinh/tinh-than-bang-huu/"
+          ],
+          [
+            "essays",
+            "resource.html"
+          ]
+        ]
+      },
+      {
+        "year": 2017,
+        "name": "Tinh thần bằng hữu: Chuỗi toạ đàm",
+        "text": [
+          "Một ngày toạ đàm cùng nghệ sĩ, giám tuyển và chủ phòng tranh về nghệ thuật thử nghiệm ở Việt Nam.",
+          "The Factory, TP. Hồ Chí Minh, 04/11/2017"
+        ],
+        "links": [
+          [
+            "source",
+            "https://factoryartscentre.com/event/tinh-than-bang-huu-chuoi-toa-dam/"
+          ]
+        ]
+      },
+      {
+        "year": 2018,
+        "name": "Gang of Five Lạc bước tân kỳ",
+        "text": [
+          "Triển lãm nhìn lại hơn ba thập kỷ sáng tác của năm hoạ sĩ, phối hợp cùng Art Vietnam (Hà Nội).",
+          "Giám tuyển: Lê Thuận Uyên",
+          "The Factory, TP. Hồ Chí Minh, 20/07 - 09/09/2018"
+        ],
+        "group": "gang-of-five",
+        "links": [
+          [
+            "source",
+            "https://factoryartscentre.com/event/gang-of-five-lac-buoc-tan-ky/"
+          ]
+        ]
+      },
+      {
+        "year": 2021,
+        "name": "Tinh thần bằng hữu tại Triển lãm tam niên Xuyên-Đông Nam Á lần thứ nhất",
+        "text": [
+          "Dự án được giới thiệu trong triển lãm ‘Lặp lại để lắng nghe sâu sắc’.",
+          "Giám tuyển: Biljana Ciric",
+          "Bảo tàng Nghệ thuật, ĐH Nghệ thuật Quảng Châu, Trung Quốc, 08/03 - 10/05/2021"
+        ],
+        "links": [
+          [
+            "source",
+            "https://factoryartscentre.com/event/tinh-than-bang-huu-tai-trien-lam-tam-nien-xuyen-dong-nam-a-lan-thu-nhat/"
+          ]
+        ]
+      }
     ]
   },
   "en": {
     "siteName": "Spirit of Friendship",
     "description": "A bilingual archive of artist friendships and their role in developing experimental artistic languages in Vietnam.",
-    "menu": { "about": "About", "resource": "Resource", "groups": "Artist groups" },
-    "tabs": { "time": "Chronological", "alpha": "Alphabetical", "geo": "Geographical", "projects": "Projects" },
-    "cities": { "hanoi": "Hanoi", "hue": "Hue", "hcmc": "Ho Chi Minh City" },
+    "menu": {
+      "about": "About",
+      "resource": "Resource",
+      "groups": "Artist groups"
+    },
+    "tabs": {
+      "time": "Chronological",
+      "alpha": "Alphabetical",
+      "geo": "Geographical",
+      "projects": "Projects"
+    },
+    "cities": {
+      "hanoi": "Hanoi",
+      "hue": "Hue",
+      "hcmc": "Ho Chi Minh City"
+    },
     "labels": {
-      "established": "Established", "disbanded": "Disbanded", "search": "Search groups or artists", "noResults": "No groups found.",
-      "close": "Close, back to all groups", "prev": "Previous", "next": "Next", "prevGroup": "Previous group", "nextGroup": "Next group",
-      "timeline": "Historical timeline", "pdf": "Read the full text (PDF)", "timelinePdf": "Download the timeline (PDF)", "viewTimeline": "View the timeline", "founded": "Groups founded this year:", "skip": "Skip to main content", "years": "Choose a year", "photo": "Photo"
+      "established": "Established",
+      "disbanded": "Disbanded",
+      "search": "Search groups or artists",
+      "noResults": "No groups found.",
+      "close": "Close, back to all groups",
+      "prev": "Previous",
+      "next": "Next",
+      "prevGroup": "Previous group",
+      "nextGroup": "Next group",
+      "timeline": "Historical timeline",
+      "pdf": "Read the full text (PDF)",
+      "timelinePdf": "Download the timeline (PDF)",
+      "viewTimeline": "View the timeline",
+      "founded": "Groups founded this year:",
+      "skip": "Skip to main content",
+      "years": "Choose a year",
+      "photo": "Photo",
+      "source": "View on The Factory website",
+      "program": "About the project",
+      "essays": "Read the essays"
     },
     "about": [
       "This website is created in the ‘spirit of friendship’, endeavoring to be an ongoing historical archive documenting the role and contribution of artist friendships in furthering the development of experimental languages in Vietnam.",
@@ -55,16 +207,108 @@
     "aboutSource": "Excerpt from the curatorial essay ‘Spirit of Friendship’ by Zoe Butt - [download here](../assets/docs/SOF_Essay_Friendship_EN.pdf)",
     "resourceIntro": "This exhibition seeks to highlight the role and contribution of artist friendships in furthering the development of experimental languages in Vietnam, since 1975. As an educational display, it gives recognition to how ‘friendship’ continues to further the testing and encouraging of ideas among artists, beyond what was officially understood, taught, or predominantly exhibited in Vietnam at that time, believing their art worthy of more than catering to ideological/formal and touristic (commercial) demand.",
     "essays": [
-      { "title": "Spirit of Friendship", "author": "Zoe Butt", "text": "Curatorial essay for the ‘Spirit of Friendship’ exhibition, 2017.", "file": "SOF_Essay_Friendship_EN.pdf" },
-      { "title": "In a manner of speaking… as a letter to myself", "author": "Đỗ Tường Linh", "text": "Commissioned for the ‘Spirit of Friendship’ exhibition, 2017.", "file": "SOF_Essay_DTL_EN.pdf" },
-      { "title": "Friends with disagreements", "author": "Lee Weng-Choy", "text": "Commissioned for the ‘Spirit of Friendship’ exhibition, 2017.", "file": "SOF_Essay_LWC_EN.pdf" },
-      { "title": "Practicing friendship: Respecting time as a curator", "author": "Zoe Butt", "text": "Commissioned by the Asia Art Archive, 2015.", "file": "SOF_Essay_Practicing_EN.pdf" },
-      { "title": "In Vietnam, an exhibition reveals how friendship nourishes artists", "author": "Ben Valentine", "text": "Article on the exhibition, November 17, 2017.", "file": "SOF_Valentine_EN.pdf" }
+      {
+        "title": "Spirit of Friendship",
+        "author": "Zoe Butt",
+        "text": "Curatorial essay for the ‘Spirit of Friendship’ exhibition, 2017.",
+        "file": "SOF_Essay_Friendship_EN.pdf"
+      },
+      {
+        "title": "In a manner of speaking… as a letter to myself",
+        "author": "Đỗ Tường Linh",
+        "text": "Commissioned for the ‘Spirit of Friendship’ exhibition, 2017.",
+        "file": "SOF_Essay_DTL_EN.pdf"
+      },
+      {
+        "title": "Friends with disagreements",
+        "author": "Lee Weng-Choy",
+        "text": "Commissioned for the ‘Spirit of Friendship’ exhibition, 2017.",
+        "file": "SOF_Essay_LWC_EN.pdf"
+      },
+      {
+        "title": "Practicing friendship: Respecting time as a curator",
+        "author": "Zoe Butt",
+        "text": "Commissioned by the Asia Art Archive, 2015.",
+        "file": "SOF_Essay_Practicing_EN.pdf"
+      },
+      {
+        "title": "In Vietnam, an exhibition reveals how friendship nourishes artists",
+        "author": "Ben Valentine",
+        "text": "Article on the exhibition, November 17, 2017.",
+        "file": "SOF_Valentine_EN.pdf"
+      }
     ],
     "timelineText": "Historical, social and artistic milestones in Vietnam from 1975 to 2017.",
     "timelineFile": "SOF_Web_HistorialTimeline_EN.pdf",
     "projects": [
-      { "year": 2017, "name": "Spirit of Friendship", "text": "Exhibition at The Factory Contemporary Arts Centre, Ho Chi Minh City, 29 September - 26 November 2017.", "link": "resource.html" }
+      {
+        "year": 2017,
+        "name": "Spirit of Friendship",
+        "text": [
+          "The project’s opening exhibition, introducing the work of artist groups across Vietnam since 1975.",
+          "Curators: Zoe Butt, Bill Nguyễn, Lê Thiên Bảo",
+          "The Factory, Ho Chi Minh City, 29 September - 26 November 2017"
+        ],
+        "links": [
+          [
+            "source",
+            "https://factoryartscentre.com/language/en/event/spirit-of-friendship/"
+          ],
+          [
+            "program",
+            "https://factoryartscentre.com/language/en/programs/spirit-of-friendship/"
+          ],
+          [
+            "essays",
+            "resource.html"
+          ]
+        ]
+      },
+      {
+        "year": 2017,
+        "name": "Spirit of Friendship: A Talk-Fest",
+        "text": [
+          "A day of panels with artists, curators and gallerists on experimental art in Vietnam.",
+          "The Factory, Ho Chi Minh City, 4 November 2017"
+        ],
+        "links": [
+          [
+            "source",
+            "https://factoryartscentre.com/language/en/event/spirit-of-friendship-a-talk-fest/"
+          ]
+        ]
+      },
+      {
+        "year": 2018,
+        "name": "Gang of Five Chancing Modern",
+        "text": [
+          "An exhibition looking back on more than three decades of work by the five painters, co-presented with Art Vietnam (Hanoi).",
+          "Curator: Lê Thuận Uyên",
+          "The Factory, Ho Chi Minh City, 20 July - 9 September 2018"
+        ],
+        "group": "gang-of-five",
+        "links": [
+          [
+            "source",
+            "https://factoryartscentre.com/language/en/event/gang-of-five-chancing-modern/"
+          ]
+        ]
+      },
+      {
+        "year": 2021,
+        "name": "Spirit of Friendship at the First Trans-Southeast Asia Triennial",
+        "text": [
+          "The project was presented in the exhibition ‘Repetition as a gesture towards deep listening’.",
+          "Curator: Biljana Ciric",
+          "Art Museum of Guangzhou Academy of Fine Arts, China, 8 March - 10 May 2021"
+        ],
+        "links": [
+          [
+            "source",
+            "https://factoryartscentre.com/language/en/event/spirit-of-friendship-at-the-first-trans-southeast-asia-triennial-research-exhibition-series/"
+          ]
+        ]
+      }
     ]
   }
 }

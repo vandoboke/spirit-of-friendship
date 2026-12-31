@@ -88,7 +88,7 @@ function home(lang) {
   const city = (c) => `<section class="city ${c}"><h3>${t.cities[c]}</h3><ul>${groups.filter((g) => g.cities.includes(c)).map((g) => square(g, lang)).join('')}</ul></section>`;
   const map = `<svg class="map" viewBox="750 165 280 595" aria-hidden="true">${mapDots.map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r ? 11.500 : 5.700}"${r ? ' class="hot"' : ''}/>`).join('')}</svg>`;
   const projects = `<div class="cols">${[...by(t.projects, (p) => p.year)].map(([y, list]) => `<section class="col proj"><h3>${y}</h3><ul>${list.map((p) =>
-    `<li><a class="card" href="${p.link}"><strong>${esc(p.name)}</strong><span>${esc(p.text)}</span></a></li>`).join('')}</ul></section>`).join('')}</div>`;
+    `<li class="card"><strong>${esc(p.name)}</strong>${p.text.map((s) => `<p>${esc(s)}</p>`).join('')}<p class="more">${p.group ? `<a href="groups/${p.group}.html">${esc(groups.find((g) => g.slug === p.group)[lang].name)}</a>` : ''}${p.links.map(([k, u]) => `<a href="${u}">${t.labels[k]}</a>`).join('')}</p></li>`).join('')}</ul></section>`).join('')}</div>`;
   const views = { time: columns(byYear, lang), alpha: columns(byLetter, lang), geo: `<div class="geo">${city('hanoi')}${map}${city('hue')}${city('hcmc')}</div>`, projects };
   const body = `<h1 class="vh">${t.siteName}: ${t.menu.groups}</h1>
 <div class="views">
