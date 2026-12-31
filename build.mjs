@@ -133,8 +133,7 @@ function group(g, i, lang) {
 ${quotes}</div></div>
 ${g.images.slice(1).map((im, n) => `<div class="slide photo">${fig(im, n + 1)}</div>`).join('\n')}
 <div class="arrows"><button type="button" class="prev" aria-label="${L.prev}"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="${L.next}"></button></div>
-</article>
-<nav class="siblings" aria-label="${t.menu.groups}"><a href="${prev.slug}.html"><span>${L.prevGroup}</span>${esc(prev[lang].name)}</a><a href="${next.slug}.html"><span>${L.nextGroup}</span>${esc(next[lang].name)}</a></nav>`;
+</article>`;
   return page({ lang, file: `groups/${g.slug}.html`, title: d.name, active: '', cls: 'group', body, image: g.images[0].file, up: '../../' });
 }
 
@@ -147,7 +146,6 @@ function projectList(lang) {
 
 function projectPage(p, i, lang) {
   const t = site[lang], L = t.labels, all = t.projects;
-  const prev = all[(i + all.length - 1) % all.length], next = all[(i + 1) % all.length];
   const row = (k, v) => (v ? `<dt>${k}</dt><dd>${esc(v)}</dd>` : '');
   const shot = (key, n, alt) => {
     const [w, h] = photos[key][n], f = `../../assets/images/projects/${key}-${pad(n + 1)}`;
@@ -179,8 +177,7 @@ ${p.groups ? `<section><h2>${(p.groups.length === 1 && L.takingOne) || L.taking}
 ${p.essays ? `<section><h2>${L.essays}</h2><ul class="papers">${t.essays.map((e) => `<li><a href="../../assets/docs/${e.file}">${esc(e.title)}</a><span>${esc(e.author)}</span></li>`).join('')}</ul></section>` : ''}
 <section class="sources"><h2>${L.source}</h2><ul>${p.sources.map((s) => `<li><a href="${s.url}" rel="noopener">${esc(s.name)}</a></li>`).join('')}</ul></section>
 </article>
-<dialog class="viewer" aria-label="${L.photo}"><img alt=""><button type="button" class="shut" aria-label="${L.closePhoto}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></button><div class="arrows"><button type="button" class="prev" aria-label="${L.prevPhoto}"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="${L.nextPhoto}"></button></div></dialog>
-<nav class="siblings" aria-label="${t.menu.projects}"><a href="${prev.slug}.html"><span>${L.prevProject}</span>${esc(prev.name)}</a><a href="${next.slug}.html"><span>${L.nextProject}</span>${esc(next.name)}</a></nav>`;
+<dialog class="viewer" aria-label="${L.photo}"><img alt=""><button type="button" class="shut" aria-label="${L.closePhoto}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></button><div class="arrows"><button type="button" class="prev" aria-label="${L.prevPhoto}"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="${L.nextPhoto}"></button></div></dialog>`;
   return page({ lang, file: `projects/${p.slug}.html`, title: p.name, active: 'projects', cls: 'project', body, image: `projects/${p.slug}-01`, up: '../../' });
 }
 

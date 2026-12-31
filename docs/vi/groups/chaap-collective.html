@@ -30,7 +30,7 @@
   --dot: #c4483c;
   --cream: #efe9cb;
   --khaki: #b6b39e;
-  --rule: #d9d2c1;
+  --rule: #a89f8a;
   --side: 50px;
   --display: 'SOF Display', 'League Spartan', 'Arial Black', sans-serif;
 }
@@ -38,7 +38,7 @@
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
 body { margin: 0; color: var(--ink); background: var(--paper); font: 300 15.5px/1.6 'SOF Text', 'Lexend', 'Helvetica Neue', Arial, sans-serif; letter-spacing: 0; min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
 main { flex: 1; display: flex; flex-direction: column; }
-h1, h2, h3, .menu, .tabs, .side, .sq-name, .landing nav, .siblings a { font-family: var(--display); font-weight: 900; letter-spacing: .05em; text-transform: uppercase; line-height: 1.2; }
+h1, h2, h3, .menu, .tabs, .side, .sq-name, .landing nav { font-family: var(--display); font-weight: 900; letter-spacing: .05em; text-transform: uppercase; line-height: 1.2; }
 h1, h2, h3, p, ul { margin: 0; }
 ul { padding: 0; list-style: none; }
 a { color: var(--red); text-underline-offset: .2em; }
@@ -187,7 +187,6 @@ a.lead { display: block; }
 .faces.one a { grid-row: 1 / span 6; }
 .papers li { display: flex; justify-content: space-between; gap: 24px; padding: 8px 0; border-bottom: 1px solid var(--khaki); }
 .papers span { flex: none; }
-.project .siblings { width: 100%; max-width: 1130px; margin: 0 auto; }
 
 /* About, resource, timeline */
 .prose, .resource, .timeline { width: 100%; max-width: 1230px; margin: 0 auto; padding: 60px var(--side) 90px; }
@@ -248,11 +247,6 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 .arrows button { width: 0; height: 0; padding: 0; background: none; border: 13px solid transparent; border-radius: 0; cursor: pointer; }
 .arrows .prev { border-right: 14px solid var(--ink); border-left: 0; }
 .arrows .next { border-left: 14px solid var(--dot); border-right: 0; }
-.siblings { display: flex; justify-content: space-between; gap: 20px; padding: 22px var(--side) 30px; }
-.siblings a { color: var(--ink); text-decoration: none; font-size: 16px; }
-.siblings a:last-child { text-align: right; }
-.siblings a:hover { color: var(--red); }
-.siblings span { display: block; font: 300 13px/1.5 'SOF Text', 'Lexend', Arial, sans-serif; letter-spacing: .02em; text-transform: none; }
 
 @media (min-width: 900px) {
   /* The picture is as tall as the words and small photos beside it, cropped to fit */
@@ -287,13 +281,12 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .hcmc { grid-row: 2; }
   .hue { grid-column: 3; grid-row: 1 / 3; justify-content: center; }
 
-  .group main { padding: 24px var(--side) 0; }
+  .group main { padding: 24px var(--side) 30px; }
   .group .text { font-size: 14.5px; line-height: 1.5; }
   .group .text h1 { font-size: 26px; margin-bottom: 12px; }
   .group .text blockquote { margin-top: 1.1em; }
   .group .text blockquote p + p { margin-top: .7em; }
   .group figcaption { font-size: 12.5px; }
-  .group .siblings { padding-left: 0; padding-right: 0; }
   .panel { border: 2px solid var(--ink); }
   .close { position: absolute; right: 26px; top: 20px; z-index: 2; }
   /* The whole box fits in one window: it takes the height the menu and the group links leave, and long texts scroll inside it */
@@ -326,9 +319,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 }
 @media (min-width: 900px) and (max-height: 760px) {
   .group .top { padding-top: 24px; }
-  .group main { padding-top: 14px; }
-  .group .siblings { padding: 8px 0 10px; }
-  .group .siblings span { display: inline; margin-right: 8px; }
+  .group main { padding-top: 14px; padding-bottom: 18px; }
   .slide { padding-top: 18px; padding-bottom: 18px; }
   /* All the projects in one window */
   .list .top { padding-top: 24px; }
@@ -401,9 +392,6 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .slide { margin-bottom: 30px; }
   .text { margin-top: 24px; }
   .side, .panel .arrows { display: none; }
-  .siblings { border-top: 2px solid var(--ink); margin: 0 var(--side); padding: 20px 0 36px; }
-  .project .siblings { width: auto; margin: 0 var(--side); }
-  .siblings a { flex: 1; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .sq { transition: none; } }
 </style>
@@ -424,7 +412,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Tìm nhóm hoặc nghệ sĩ" placeholder="Tìm nhóm hoặc nghệ sĩ" autocomplete="off" data-root="../" data-empty="Không tìm thấy nhóm nào.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/groups/chaap-collective.html?v=9a5824cb" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/chaap-collective.html?v=9a5824cb" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/groups/chaap-collective.html?v=71c49fb1" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/chaap-collective.html?v=71c49fb1" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
@@ -439,9 +427,8 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <div class="slide photo"><figure><div class="hold" style="--ratio: 1.7778"><div class="frame"><img src="../../assets/images/19-2.webp" width="1600" height="900" alt="Chaap Collective, ảnh 2" loading="lazy"></div></div><figcaption>Ảnh chụp triển lãm ‘Phập Phồng' (giám tuyển bởi Trần Lương, Viện Goethe, Hà Nội, 2011) của sáu nghệ sĩ thuộc Chaap Collective: Hà Thị Hồng Ngân, Nguyễn Thị Hoài Thơ, Phạm Thu Thủy, Hường By Nguyễn, Phạm Hồng và Võ Ngọc Huế<br>(Ảnh chụp cung cấp bởi Bùi Thị Thanh Mai)</figcaption></figure></div>
 <div class="arrows"><button type="button" class="prev" aria-label="Trước"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="Tiếp"></button></div>
 </article>
-<nav class="siblings" aria-label="Nhóm nghệ sĩ"><a href="phu-luc.html"><span>Nhóm trước</span>Phụ Lục</a><a href="art-labor.html"><span>Nhóm sau</span>Art Labor</a></nav>
 </main>
-<script src="../../assets/search-vi.js?v=9a5824cb" defer></script>
-<script src="../../assets/app.js?v=9a5824cb" defer></script>
+<script src="../../assets/search-vi.js?v=71c49fb1" defer></script>
+<script src="../../assets/app.js?v=71c49fb1" defer></script>
 </body>
 </html>
