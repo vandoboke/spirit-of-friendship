@@ -43,8 +43,9 @@ img, svg { display: block; }
 .skip:focus { left: 10px; top: 10px; }
 
 /* Landing: the opening-night photo fills the window; the language links rest on the empty floor */
-.landing main { position: relative; }
-.landing main > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
+/* The photo is 5% wider than the window and held to its right edge, which moves the group a little to the left */
+.landing main { position: relative; overflow: hidden; }
+.landing main > img { position: absolute; top: 0; right: 0; width: 105%; max-width: none; height: 100%; object-fit: cover; object-position: 50% 60%; }
 .landing nav { position: absolute; left: 0; right: 0; bottom: 34px; display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; }
 .landing nav a { background: #fff; border: 2px solid var(--ink); color: var(--ink); text-decoration: none; min-width: 190px; padding: 15px 20px 12px; text-align: center; font-size: 18px; }
 .landing nav a:hover { background: var(--red); border-color: var(--red); color: #fff; }
@@ -52,6 +53,7 @@ img, svg { display: block; }
 @media (max-aspect-ratio: 1/1) {
   .landing main { justify-content: center; gap: 30px; }
   .landing main > img, .landing nav { position: static; height: auto; }
+  .landing main > img { width: 100%; }
   .landing nav { padding: 0 20px; gap: 14px; }
   .landing nav a { flex: 1; min-width: 130px; }
 }
@@ -374,14 +376,14 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Tìm nhóm hoặc nghệ sĩ" placeholder="Tìm nhóm hoặc nghệ sĩ" autocomplete="off" data-root="" data-empty="Không tìm thấy nhóm nào.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../vi/projects.html?v=6cf012bb" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../en/projects.html?v=6cf012bb" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../vi/projects.html?v=125cf2c2" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../en/projects.html?v=125cf2c2" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
 <h1 class="vh">Dự án</h1>
-<ol class="projects"><li class="entry"><div class="when"><p class="y">2017</p><p>29/09 – 26/11</p></div><span class="dot" aria-hidden="true"></span><div class="about"><h2><a href="projects/spirit-of-friendship.html?v=6cf012bb">Tinh thần bằng hữu</a></h2><p>Triển lãm mở đầu dự án, giới thiệu hoạt động của các nhóm nghệ sĩ Việt Nam từ năm 1975.</p><p class="at">The Factory, Thành phố Hồ Chí Minh</p></div><span class="tile"><img src="../assets/images/projects/spirit-of-friendship-01-t.webp" width="600" height="400" alt=""></span></li><li class="entry"><div class="when"><p class="y">2018</p><p>20/07 – 09/09</p></div><span class="dot" aria-hidden="true"></span><div class="about"><h2><a href="projects/gang-of-five-chancing-modern.html?v=6cf012bb">Gang of Five Lạc bước tân kỳ</a></h2><p>Triển lãm nhìn lại hơn ba thập kỷ sáng tác của năm hoạ sĩ, phối hợp cùng Art Vietnam (Hà Nội).</p><p class="at">The Factory, Thành phố Hồ Chí Minh</p></div><span class="tile"><img src="../assets/images/projects/gang-of-five-chancing-modern-01-t.webp" width="600" height="400" alt=""></span></li><li class="entry"><div class="when"><p class="y">2021</p><p>08/03 – 10/05</p></div><span class="dot" aria-hidden="true"></span><div class="about"><h2><a href="projects/trans-southeast-asia-triennial.html?v=6cf012bb">Tinh thần bằng hữu tại Triển lãm tam niên Xuyên-Đông Nam Á lần thứ nhất</a></h2><p>Dự án được giới thiệu trong triển lãm ‘Lặp lại để lắng nghe sâu sắc’.</p><p class="at">Bảo tàng Nghệ thuật, Đại học Nghệ thuật Quảng Châu, Trung Quốc</p></div><span class="tile"><img src="../assets/images/projects/trans-southeast-asia-triennial-01-t.webp" width="600" height="400" alt=""></span></li></ol>
+<ol class="projects"><li class="entry"><div class="when"><p class="y">2017</p><p>29/09 – 26/11</p></div><span class="dot" aria-hidden="true"></span><div class="about"><h2><a href="projects/spirit-of-friendship.html?v=125cf2c2">Tinh thần bằng hữu</a></h2><p>Triển lãm mở đầu dự án, giới thiệu hoạt động của các nhóm nghệ sĩ Việt Nam từ năm 1975.</p><p class="at">The Factory, Thành phố Hồ Chí Minh</p></div><span class="tile"><img src="../assets/images/projects/spirit-of-friendship-01-t.webp" width="600" height="400" alt=""></span></li><li class="entry"><div class="when"><p class="y">2018</p><p>20/07 – 09/09</p></div><span class="dot" aria-hidden="true"></span><div class="about"><h2><a href="projects/gang-of-five-chancing-modern.html?v=125cf2c2">Gang of Five Lạc bước tân kỳ</a></h2><p>Triển lãm nhìn lại hơn ba thập kỷ sáng tác của năm hoạ sĩ, phối hợp cùng Art Vietnam (Hà Nội).</p><p class="at">The Factory, Thành phố Hồ Chí Minh</p></div><span class="tile"><img src="../assets/images/projects/gang-of-five-chancing-modern-01-t.webp" width="600" height="400" alt=""></span></li><li class="entry"><div class="when"><p class="y">2021</p><p>08/03 – 10/05</p></div><span class="dot" aria-hidden="true"></span><div class="about"><h2><a href="projects/trans-southeast-asia-triennial.html?v=125cf2c2">Tinh thần bằng hữu tại Triển lãm tam niên Xuyên-Đông Nam Á lần thứ nhất</a></h2><p>Dự án được giới thiệu trong triển lãm ‘Lặp lại để lắng nghe sâu sắc’.</p><p class="at">Bảo tàng Nghệ thuật, Đại học Nghệ thuật Quảng Châu, Trung Quốc</p></div><span class="tile"><img src="../assets/images/projects/trans-southeast-asia-triennial-01-t.webp" width="600" height="400" alt=""></span></li></ol>
 </main>
-<script src="../assets/search-vi.js?v=6cf012bb" defer></script>
-<script src="../assets/app.js?v=6cf012bb" defer></script>
+<script src="../assets/search-vi.js?v=125cf2c2" defer></script>
+<script src="../assets/app.js?v=125cf2c2" defer></script>
 </body>
 </html>
