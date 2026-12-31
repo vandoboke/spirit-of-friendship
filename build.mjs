@@ -195,7 +195,7 @@ ${t.aboutQuote.length ? `<blockquote>${t.aboutQuote.map((p) => `<p>${esc(p)}</p>
 
 function resource(lang) {
   const t = site[lang], L = t.labels;
-  const body = `<article class="resource"><img class="knot" src="../assets/knot.svg" width="1128" height="226" alt="">
+  const body = `<article class="resource"><img class="knot" src="../assets/knot.svg?v=2" width="1128" height="226" alt="">
 <h1 class="vh">${t.menu.resource}</h1>
 <p>${esc(t.resourceIntro)}</p>
 <div class="essays">
@@ -294,6 +294,8 @@ const write = (p, s) => {
 };
 fs.rmSync(out, { recursive: true, force: true });
 fs.cpSync(path.join(root, 'assets'), path.join(out, 'assets'), { recursive: true });
+const paper = css.match(/--paper: (#\w+)/)[1];
+fs.writeFileSync(path.join(out, 'assets/knot.svg'), fs.readFileSync(path.join(root, 'assets/knot.svg'), 'utf8').replaceAll('#ffffff', paper));
 write('index.html', landing);
 const urls = [''];
 for (const lang of ['vi', 'en']) {
