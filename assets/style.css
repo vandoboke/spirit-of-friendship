@@ -137,7 +137,9 @@ a.lead { display: block; }
 .programs > li + li { margin-top: 26px; }
 .programs > .talks { display: block; }
 .talks ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
-.talks .play { margin-bottom: 14px; }
+.talks li { display: grid; grid-template-rows: subgrid; grid-row: span 3; row-gap: 0; align-content: start; }
+.talks h3 { margin-bottom: 10px; }
+.talks .play, .talks iframe { margin-bottom: 12px; }
 .programs .time { font-weight: 600; }
 .programs p { max-width: 42em; }
 .programs .tile { aspect-ratio: 3 / 2; }
