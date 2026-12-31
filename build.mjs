@@ -188,7 +188,7 @@ ${story(p.text.slice(0, cut))}</div>
 <div><figure>${lead}</figure>
 ${story(p.text.slice(cut))}</div></div>
 ${p.team ? `<p class="team"><b>${esc(p.team.title)}</b><br>${p.team.roles.map(([k, v]) => `<span>${esc(k)}:</span> ${esc(v)}`).join(' | ')}</p>` : ''}
-<section class="install"><h2>${L.install}</h2>${photos[p.slug].length > 12 ? carousel(p.slug, p.name) : gallery(p.slug, p.name)}</section>
+<section class="install"><h2>${L.install}</h2>${gallery(p.slug, p.name)}</section>
 ${p.programs ? `<section><h2>${L.programs}</h2><ol class="programs">${p.programs.map((v) => program(v)).join('')}</ol></section>` : ''}
 ${p.groups ? `<section><h2>${(p.groups.length === 1 && L.takingOne) || L.taking}</h2><ul class="faces">${p.groups.map((s) => `<li><a href="../groups/${s}.html"><img src="../../assets/images/${bySlug(s).images[0].file}-t.webp" data-big="${big(bySlug(s).images[0])}" width="320" height="320" alt="" loading="lazy"><span>${esc(bySlug(s)[lang].name)}</span></a></li>`).join('')}</ul></section>` : ''}
 ${p.essays ? `<section><h2>${L.essays}</h2><ul class="papers">${t.essays.filter((e) => e.file).map((e) => `<li><a href="../../assets/docs/${e.file}">${esc(e.title)}</a><span>${esc(e.author)}</span></li>`).join('')}</ul></section>` : ''}
