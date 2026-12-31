@@ -133,6 +133,9 @@ a.lead { display: block; }
 .programs { list-style: none; margin: 0; padding: 0; }
 .programs > li { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 28px; align-items: start; scroll-margin-top: 20px; }
 .programs > li + li { margin-top: 26px; }
+.programs > .talks { display: block; }
+.talks ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+.talks .play { margin-bottom: 14px; }
 .programs .time { font-weight: 600; }
 .programs p { max-width: 42em; }
 .programs .tile { aspect-ratio: 3 / 2; }
@@ -216,9 +219,9 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   /* The picture is as tall as the words and small photos beside it, cropped to fit */
   .programs > li { align-items: stretch; }
   .programs > li > div:first-child { min-height: 191px; }
-  .programs .play, .programs .tile { position: relative; height: 100%; aspect-ratio: auto; }
-  .programs .play img, .programs .tile img { position: absolute; inset: 0; }
-  .programs .time { margin-top: -5px; }
+  .programs > li > div > .play, .programs .tile { position: relative; height: 100%; aspect-ratio: auto; }
+  .programs > li > div > .play img, .programs .tile img { position: absolute; inset: 0; }
+  .programs > li > div > .time { margin-top: -5px; }
   .list main { padding: 34px var(--side) 70px; }
   .home main { justify-content: flex-end; padding: 20px var(--side) 70px; }
   .views { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; }
@@ -246,11 +249,11 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .hue { grid-column: 3; grid-row: 1 / 3; justify-content: center; }
 
   .group main { padding: 24px var(--side) 0; }
-  .group .text { font-size: 13px; line-height: 1.5; }
-  .group .text h1 { font-size: 24px; margin-bottom: 12px; }
+  .group .text { font-size: 14px; line-height: 1.5; }
+  .group .text h1 { font-size: 26px; margin-bottom: 12px; }
   .group .text blockquote { margin-top: 1.1em; }
   .group .text blockquote p + p { margin-top: .7em; }
-  .group figcaption { font-size: 12px; }
+  .group figcaption { font-size: 12.5px; }
   .group .siblings { padding-left: 0; padding-right: 0; }
   .panel { border: 2px solid var(--ink); }
   .close { position: absolute; right: 26px; top: 20px; z-index: 2; }
@@ -316,6 +319,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .faces { grid-template-columns: repeat(3, 1fr); }
   .shots { grid-template-columns: 1fr 1fr; }
   .programs > li { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .talks ol { grid-template-columns: minmax(0, 1fr); gap: 26px; }
   .programs .shots { grid-template-columns: repeat(3, 1fr); }
   .papers li { display: block; }
   .papers span { display: block; font-size: 14px; }
@@ -353,7 +357,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Tìm nhóm hoặc nghệ sĩ" placeholder="Tìm nhóm hoặc nghệ sĩ" autocomplete="off" data-root="../" data-empty="Không tìm thấy nhóm nào.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/groups/infinity.html?v=ed42e065" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/infinity.html?v=ed42e065" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/groups/infinity.html?v=08e8771f" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/infinity.html?v=08e8771f" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
@@ -362,7 +366,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <p class="side" aria-hidden="true">Vô cực</p>
 <div class="slide first"><figure><div class="frame"><img src="../../assets/images/08-1.webp" width="1600" height="1200" alt="Vô cực, ảnh 1"></div><figcaption>Khai mạc ‘Giờ cao điểm’ (‘Rush Hours’) (2006). Từ trái sang phải: bạn, Lê Việt Trung, Lê Thị Thanh Trúc, Nguyễn Đăng Lướng, Lê Thị Minh Nguyệt, Trần Dân, Trần Tuấn, Bạn, Phan Lê Chung, Lê Văn Sơn (ngồi), Ngô Thuỳ Duyên, Trương Thiện, Nguyễn Hoá<br>(Ảnh được cung cấp bởi Vô cực)</figcaption></figure>
 <div class="text" tabindex="0"><h1>Vô cực</h1>
-<div class="facts"><p>TP. Huế</p><p>Thành lập 2005</p><p>Ngưng hoạt động 2008</p></div>
+<div class="facts"><p>Thành phố Huế</p><p>Thành lập 2005</p><p>Ngưng hoạt động 2008</p></div>
 <div class="info"><p><b>Thành viên:</b> thời gian đầu gồm Trương Thiện, Phan Hải Bằng, Phan Lê Chung, Nguyễn Văn Hè, Võ Đắc Nhân, Lê Văn Sơn; sau đó thêm Lê Nam Trân, Nguyễn Đăng Lướng, Lê Như Hiếu, Tuyến, Lê Thị Thanh Trúc, Trần Thế Vĩnh, Lê Việt Trung, Lê Thị Minh Nguyệt, Nguyễn Thanh Mai, Nguyễn Hóa, Trần Tuấn, Ngô Thùy Duyên…</p></div>
 <blockquote><p>‘Tại một triển lãm ở PMStudio của anh Phan Hải Bằng, trong một cuộc thảo luận nhóm đã nổi lên vấn đề: các bạn sinh viên rất muốn làm nghệ thuật nhưng lại thiếu kiến thức về nghệ thuật, nhất là nghệ thuật đương đại. Có thể nói, đây chính là xuất phát điểm của Vô cực, của những buổi gặp gỡ - trao đổi về nghệ thuật giữa các bạn sinh viên, và sau này có thêm cả nghệ sỹ. Các buổi gặp gỡ này thường diễn ra vào sáng thứ Bảy hoặc Chủ nhật. Mọi người thường tới nhà uống nước, xem sách báo tạp chí và trao đổi. Các sự kiện và triển lãm được tổ chức dưới tên gọi của nhóm cũng diễn ra ‘thân mật' tương tự; đa số theo dạng thức các buổi thử nghiệm, trình diễn ngay tại nhà. Không ràng buộc, các thành viên trong nhóm thực hành độc lập (đôi khi còn chuyển đến các thành phố khác sinh sống và làm việc); khi có sự kiện hoặc triển lãm thì nhóm lại với nhau, hoặc với thành viên mới; đa dạng thành viên tham gia điều phối, chứ không chỉ có vài người chính điều hành, ví dụ ‘Cổng thơ’ (2006) do anh Phan Hải Bằng điều phối; ‘DELETE' (2008) do Lê Văn Sơn và Nguyễn Văn Hè điều phối - đây cũng là triển lãm cuối cùng của nhóm.’</p><footer>Trương Thiện</footer></blockquote></div></div>
 <div class="slide photo"><figure><div class="frame"><img src="../../assets/images/08-2.webp" width="1600" height="1068" alt="Vô cực, ảnh 2" loading="lazy"></div><figcaption>Lê Văn Sơn trình diễn tại ‘Sneaky Week’ (2007)<br>(Ảnh được cung cấp bởi Vô cực)</figcaption></figure></div>
@@ -371,7 +375,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 </article>
 <nav class="siblings" aria-label="Nhóm nghệ sĩ"><a href="mogas-station.html"><span>Nhóm trước</span>Mogas Station</a><a href="wonderful-district.html"><span>Nhóm sau</span>Wonderful District</a></nav>
 </main>
-<script src="../../assets/search-vi.js?v=ed42e065" defer></script>
-<script src="../../assets/app.js?v=ed42e065" defer></script>
+<script src="../../assets/search-vi.js?v=08e8771f" defer></script>
+<script src="../../assets/app.js?v=08e8771f" defer></script>
 </body>
 </html>

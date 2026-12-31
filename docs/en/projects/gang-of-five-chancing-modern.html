@@ -133,6 +133,9 @@ a.lead { display: block; }
 .programs { list-style: none; margin: 0; padding: 0; }
 .programs > li { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 28px; align-items: start; scroll-margin-top: 20px; }
 .programs > li + li { margin-top: 26px; }
+.programs > .talks { display: block; }
+.talks ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+.talks .play { margin-bottom: 14px; }
 .programs .time { font-weight: 600; }
 .programs p { max-width: 42em; }
 .programs .tile { aspect-ratio: 3 / 2; }
@@ -216,9 +219,9 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   /* The picture is as tall as the words and small photos beside it, cropped to fit */
   .programs > li { align-items: stretch; }
   .programs > li > div:first-child { min-height: 191px; }
-  .programs .play, .programs .tile { position: relative; height: 100%; aspect-ratio: auto; }
-  .programs .play img, .programs .tile img { position: absolute; inset: 0; }
-  .programs .time { margin-top: -5px; }
+  .programs > li > div > .play, .programs .tile { position: relative; height: 100%; aspect-ratio: auto; }
+  .programs > li > div > .play img, .programs .tile img { position: absolute; inset: 0; }
+  .programs > li > div > .time { margin-top: -5px; }
   .list main { padding: 34px var(--side) 70px; }
   .home main { justify-content: flex-end; padding: 20px var(--side) 70px; }
   .views { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; }
@@ -246,11 +249,11 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .hue { grid-column: 3; grid-row: 1 / 3; justify-content: center; }
 
   .group main { padding: 24px var(--side) 0; }
-  .group .text { font-size: 13px; line-height: 1.5; }
-  .group .text h1 { font-size: 24px; margin-bottom: 12px; }
+  .group .text { font-size: 14px; line-height: 1.5; }
+  .group .text h1 { font-size: 26px; margin-bottom: 12px; }
   .group .text blockquote { margin-top: 1.1em; }
   .group .text blockquote p + p { margin-top: .7em; }
-  .group figcaption { font-size: 12px; }
+  .group figcaption { font-size: 12.5px; }
   .group .siblings { padding-left: 0; padding-right: 0; }
   .panel { border: 2px solid var(--ink); }
   .close { position: absolute; right: 26px; top: 20px; z-index: 2; }
@@ -316,6 +319,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .faces { grid-template-columns: repeat(3, 1fr); }
   .shots { grid-template-columns: 1fr 1fr; }
   .programs > li { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .talks ol { grid-template-columns: minmax(0, 1fr); gap: 26px; }
   .programs .shots { grid-template-columns: repeat(3, 1fr); }
   .papers li { display: block; }
   .papers span { display: block; font-size: 14px; }
@@ -353,12 +357,12 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Search groups or artists" placeholder="Search groups or artists" autocomplete="off" data-root="../" data-empty="No groups found.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/projects/gang-of-five-chancing-modern.html?v=ed42e065" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/projects/gang-of-five-chancing-modern.html?v=ed42e065" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/projects/gang-of-five-chancing-modern.html?v=08e8771f" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/projects/gang-of-five-chancing-modern.html?v=08e8771f" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
 <article class="work">
-<a class="close" href="../projects.html?v=ed42e065" aria-label="Close, back to projects" title="Close, back to projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
+<a class="close" href="../projects.html?v=08e8771f" aria-label="Close, back to projects" title="Close, back to projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
 <header><p class="year">2018</p><h1>Gang of Five Chancing Modern</h1></header>
 <div class="sheet"><div><dl><dt>Date</dt><dd>20 July – 9 September 2018</dd><dt>Venue</dt><dd>The Factory, Ho Chi Minh City</dd><dt>Curator</dt><dd>Lê Thuận Uyên</dd><dt>Artists</dt><dd>Hồng Việt Dũng, Hà Trí Hiếu, Đặng Xuân Hoà, Trần Lương, Phạm Quang Vinh</dd><dt>Organised by</dt><dd>The Factory (Ho Chi Minh City) and Art Vietnam (Hanoi)</dd></dl>
 <div class="story"><p>The exhibition surveyed more than three decades of work by the five painters of Gang of Five, a group formed in Hanoi in the second half of the 1980s. In the years after Đổi Mới they moved away from Socialist Realism towards abstraction and expressionism, with a personal view of people and everyday life.</p><p>Nearly forty paintings were shown with historical material: reviews and interviews, photographs, guest books, two short documentaries, and a timeline of how the group formed, developed and came back together.</p><p>A first version took place in Hanoi in October 2017, when the five friends worked together again after some twenty years. The Ho Chi Minh City version presented paintings from the 1990s to the 2000s, and was the second project in the Spirit of Friendship programme.</p></div></div>
@@ -372,7 +376,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <dialog class="viewer" aria-label="Photo"><img alt=""><button type="button" class="shut" aria-label="Close photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></button><div class="arrows"><button type="button" class="prev" aria-label="Previous photo"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="Next photo"></button></div></dialog>
 <nav class="siblings" aria-label="Projects"><a href="spirit-of-friendship.html"><span>Previous project</span>Spirit of Friendship</a><a href="trans-southeast-asia-triennial.html"><span>Next project</span>Spirit of Friendship at the First Trans-Southeast Asia Triennial</a></nav>
 </main>
-<script src="../../assets/search-en.js?v=ed42e065" defer></script>
-<script src="../../assets/app.js?v=ed42e065" defer></script>
+<script src="../../assets/search-en.js?v=08e8771f" defer></script>
+<script src="../../assets/app.js?v=08e8771f" defer></script>
 </body>
 </html>

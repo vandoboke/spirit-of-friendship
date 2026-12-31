@@ -154,11 +154,11 @@ function projectPage(p, i, lang) {
   };
   const gallery = (key, name) => `<ul class="shots">${photos[key].map((_, n) => { const s = shot(key, n, `${name}, ${L.photo.toLowerCase()} ${n + 1}`); return `<li><a href="${s.full}">${s.small}</a></li>`; }).join('')}</ul>`;
   const player = (url, title, still = frame(url)) => `<a class="play" href="${url}" data-video="${videoId(url)}" aria-label="${esc(`${L.play}: ${title}`)}">${still}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></a>`;
-  // Every program, and every talk within one, is the same row: picture or video on the left, words on the right
+  // Every program is a row: picture or video on the left, words on the right. The talks within one sit two by two below it
   const program = (v) => {
     const media = v.url ? player(v.url, v.name, v.still ? shot(p.slug, v.still - 1, '').small : undefined) : `<span class="tile">${shot(v.photos, 0, v.name).small}</span>`;
     const row = `<li${v.id ? ` id="${v.id}"` : ''}><div>${media}</div><div><p class="time">${esc(v.when)}</p><h3>${esc(v.name)}</h3>${v.people ? `<p>${esc(v.people)}</p>` : ''}${v.text ? `<p>${esc(v.text)}</p>` : ''}${v.photos ? gallery(v.photos, v.name) : ''}</div></li>`;
-    return row + (v.talks || []).map(program).join('');
+    return row + (v.talks ? `<li class="talks"><ol>${v.talks.map(program).join('')}</ol></li>` : '');
   };
   const poster = p.poster && `../../assets/images/projects/${p.poster.file}`;
   const lead = poster

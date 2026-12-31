@@ -133,6 +133,9 @@ a.lead { display: block; }
 .programs { list-style: none; margin: 0; padding: 0; }
 .programs > li { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 28px; align-items: start; scroll-margin-top: 20px; }
 .programs > li + li { margin-top: 26px; }
+.programs > .talks { display: block; }
+.talks ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+.talks .play { margin-bottom: 14px; }
 .programs .time { font-weight: 600; }
 .programs p { max-width: 42em; }
 .programs .tile { aspect-ratio: 3 / 2; }
@@ -216,9 +219,9 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   /* The picture is as tall as the words and small photos beside it, cropped to fit */
   .programs > li { align-items: stretch; }
   .programs > li > div:first-child { min-height: 191px; }
-  .programs .play, .programs .tile { position: relative; height: 100%; aspect-ratio: auto; }
-  .programs .play img, .programs .tile img { position: absolute; inset: 0; }
-  .programs .time { margin-top: -5px; }
+  .programs > li > div > .play, .programs .tile { position: relative; height: 100%; aspect-ratio: auto; }
+  .programs > li > div > .play img, .programs .tile img { position: absolute; inset: 0; }
+  .programs > li > div > .time { margin-top: -5px; }
   .list main { padding: 34px var(--side) 70px; }
   .home main { justify-content: flex-end; padding: 20px var(--side) 70px; }
   .views { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; }
@@ -246,11 +249,11 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .hue { grid-column: 3; grid-row: 1 / 3; justify-content: center; }
 
   .group main { padding: 24px var(--side) 0; }
-  .group .text { font-size: 13px; line-height: 1.5; }
-  .group .text h1 { font-size: 24px; margin-bottom: 12px; }
+  .group .text { font-size: 14px; line-height: 1.5; }
+  .group .text h1 { font-size: 26px; margin-bottom: 12px; }
   .group .text blockquote { margin-top: 1.1em; }
   .group .text blockquote p + p { margin-top: .7em; }
-  .group figcaption { font-size: 12px; }
+  .group figcaption { font-size: 12.5px; }
   .group .siblings { padding-left: 0; padding-right: 0; }
   .panel { border: 2px solid var(--ink); }
   .close { position: absolute; right: 26px; top: 20px; z-index: 2; }
@@ -316,6 +319,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .faces { grid-template-columns: repeat(3, 1fr); }
   .shots { grid-template-columns: 1fr 1fr; }
   .programs > li { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .talks ol { grid-template-columns: minmax(0, 1fr); gap: 26px; }
   .programs .shots { grid-template-columns: repeat(3, 1fr); }
   .papers li { display: block; }
   .papers span { display: block; font-size: 14px; }
@@ -353,7 +357,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Tìm nhóm hoặc nghệ sĩ" placeholder="Tìm nhóm hoặc nghệ sĩ" autocomplete="off" data-root="../" data-empty="Không tìm thấy nhóm nào.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/groups/group-of-10.html?v=ed42e065" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/group-of-10.html?v=ed42e065" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/groups/group-of-10.html?v=08e8771f" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/group-of-10.html?v=08e8771f" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
@@ -362,7 +366,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <p class="side" aria-hidden="true">Nhóm 10 Người</p>
 <div class="slide first"><figure><div class="frame"><img src="../../assets/images/02-1.webp" width="1600" height="1165" alt="Nhóm 10 Người, ảnh 1"></div><figcaption>Triển lãm tại số 92 Lê Thánh Tôn, năm 1998. Lúc này, nhóm 10 người đã hoạt động như 10 nhóm 1 người, thành phần cũng thay đổi. Nghệ sĩ Nguyễn Trung không tham gia triển lãm. Các nghệ sĩ từ trái qua: Đào Minh Tri, Ca Lê Thắng, Nguyễn Tấn Cương, Hứa Thanh Bình, Trần Văn Thảo, Nguyễn Quân, Đỗ Hoàng Tường và Lã Quý Tùng.<br>Toàn bộ ảnh do nghệ sĩ Nguyễn Tấn Cương cung cấp.</figcaption></figure>
 <div class="text" tabindex="0"><h1>Nhóm 10 Người</h1>
-<div class="facts"><p>TP. Hồ Chí Minh</p><p>Thành lập 1989</p><p>Ngưng hoạt động 1996</p></div>
+<div class="facts"><p>Thành phố Hồ Chí Minh</p><p>Thành lập 1989</p><p>Ngưng hoạt động 1996</p></div>
 <div class="info"><p><b>Thành viên:</b> Nguyễn Trung, Ca Lê Thắng, Đào Minh Tri (gia nhập nhóm sau khi Ngô Đồng rút khỏi vào năm 1993) Nguyễn Tấn Cương, Nguyễn Thanh Bình, Hứa Thanh Bình, Nguyễn Trung Tín, Đỗ Hoàng Tường, Trần Văn Thảo, Vũ Hà Nam.</p></div>
 <blockquote><p>‘Năm 1989, Báo Văn Nghệ TP. Hồ Chí Minh, do lòng ưu ái họa sĩ, đã dành tầng trệt cải tạo thành một phòng trưng bày tranh… Sự quen biết (tình bạn) đã mang các thành viên lại gần nhau, lòng nhiệt thành với nghệ thuật (bao gồm ham muốn tìm hiểu và sáng tạo cái mới, nằm ngoài khuôn khổ chương trình giáo dục của Đại học Mỹ thuật lúc bấy giờ), cộng với sự tôn trọng năng lực của nhau, thúc đẩy hình thành một nhóm nhằm kích thích nhau sáng tạo ra tác phẩm mới để có thể trưng bày hàng năm. Năm 1993, triển lãm ‘Tác Phẩm Mới’ tại Nhà triển lãm 29 Hàng Bài, Hà Nội là một sự đổ bộ khá quy mô của Nghệ sĩ Sài Gòn ra Hà Nội, đề nghị một cái nhìn khá khác biệt về thực hành nghệ thuật ở thời điểm đó. Từ đó, nhiều mối quan hệ bạn bè đồng nghiệp Nam-Bắc được thành hình (ví dụ như sự giao hữu với nhóm ‘Gang Of Five’, Hà Nội). Theo ý chủ quan của tôi, ‘Nhóm 10 Người’ hoạt động xoay quanh sự thông tuệ đáng thu hút của Nguyễn Trung cộng với uy tín “ngoại giao” thuận lợi của Ca Lê Thắng (lúc đó là Phó Tổng Thư Ký Hội Mỹ Thuật). Khi bắt đầu có những biến động về mặt nhân sự ở Hội Mỹ Thuật TP. Hồ Chí Minh, tạp chí Mỹ Thuật do Ca lê Thắng và Nguyễn Trung điều hành bị ngưng phát hành, cộng với việc những thành viên trong nhóm bắt đầu có hướng phát triển riêng, sự hứng thú với nhóm cũng nhạt dần và tắt. ‘Nhóm 10 Người’ phát triển trở thành ‘10 nhóm 1 Người’ vào khoảng năm 1996.’</p><footer>Đỗ Hoàng Tường</footer></blockquote></div></div>
 <div class="slide photo"><figure><div class="frame"><img src="../../assets/images/02-2.webp" width="1469" height="1030" alt="Nhóm 10 Người, ảnh 2" loading="lazy"></div><figcaption>Từ trái qua: nghệ sĩ Trần Hữu Tri (1954 - 2003) và nghệ sĩ Nguyễn Thanh Bình tại phòng tranh của báo Văn Nghệ, số 462 đường Xô Viết Nghệ Tĩnh, năm 1990. Lúc này, triển lãm ‘Tác Phẩm Mới’ vẫn có đến 14 nghệ sĩ.<br>Toàn bộ ảnh do nghệ sĩ Nguyễn Tấn Cương cung cấp.</figcaption></figure></div>
@@ -371,7 +375,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 </article>
 <nav class="siblings" aria-label="Nhóm nghệ sĩ"><a href="gang-of-five.html"><span>Nhóm trước</span>Gang of Five</a><a href="salon-natasha.html"><span>Nhóm sau</span>Salon Natasha</a></nav>
 </main>
-<script src="../../assets/search-vi.js?v=ed42e065" defer></script>
-<script src="../../assets/app.js?v=ed42e065" defer></script>
+<script src="../../assets/search-vi.js?v=08e8771f" defer></script>
+<script src="../../assets/app.js?v=08e8771f" defer></script>
 </body>
 </html>

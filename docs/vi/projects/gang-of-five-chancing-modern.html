@@ -133,6 +133,9 @@ a.lead { display: block; }
 .programs { list-style: none; margin: 0; padding: 0; }
 .programs > li { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 28px; align-items: start; scroll-margin-top: 20px; }
 .programs > li + li { margin-top: 26px; }
+.programs > .talks { display: block; }
+.talks ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+.talks .play { margin-bottom: 14px; }
 .programs .time { font-weight: 600; }
 .programs p { max-width: 42em; }
 .programs .tile { aspect-ratio: 3 / 2; }
@@ -216,9 +219,9 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   /* The picture is as tall as the words and small photos beside it, cropped to fit */
   .programs > li { align-items: stretch; }
   .programs > li > div:first-child { min-height: 191px; }
-  .programs .play, .programs .tile { position: relative; height: 100%; aspect-ratio: auto; }
-  .programs .play img, .programs .tile img { position: absolute; inset: 0; }
-  .programs .time { margin-top: -5px; }
+  .programs > li > div > .play, .programs .tile { position: relative; height: 100%; aspect-ratio: auto; }
+  .programs > li > div > .play img, .programs .tile img { position: absolute; inset: 0; }
+  .programs > li > div > .time { margin-top: -5px; }
   .list main { padding: 34px var(--side) 70px; }
   .home main { justify-content: flex-end; padding: 20px var(--side) 70px; }
   .views { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; }
@@ -246,11 +249,11 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .hue { grid-column: 3; grid-row: 1 / 3; justify-content: center; }
 
   .group main { padding: 24px var(--side) 0; }
-  .group .text { font-size: 13px; line-height: 1.5; }
-  .group .text h1 { font-size: 24px; margin-bottom: 12px; }
+  .group .text { font-size: 14px; line-height: 1.5; }
+  .group .text h1 { font-size: 26px; margin-bottom: 12px; }
   .group .text blockquote { margin-top: 1.1em; }
   .group .text blockquote p + p { margin-top: .7em; }
-  .group figcaption { font-size: 12px; }
+  .group figcaption { font-size: 12.5px; }
   .group .siblings { padding-left: 0; padding-right: 0; }
   .panel { border: 2px solid var(--ink); }
   .close { position: absolute; right: 26px; top: 20px; z-index: 2; }
@@ -316,6 +319,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .faces { grid-template-columns: repeat(3, 1fr); }
   .shots { grid-template-columns: 1fr 1fr; }
   .programs > li { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .talks ol { grid-template-columns: minmax(0, 1fr); gap: 26px; }
   .programs .shots { grid-template-columns: repeat(3, 1fr); }
   .papers li { display: block; }
   .papers span { display: block; font-size: 14px; }
@@ -353,15 +357,15 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Tìm nhóm hoặc nghệ sĩ" placeholder="Tìm nhóm hoặc nghệ sĩ" autocomplete="off" data-root="../" data-empty="Không tìm thấy nhóm nào.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/projects/gang-of-five-chancing-modern.html?v=ed42e065" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/projects/gang-of-five-chancing-modern.html?v=ed42e065" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/projects/gang-of-five-chancing-modern.html?v=08e8771f" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/projects/gang-of-five-chancing-modern.html?v=08e8771f" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
 <article class="work">
-<a class="close" href="../projects.html?v=ed42e065" aria-label="Đóng, về danh sách dự án" title="Đóng, về danh sách dự án"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
+<a class="close" href="../projects.html?v=08e8771f" aria-label="Đóng, về danh sách dự án" title="Đóng, về danh sách dự án"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
 <header><p class="year">2018</p><h1>Gang of Five Lạc bước tân kỳ</h1></header>
-<div class="sheet"><div><dl><dt>Thời gian</dt><dd>20/07 – 09/09/2018</dd><dt>Địa điểm</dt><dd>The Factory, TP. Hồ Chí Minh</dd><dt>Giám tuyển</dt><dd>Lê Thuận Uyên</dd><dt>Nghệ sĩ</dt><dd>Hồng Việt Dũng, Hà Trí Hiếu, Đặng Xuân Hoà, Trần Lương, Phạm Quang Vinh</dd><dt>Tổ chức</dt><dd>The Factory (TP. Hồ Chí Minh) và Art Vietnam (Hà Nội)</dd></dl>
-<div class="story"><p>Triển lãm khảo sát hơn ba thập kỷ sáng tác của năm hoạ sĩ Gang of Five, nhóm hình thành ở Hà Nội vào nửa sau thập niên 1980. Trong bối cảnh sau Đổi Mới, họ rời khỏi khuôn mẫu Hiện thực Xã hội chủ nghĩa để đi về phía trừu tượng và biểu hiện, với cái nhìn cá nhân về con người và đời thường.</p><p>Gần bốn mươi bức tranh được trưng bày cùng tư liệu lịch sử: bài phê bình và phỏng vấn, ảnh, sổ cảm tưởng, hai phim tư liệu ngắn và một dòng thời gian về sự ra đời, phát triển và ngày gặp lại của nhóm.</p><p>Phiên bản đầu tiên diễn ra ở Hà Nội tháng 10/2017, khi năm người bạn làm việc cùng nhau trở lại sau khoảng hai mươi năm. Phiên bản ở TP. Hồ Chí Minh giới thiệu tranh từ những năm 1990 đến 2000, và là dự án thứ hai của chương trình Tinh thần bằng hữu.</p></div></div>
+<div class="sheet"><div><dl><dt>Thời gian</dt><dd>20/07 – 09/09/2018</dd><dt>Địa điểm</dt><dd>The Factory, Thành phố Hồ Chí Minh</dd><dt>Giám tuyển</dt><dd>Lê Thuận Uyên</dd><dt>Nghệ sĩ</dt><dd>Hồng Việt Dũng, Hà Trí Hiếu, Đặng Xuân Hoà, Trần Lương, Phạm Quang Vinh</dd><dt>Tổ chức</dt><dd>The Factory (Thành phố Hồ Chí Minh) và Art Vietnam (Hà Nội)</dd></dl>
+<div class="story"><p>Triển lãm khảo sát hơn ba thập kỷ sáng tác của năm hoạ sĩ Gang of Five, nhóm hình thành ở Hà Nội vào nửa sau thập niên 1980. Trong bối cảnh sau Đổi Mới, họ rời khỏi khuôn mẫu Hiện thực Xã hội chủ nghĩa để đi về phía trừu tượng và biểu hiện, với cái nhìn cá nhân về con người và đời thường.</p><p>Gần bốn mươi bức tranh được trưng bày cùng tư liệu lịch sử: bài phê bình và phỏng vấn, ảnh, sổ cảm tưởng, hai phim tư liệu ngắn và một dòng thời gian về sự ra đời, phát triển và ngày gặp lại của nhóm.</p><p>Phiên bản đầu tiên diễn ra ở Hà Nội tháng 10/2017, khi năm người bạn làm việc cùng nhau trở lại sau khoảng hai mươi năm. Phiên bản ở Thành phố Hồ Chí Minh giới thiệu tranh từ những năm 1990 đến 2000, và là dự án thứ hai của chương trình Tinh thần bằng hữu.</p></div></div>
 <figure><a class="lead" href="../../assets/images/projects/gang-of-five-chancing-modern-01.webp"><img src="../../assets/images/projects/gang-of-five-chancing-modern-01.webp" width="1000" height="667" alt="Gang of Five Lạc bước tân kỳ, ảnh 1"></a></figure></div>
 <section><h2>Ảnh trưng bày</h2><ul class="shots"><li><a href="../../assets/images/projects/gang-of-five-chancing-modern-01.webp"><img src="../../assets/images/projects/gang-of-five-chancing-modern-01-t.webp" width="600" height="400" alt="Gang of Five Lạc bước tân kỳ, ảnh 1" loading="lazy"></a></li><li><a href="../../assets/images/projects/gang-of-five-chancing-modern-02.webp"><img src="../../assets/images/projects/gang-of-five-chancing-modern-02-t.webp" width="600" height="400" alt="Gang of Five Lạc bước tân kỳ, ảnh 2" loading="lazy"></a></li><li><a href="../../assets/images/projects/gang-of-five-chancing-modern-03.webp"><img src="../../assets/images/projects/gang-of-five-chancing-modern-03-t.webp" width="600" height="400" alt="Gang of Five Lạc bước tân kỳ, ảnh 3" loading="lazy"></a></li><li><a href="../../assets/images/projects/gang-of-five-chancing-modern-04.webp"><img src="../../assets/images/projects/gang-of-five-chancing-modern-04-t.webp" width="600" height="400" alt="Gang of Five Lạc bước tân kỳ, ảnh 4" loading="lazy"></a></li><li><a href="../../assets/images/projects/gang-of-five-chancing-modern-05.webp"><img src="../../assets/images/projects/gang-of-five-chancing-modern-05-t.webp" width="600" height="400" alt="Gang of Five Lạc bước tân kỳ, ảnh 5" loading="lazy"></a></li><li><a href="../../assets/images/projects/gang-of-five-chancing-modern-06.webp"><img src="../../assets/images/projects/gang-of-five-chancing-modern-06-t.webp" width="600" height="400" alt="Gang of Five Lạc bước tân kỳ, ảnh 6" loading="lazy"></a></li><li><a href="../../assets/images/projects/gang-of-five-chancing-modern-07.webp"><img src="../../assets/images/projects/gang-of-five-chancing-modern-07-t.webp" width="600" height="400" alt="Gang of Five Lạc bước tân kỳ, ảnh 7" loading="lazy"></a></li><li><a href="../../assets/images/projects/gang-of-five-chancing-modern-08.webp"><img src="../../assets/images/projects/gang-of-five-chancing-modern-08-t.webp" width="600" height="400" alt="Gang of Five Lạc bước tân kỳ, ảnh 8" loading="lazy"></a></li><li><a href="../../assets/images/projects/gang-of-five-chancing-modern-09.webp"><img src="../../assets/images/projects/gang-of-five-chancing-modern-09-t.webp" width="600" height="400" alt="Gang of Five Lạc bước tân kỳ, ảnh 9" loading="lazy"></a></li><li><a href="../../assets/images/projects/gang-of-five-chancing-modern-10.webp"><img src="../../assets/images/projects/gang-of-five-chancing-modern-10-t.webp" width="600" height="400" alt="Gang of Five Lạc bước tân kỳ, ảnh 10" loading="lazy"></a></li><li><a href="../../assets/images/projects/gang-of-five-chancing-modern-11.webp"><img src="../../assets/images/projects/gang-of-five-chancing-modern-11-t.webp" width="600" height="400" alt="Gang of Five Lạc bước tân kỳ, ảnh 11" loading="lazy"></a></li><li><a href="../../assets/images/projects/gang-of-five-chancing-modern-12.webp"><img src="../../assets/images/projects/gang-of-five-chancing-modern-12-t.webp" width="600" height="400" alt="Gang of Five Lạc bước tân kỳ, ảnh 12" loading="lazy"></a></li></ul></section>
 <section><h2>Public programs</h2><ol class="programs"><li><div><a class="play" href="https://www.youtube.com/watch?v=Tq_3lmHv33Q" data-video="Tq_3lmHv33Q" aria-label="Phát video: Hà Nội: Đời sống nghệ thuật những năm 90"><img src="https://i.ytimg.com/vi/Tq_3lmHv33Q/mqdefault.jpg" srcset="https://i.ytimg.com/vi/Tq_3lmHv33Q/mqdefault.jpg 320w, https://i.ytimg.com/vi/Tq_3lmHv33Q/maxresdefault.jpg 1280w" sizes="(min-width: 900px) 340px, 90vw" width="320" height="180" alt="" referrerpolicy="no-referrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></a></div><div><p class="time">21/07/2018, 16:00 – 18:00</p><h3>Hà Nội: Đời sống nghệ thuật những năm 90</h3><p>Diễn giả: Gang of Five. Điều phối: Lê Thuận Uyên</p><p>Năm hoạ sĩ kể về cách họ sống và làm việc ở Hà Nội cuối những năm 1980, đầu những năm 1990, và về tình bạn trong nghề. Catalogue của phiên bản triển lãm đầu tiên tại Hà Nội được ra mắt sau buổi trò chuyện.</p><ul class="shots"><li><a href="../../assets/images/projects/artist-talk-01.webp"><img src="../../assets/images/projects/artist-talk-01-t.webp" width="600" height="400" alt="Hà Nội: Đời sống nghệ thuật những năm 90, ảnh 1" loading="lazy"></a></li><li><a href="../../assets/images/projects/artist-talk-02.webp"><img src="../../assets/images/projects/artist-talk-02-t.webp" width="600" height="400" alt="Hà Nội: Đời sống nghệ thuật những năm 90, ảnh 2" loading="lazy"></a></li><li><a href="../../assets/images/projects/artist-talk-03.webp"><img src="../../assets/images/projects/artist-talk-03-t.webp" width="600" height="400" alt="Hà Nội: Đời sống nghệ thuật những năm 90, ảnh 3" loading="lazy"></a></li></ul></div></li><li><div><span class="tile"><img src="../../assets/images/projects/curator-tour-01-t.webp" width="600" height="400" alt="Tham quan triển lãm cùng giám tuyển" loading="lazy"></span></div><div><p class="time">18/08/2018, 16:00 – 18:00</p><h3>Tham quan triển lãm cùng giám tuyển</h3><p>Hướng dẫn: Lê Thuận Uyên</p><p>Giám tuyển đưa người xem qua tác phẩm và quá trình sáng tác của từng thành viên Gang of Five, và những điều đã giữ nhóm bền bỉ suốt ba thập kỷ.</p><ul class="shots"><li><a href="../../assets/images/projects/curator-tour-01.webp"><img src="../../assets/images/projects/curator-tour-01-t.webp" width="600" height="400" alt="Tham quan triển lãm cùng giám tuyển, ảnh 1" loading="lazy"></a></li><li><a href="../../assets/images/projects/curator-tour-02.webp"><img src="../../assets/images/projects/curator-tour-02-t.webp" width="600" height="400" alt="Tham quan triển lãm cùng giám tuyển, ảnh 2" loading="lazy"></a></li><li><a href="../../assets/images/projects/curator-tour-03.webp"><img src="../../assets/images/projects/curator-tour-03-t.webp" width="600" height="400" alt="Tham quan triển lãm cùng giám tuyển, ảnh 3" loading="lazy"></a></li></ul></div></li></ol></section>
@@ -372,7 +376,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <dialog class="viewer" aria-label="Ảnh"><img alt=""><button type="button" class="shut" aria-label="Đóng ảnh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></button><div class="arrows"><button type="button" class="prev" aria-label="Ảnh trước"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="Ảnh sau"></button></div></dialog>
 <nav class="siblings" aria-label="Dự án"><a href="spirit-of-friendship.html"><span>Dự án trước</span>Tinh thần bằng hữu</a><a href="trans-southeast-asia-triennial.html"><span>Dự án sau</span>Tinh thần bằng hữu tại Triển lãm tam niên Xuyên-Đông Nam Á lần thứ nhất</a></nav>
 </main>
-<script src="../../assets/search-vi.js?v=ed42e065" defer></script>
-<script src="../../assets/app.js?v=ed42e065" defer></script>
+<script src="../../assets/search-vi.js?v=08e8771f" defer></script>
+<script src="../../assets/app.js?v=08e8771f" defer></script>
 </body>
 </html>
