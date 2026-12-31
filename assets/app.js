@@ -82,6 +82,7 @@
       if (e.metaKey || e.ctrlKey || e.shiftKey) return;
       e.preventDefault();
       set = [...(a.closest('.shots') || document.querySelector('.work > section > .shots')).querySelectorAll('a')];
+      if (a.matches('.poster')) set.unshift(a);
       go(Math.max(0, set.findIndex((x) => x.href === a.href)));
       viewer.showModal();
     }));

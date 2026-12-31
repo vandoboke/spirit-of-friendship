@@ -160,12 +160,16 @@ function projectPage(p, i, lang) {
     const row = `<li${v.id ? ` id="${v.id}"` : ''}><div>${media}</div><div><p class="time">${esc(v.when)}</p><h3>${esc(v.name)}</h3>${v.people ? `<p>${esc(v.people)}</p>` : ''}${v.text ? `<p>${esc(v.text)}</p>` : ''}${v.photos ? gallery(v.photos, v.name) : ''}</div></li>`;
     return row + (v.talks || []).map(program).join('');
   };
+  const poster = p.poster && `../../assets/images/projects/${p.poster.file}`;
+  const lead = poster
+    ? `<a class="lead poster" href="${poster}"><img src="${poster}" width="${p.poster.width}" height="${p.poster.height}" alt="Poster: ${esc(p.name)}"></a>`
+    : `<a class="lead" href="${shot(p.slug, 0, '').full}">${shot(p.slug, 0, `${p.name}, ${L.photo.toLowerCase()} 1`).big}</a>`;
   const body = `<article class="work">
 <a class="close" href="../projects.html?v=${version}" aria-label="${L.closeProject}" title="${L.closeProject}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
 <header><p class="year">${p.year}</p><h1>${esc(p.name)}</h1></header>
 <div class="sheet"><div><dl>${row(L.date, p.dates + (p.hours ? `, ${p.hours}` : ''))}${row(L.place, p.place)}${row(p.curators?.includes(',') ? L.curators : L.curator, p.curators)}${row(L.artists, p.artists)}${row(L.organisers, p.organisers)}</dl>
 <div class="story">${p.text.map((s) => `<p>${esc(s)}</p>`).join('')}</div></div>
-<figure><a class="lead" href="${shot(p.slug, 0, '').full}">${shot(p.slug, 0, `${p.name}, ${L.photo.toLowerCase()} 1`).big}</a></figure></div>
+<figure>${lead}</figure></div>
 <section><h2>${L.install}</h2>${gallery(p.slug, p.name)}</section>
 ${p.programs ? `<section><h2>${L.programs}</h2><ol class="programs">${p.programs.map(program).join('')}</ol></section>` : ''}
 ${p.groups ? `<section><h2>${L.taking}</h2><ul class="faces">${p.groups.map((s) => `<li><a href="../groups/${s}.html"><img src="../../assets/images/${bySlug(s).images[0].file}-t.webp" width="320" height="320" alt="" loading="lazy"><span>${esc(bySlug(s)[lang].name)}</span></a></li>`).join('')}</ul></section>` : ''}

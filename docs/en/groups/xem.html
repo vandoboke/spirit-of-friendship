@@ -125,6 +125,7 @@ img, svg { display: block; }
 .play svg { position: absolute; left: 0; bottom: 0; width: 48px; height: 48px; padding: 11px; background: var(--red); fill: #fff; }
 .play:hover svg { background: var(--dot); }
 a.lead { display: block; }
+.poster { border: 1px solid #ccc; }
 .shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
 .shots a { display: block; background: var(--cream); }
 .shots img { display: block; width: 100%; height: auto; }
@@ -245,6 +246,11 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .hue { grid-column: 3; grid-row: 1 / 3; justify-content: center; }
 
   .group main { padding: 24px var(--side) 0; }
+  .group .text { font-size: 13px; line-height: 1.5; }
+  .group .text h1 { font-size: 24px; margin-bottom: 12px; }
+  .group .text blockquote { margin-top: 1.1em; }
+  .group .text blockquote p + p { margin-top: .7em; }
+  .group figcaption { font-size: 12px; }
   .group .siblings { padding-left: 0; padding-right: 0; }
   .panel { border: 2px solid var(--ink); }
   .close { position: absolute; right: 26px; top: 20px; z-index: 2; }
@@ -252,7 +258,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .js .slide { display: none; height: 100%; }
   .js .slide.on { display: grid; }
   .slide { padding: 24px 104px 24px 34px; }
-  .first { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 44px; }
+  .first { grid-template-columns: minmax(0, 4fr) minmax(0, 5fr); gap: 40px; }
   .js .slide figure { min-height: 0; height: 100%; display: flex; flex-direction: column; }
   .js .slide .frame { min-height: 0; flex: 0 1 auto; }
   .js .slide .frame img { height: 100%; object-fit: contain; object-position: left top; }
@@ -347,7 +353,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Search groups or artists" placeholder="Search groups or artists" autocomplete="off" data-root="../" data-empty="No groups found.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/groups/xem.html?v=d6efd9dd" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/xem.html?v=d6efd9dd" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/groups/xem.html?v=ed42e065" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/xem.html?v=ed42e065" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
@@ -364,7 +370,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 </article>
 <nav class="siblings" aria-label="Artist groups"><a href="then-group.html"><span>Previous group</span>Then Group</a><a href="sao-la.html"><span>Next group</span>Sao La</a></nav>
 </main>
-<script src="../../assets/search-en.js?v=d6efd9dd" defer></script>
-<script src="../../assets/app.js?v=d6efd9dd" defer></script>
+<script src="../../assets/search-en.js?v=ed42e065" defer></script>
+<script src="../../assets/app.js?v=ed42e065" defer></script>
 </body>
 </html>
