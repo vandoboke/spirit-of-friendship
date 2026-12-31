@@ -60,7 +60,8 @@
       "source": "Nguồn: Trung tâm nghệ thuật đương đại The Factory",
       "prevPhoto": "Ảnh trước",
       "nextPhoto": "Ảnh sau",
-      "closePhoto": "Đóng ảnh"
+      "closePhoto": "Đóng ảnh",
+      "sponsors": "Tài trợ"
     },
     "about": [
       "Được kiến tạo trên ‘tinh thần bằng hữu’, trang web song ngữ này mong muốn hoạt động như một kho lưu trữ mang tính lịch sử - biên khảo vẫn đang được tiếp diễn, nhằm ghi chép lại và vinh danh vai trò cũng như đóng góp của tình bạn giữa các nghệ sĩ như là chất dẫn đã và vẫn đang tiếp tục thúc đẩy sự phát triển của ngôn ngữ nghệ thuật thử nghiệm ở Việt Nam.",
@@ -124,9 +125,10 @@
         "slug": "spirit-of-friendship",
         "organisers": "Trung tâm nghệ thuật đương đại The Factory",
         "text": [
-          "Tinh thần bằng hữu là triển lãm mở đầu cho dự án nghiên cứu cùng tên. Triển lãm nhìn lại những tình bạn giữa nghệ sĩ như một động lực của nghệ thuật thử nghiệm ở Việt Nam, từ năm 1975 đến thời điểm trưng bày.",
-          "Hai mươi hai nhóm nghệ sĩ từ nhiều nơi trong nước góp mặt qua trích đoạn phỏng vấn, ảnh và video tư liệu, ca-ta-lô triển lãm và một số tác phẩm. Các tư liệu cho thấy nghệ sĩ đã tự tạo không gian cho mình ra sao: trong phòng khách gia đình, nhà sàn, xưởng vẽ, quán bar hay nhà nghỉ.",
-          "Triển lãm dành sự chú ý riêng cho Salon Natasha, Nhà Sàn, Nhóm 10 Người và Sàn Art, những nhóm đã mở ra nhiều cách làm việc, trao đổi và chia sẻ nghệ thuật với cộng đồng. Những người thực hiện xem đây là chương đầu tiên, chưa phải một bản tổng kết đầy đủ."
+          "Triển lãm này mong muốn tôn vinh vai trò và đóng góp của tình bằng hữu giữa các nghệ sĩ trong việc thúc đẩy tiến trình phát triển của nghệ thuật thử nghiệm ở Việt Nam từ năm 1975 tới nay. Là một trưng bày mang tính giáo dục, triển lãm ghi nhận ‘tình bằng hữu’ như là một trong những động lực nuôi dưỡng ý tưởng sáng tạo, khích lệ nghệ sĩ tiếp tục nới rộng đường biên của những định chuẩn về cách thức nghệ thuật được định nghĩa, giảng dạy, và thực hành ở Việt Nam; để qua đó, củng cố niềm tin cho nghệ sĩ vào một mục đích nghệ thuật cao cả, vượt khỏi những khuôn mẫu cứng nhắc và giá trị thương mại đơn thuần.",
+          "Được tạo dựng như ‘một triển lãm mở đề’, ‘Tinh thần bằng hữu’ đưa đến cho người xem một bản đồ khái quát, theo dấu hoạt động của 22 nhóm nghệ sĩ thị giác trên khắp Việt Nam. Nhận thấy rằng các cơ hội tiếp cận với lịch sử nghệ thuật đương đại địa phương còn nhiều bất cập do hạ tầng văn hoá vẫn đang trong thời kỳ định hình, triển lãm là một nỗ lực của The Factory nhằm tạo ra một trải nghiệm lịch sử mang tính so sánh đối chiếu cho công chúng, từ đó tạo tiền đề cho những nghiên cứu văn hoá nghệ thuật đa ngành.",
+          "‘Tinh thần bằng hữu’ bao gồm bốn phần: một *dòng thời gian* ghi dấu sự thành lập của các nhóm nghệ sĩ trong triển lãm; *‘Để lại Dấu ấn: Tiếp tục Hướng tới’* đề cao bốn nhóm nghệ sĩ đã có những đóng góp đáng kể trong việc định hình sự phát triển về mặt tư tưởng của nghệ thuật thử nghiệm; *‘Những chiến lược sinh tồn’* chia sẻ các cách thức mà nghệ sĩ đã sử dụng để kiến tạo không gian và chia sẻ ý tưởng; và *‘Nghệ sĩ nhìn về Nghệ sĩ’* trưng bày chuỗi video tư liệu xoay quanh việc nghệ sĩ chất vấn và phản hồi tới lịch sử của chính cộng đồng của họ như một cách để tự học hỏi.",
+          "‘Tinh thần bằng hữu’ chưa thể bao quát toàn bộ và chi tiết các luồng hoạt động nghệ thuật trên toàn quốc. Ngược lại, hãy coi triển lãm là chương mở đầu cho dự án nghiên cứu dài hơi của The Factory (với trang web dành riêng cho dự án: www.spiritoffriendship.org), với mong muốn đào sâu và khám phá lịch sử nghệ thuật Việt Nam; là chất xúc tác để cộng đồng nghệ thuật thấu hiểu hơn về cội nguồn phát triển của chính mình, từ đó để củng cố niềm tin, định hướng và tiếp tục tiến bước."
         ],
         "groups": [
           "gang-of-five",
@@ -214,7 +216,41 @@
             "name": "Trang giới thiệu dự án",
             "url": "https://factoryartscentre.com/chuong-trinh/tinh-than-bang-huu/"
           }
-        ]
+        ],
+        "sponsors": "Trung tâm nghệ thuật đương đại The Factory, Vietjet, Hotel des Arts, Tete Beer",
+        "team": {
+          "title": "Đội ngũ triển lãm Tinh thần Bằng hữu",
+          "roles": [
+            [
+              "Thiết kế và sắp đặt triển lãm",
+              "Nhật Q. Võ, Nhung Lê"
+            ],
+            [
+              "Dịch thuật",
+              "Dương Mạnh Hùng, Hiền Nga"
+            ],
+            [
+              "Xin tài trợ và truyền thông",
+              "Vi Phạm, Sơn Đoàn"
+            ],
+            [
+              "Đội ngũ sắp đặt",
+              "anh Huỳnh Văn Tuấn và nhóm thợ, anh Nhơn Lê, Hà Phan, Tuấn Nguyễn, Danh Trần, Ngân Huỳnh, Quỳnh Mai, Thy Trần, San Trần, Phúc Trần, Nguyễn Thị Thu Trang"
+            ],
+            [
+              "Tư vấn pháp lý",
+              "Nguyễn Thị Thanh Nữ"
+            ],
+            [
+              "Cơ sở vật chất",
+              "Huy Hà"
+            ],
+            [
+              "Kế toán",
+              "Hằng Nguyễn"
+            ]
+          ]
+        }
       },
       {
         "year": 2018,
@@ -369,7 +405,8 @@
       "source": "Source: The Factory Contemporary Arts Centre",
       "prevPhoto": "Previous photo",
       "nextPhoto": "Next photo",
-      "closePhoto": "Close photo"
+      "closePhoto": "Close photo",
+      "sponsors": "Sponsored by"
     },
     "about": [
       "This website is created in the ‘spirit of friendship’, endeavoring to be an ongoing historical archive documenting the role and contribution of artist friendships in furthering the development of experimental languages in Vietnam.",
@@ -433,9 +470,10 @@
         "slug": "spirit-of-friendship",
         "organisers": "The Factory Contemporary Arts Centre",
         "text": [
-          "Spirit of Friendship was the opening exhibition of the research project of the same name. It looked at friendship between artists as a driving force for experimental art in Vietnam, from 1975 to the time of the show.",
-          "Twenty-two artist groups from across the country were presented through interview excerpts, documentary photographs and videos, exhibition catalogues and a selection of artworks. The material showed how artists made room for themselves: in family living rooms, stilt houses, studios, bars and hostels.",
-          "Particular attention went to Salon Natasha, Nhà Sàn, Group of 10 and Sàn Art, which opened up new ways of making, discussing and sharing art with their communities. Its makers saw the exhibition as a first chapter, not a complete survey."
+          "This exhibition seeks to highlight the role and contribution of artist friendships in furthering the development of experimental languages in Vietnam, since 1975. As an educational display, it gives recognition to how ‘friendship’ continues to further the testing and encouraging of ideas among artists, beyond what was officially understood, taught, or predominantly exhibited in Vietnam at that time, believing their art worthy of more than catering to ideological/formal and touristic (commercial) demand.",
+          "Conceived as an, ‘exhibition as introduction’, it provides a general map of activity outlining 22 artist groups, from across Vietnam, focusing primarily on the visual arts. This endeavor was initiated particularly for the local audiences of The Factory, aware that access to the history of contemporary art in this country is incredibly limited, due to Vietnam’s lack of diversity in cultural infrastructure operating with comparative and interdisciplinary experience and expertise.",
+          "‘Spirit of Friendship’ is divided as an exhibition into four sections. A *timeline* mapping the establishment of relevant artist groups; *‘Leaving a Mark’* highlighting four artist groups who have significantly shaped the development of experimental artistic thinking; *‘Strategies of Survival’* sharing the various ways artists have fought for space and means to share their ideas; and *‘Artists looking at Artists’*, a program of documentary film illustrating how artists investigate and respond to the history of their artistic community.",
+          "This exhibition is by no means comprehensive of the breadth of such artistic activity across Vietnam, rather it is conceived as the first chapter of an ongoing research project of The Factory (with dedicated website: www.spiritoffriendship.org), desiring a deeper and broader exploration of this country’s art history, so as to better understand from whence we come and from here, where and why do we move forward."
         ],
         "groups": [
           "gang-of-five",
@@ -523,7 +561,41 @@
             "name": "Project page",
             "url": "https://factoryartscentre.com/language/en/programs/spirit-of-friendship/"
           }
-        ]
+        ],
+        "sponsors": "The Factory Contemporary Arts Centre, Vietjet, Hotel des Arts, Tete Beer",
+        "team": {
+          "title": "Spirit of Friendship team",
+          "roles": [
+            [
+              "Exhibition and installation design",
+              "Nhật Q. Võ, Nhung Lê"
+            ],
+            [
+              "Translation",
+              "Dương Mạnh Hùng, Hiền Nga"
+            ],
+            [
+              "Sponsorship and Promotion",
+              "Vi Phạm, Sơn Đoàn"
+            ],
+            [
+              "Installation crew",
+              "anh Huỳnh Văn Tuấn and co, anh Nhơn Lê, Hà Phan, Tuấn Nguyễn, Danh Trần, Ngân Huỳnh, Quỳnh Mai, Thy Trần, San Trần, Phúc Trần, Nguyễn Thị Thu Trang"
+            ],
+            [
+              "Legal consultant",
+              "Nguyễn Thị Thanh Nữ"
+            ],
+            [
+              "Facilities",
+              "Huy Hà"
+            ],
+            [
+              "Accountant",
+              "Hằng Nguyễn"
+            ]
+          ]
+        }
       },
       {
         "year": 2018,

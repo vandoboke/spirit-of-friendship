@@ -170,20 +170,21 @@ function projectPage(p, i, lang) {
   const lead = poster
     ? `<a class="lead poster" href="${poster}"><img src="${poster}" width="${p.poster.width}" height="${p.poster.height}" alt="Poster: ${esc(p.name)}"></a>`
     : `<a class="lead" href="${shot(p.slug, 0, '').full}">${shot(p.slug, 0, `${p.name}, ${L.photo.toLowerCase()} 1`).big}</a>`;
-  const story = (list) => `<div class="story">${list.map((s) => `<p>${esc(s)}</p>`).join('')}</div>`;
+  const story = (list) => `<div class="story">${list.map((s) => `<p>${esc(s).replace(/\*(.+?)\*/g, '<em>$1</em>')}</p>`).join('')}</div>`;
   // The text goes on from under the facts to under the picture: cut it where the two columns come out closest in height
   const lines = (list, chars) => list.reduce((n, s) => n + Math.ceil(s.length / chars) * 25 + 14, 0);
-  const facts = [p.dates, p.place, p.curators, p.artists, p.organisers].filter(Boolean).reduce((n, s) => n + 10 + Math.ceil(s.length / 58) * 20, 0);
+  const facts = [p.dates, p.place, p.curators, p.artists, p.organisers, p.sponsors].filter(Boolean).reduce((n, s) => n + 10 + Math.ceil(s.length / 58) * 20, 0);
   const picture = poster ? 400 * p.poster.height / p.poster.width : 255;
   const gap = (k) => Math.abs(facts + lines(p.text.slice(0, k), 62) - picture - lines(p.text.slice(k), 49));
   const cut = p.text.map((_, k) => k).slice(1).reduce((a, k) => (gap(k) < gap(a) ? k : a), 1);
   const body = `<article class="work">
 <a class="close" href="../projects.html?v=${version}" aria-label="${L.closeProject}" title="${L.closeProject}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
 <header><p class="year">${p.year}</p><h1>${esc(p.name)}</h1></header>
-<div class="sheet"><div><dl>${row(L.date, p.dates + (p.hours ? `, ${p.hours}` : ''))}${row(L.place, p.place)}${row(p.curators?.includes(',') ? L.curators : L.curator, p.curators)}${row(L.artists, p.artists)}${row(L.organisers, p.organisers)}</dl>
+<div class="sheet"><div><dl>${row(L.date, p.dates + (p.hours ? `, ${p.hours}` : ''))}${row(L.place, p.place)}${row(p.curators?.includes(',') ? L.curators : L.curator, p.curators)}${row(L.artists, p.artists)}${row(L.organisers, p.organisers)}${row(L.sponsors, p.sponsors)}</dl>
 ${story(p.text.slice(0, cut))}</div>
 <div><figure>${lead}</figure>
 ${story(p.text.slice(cut))}</div></div>
+${p.team ? `<p class="team"><b>${esc(p.team.title)}</b><br>${p.team.roles.map(([k, v]) => `<span>${esc(k)}:</span> ${esc(v)}`).join(' | ')}</p>` : ''}
 <section><h2>${L.install}</h2>${gallery(p.slug, p.name)}</section>
 ${p.programs ? `<section><h2>${L.programs}</h2><ol class="programs">${p.programs.map((v) => program(v)).join('')}</ol></section>` : ''}
 ${p.groups ? `<section><h2>${(p.groups.length === 1 && L.takingOne) || L.taking}</h2><ul class="faces">${p.groups.map((s) => `<li><a href="../groups/${s}.html"><img src="../../assets/images/${bySlug(s).images[0].file}-t.webp" data-big="${big(bySlug(s).images[0])}" width="320" height="320" alt="" loading="lazy"><span>${esc(bySlug(s)[lang].name)}</span></a></li>`).join('')}</ul></section>` : ''}
