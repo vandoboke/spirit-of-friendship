@@ -30,6 +30,7 @@
   --dot: #c4483c;
   --cream: #efe9cb;
   --khaki: #b6b39e;
+  --rule: #d9d2c1;
   --side: 50px;
   --display: 'SOF Display', 'League Spartan', 'Arial Black', sans-serif;
 }
@@ -196,7 +197,7 @@ a.lead { display: block; }
 .with-logo .logo { width: 270px; height: auto; justify-self: center; }
 .prose h1 { color: var(--red); font-size: 34px; margin-bottom: 26px; }
 .prose p + p, .prose blockquote { margin-top: 1.3em; }
-.prose blockquote { margin-left: 0; margin-right: 0; padding-top: 1.3em; border-top: 2px solid var(--ink); }
+.prose blockquote { margin-left: 0; margin-right: 0; padding-top: 1.3em; border-top: 1px solid var(--rule); }
 .prose footer { margin-top: 1.3em; }
 .resource { padding-top: 40px; }
 .knot { width: 100%; height: auto; margin-bottom: 40px; }
@@ -206,7 +207,7 @@ a.lead { display: block; }
 .years { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 26px 0 10px; }
 .years a { color: var(--ink); text-decoration: none; padding: 4px 0; }
 .years a:hover { color: var(--red); text-decoration: underline; }
-.events section { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 30px; border-top: 1px solid #d9d2c1; padding: 24px 0 34px; scroll-margin-top: 10px; }
+.events section { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 30px; border-top: 1px solid var(--rule); padding: 24px 0 34px; scroll-margin-top: 10px; }
 .events h2 { font-size: 34px; line-height: 1; color: var(--red); position: sticky; top: 20px; align-self: start; }
 .event { display: grid; grid-template-columns: minmax(0, 660px) minmax(0, 280px); gap: 0 46px; justify-content: space-between; }
 .event + .event { margin-top: 1em; }
@@ -295,15 +296,25 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .group .siblings { padding-left: 0; padding-right: 0; }
   .panel { border: 2px solid var(--ink); }
   .close { position: absolute; right: 26px; top: 20px; z-index: 2; }
-  .js .panel { height: max(520px, calc(100vh - 260px)); }
+  /* The whole box fits in one window: it takes the height the menu and the group links leave, and long texts scroll inside it */
+  .js .group { height: 100vh; height: 100dvh; min-height: 480px; }
+  .js .group main { min-height: 0; }
+  .js .group .panel { flex: 1; min-height: 0; }
   .js .slide { display: none; height: 100%; }
   .js .slide.on { display: grid; }
   .slide { padding: 24px 104px 24px 34px; }
   .first { grid-template-columns: minmax(0, 4fr) minmax(0, 5fr); gap: 40px; }
   .js .slide figure { min-height: 0; height: 100%; display: flex; flex-direction: column; }
-  .js .slide .frame { min-height: 0; flex: 0 1 auto; }
-  .js .slide .frame img { height: 100%; object-fit: contain; object-position: left top; }
-  .js .photo .frame { flex: 1; }
+  /* .hold is the space the photo may take; the frame is the largest box of the photo's own shape inside it */
+  .js .slide .hold { min-height: 0; flex: 0 1 auto; aspect-ratio: var(--ratio); container-type: size; }
+  .js .slide .frame { width: min(100cqw, 100cqh * var(--ratio)); }
+  .js .slide figcaption { flex: none; }
+  .js .slide.on.first { grid-template-rows: minmax(0, 1fr); }
+  .js .first figure { grid-area: 1 / 1; }
+  .js .first .text { grid-area: 1 / 2; }
+  .more { grid-area: 1 / 2; align-self: end; z-index: 1; height: 58px; padding: 0; border: 0; background: linear-gradient(transparent, var(--paper) 55%); cursor: pointer; display: flex; align-items: flex-end; justify-content: center; }
+  .more::after { content: ''; border: 11px solid transparent; border-top: 12px solid var(--dot); border-bottom: 0; }
+  .more[hidden] { display: none; }
   .js .text { overflow-y: auto; height: 100%; padding-right: 24px; scrollbar-color: var(--ink) transparent; }
   .js .text::-webkit-scrollbar { width: 12px; }
   .js .text::-webkit-scrollbar-thumb { background: var(--ink); }
@@ -313,8 +324,22 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .js .panel .arrows { position: absolute; right: 18px; bottom: 18px; display: flex; align-items: center; gap: 8px; }
   .count { font-size: 13px; min-width: 26px; text-align: center; }
 }
+@media (min-width: 900px) and (max-height: 760px) {
+  .group .top { padding-top: 24px; }
+  .group main { padding-top: 14px; }
+  .group .siblings { padding: 8px 0 10px; }
+  .group .siblings span { display: inline; margin-right: 8px; }
+  .slide { padding-top: 18px; padding-bottom: 18px; }
+  /* All the projects in one window */
+  .list .top { padding-top: 24px; }
+  .list main { padding-top: 20px; padding-bottom: 14px; }
+  .entry { grid-template-columns: 120px 18px minmax(0, 1fr) 150px; padding-bottom: 18px; }
+  .entry h2 a::after { bottom: 18px; }
+  .entry .about p { line-height: 1.4; margin-top: 3px; }
+}
 
 @media (max-width: 899px) {
+  .more { display: none; }
   :root { --side: 20px; }
   .top { flex-direction: column-reverse; padding-top: 18px; gap: 18px; }
   .tools { width: 100%; }
@@ -399,24 +424,24 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Tìm nhóm hoặc nghệ sĩ" placeholder="Tìm nhóm hoặc nghệ sĩ" autocomplete="off" data-root="../" data-empty="Không tìm thấy nhóm nào.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/groups/a-little-blah-blah.html?v=708b4aee" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/a-little-blah-blah.html?v=708b4aee" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/groups/a-little-blah-blah.html?v=9a5824cb" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/a-little-blah-blah.html?v=9a5824cb" lang="en" hreflang="en" title="English" aria-label="English"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
 <article class="panel" data-prev="nha-san.html" data-next="mogas-station.html">
 <a class="close" href="../index.html" aria-label="Đóng, về danh sách nhóm" title="Đóng, về danh sách nhóm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
 <p class="side" aria-hidden="true">a little blah blah</p>
-<div class="slide first"><figure><div class="frame"><img src="../../assets/images/06-1.webp" width="999" height="667" alt="a little blah blah, ảnh 1"></div><figcaption>Ở đây một phút, rồi tan biến. Tác phẩm ‘X’ của nghệ sĩ lưu trú của albb, Sylvia Schwenk. 2007<br>(Ảnh cung cấp bởi albb)</figcaption></figure>
+<div class="slide first"><figure><div class="hold" style="--ratio: 1.4978"><div class="frame"><img src="../../assets/images/06-1.webp" width="999" height="667" alt="a little blah blah, ảnh 1"></div></div><figcaption>Ở đây một phút, rồi tan biến. Tác phẩm ‘X’ của nghệ sĩ lưu trú của albb, Sylvia Schwenk. 2007<br>(Ảnh cung cấp bởi albb)</figcaption></figure>
 <div class="text" tabindex="0"><h1>a little blah blah (albb)</h1>
 <div class="facts"><p>Thành phố Hồ Chí Minh</p><p>Thành lập 2004</p></div>
 <div class="info"><p>Tạm ngưng hoạt động</p><p>Ban đầu được khởi xướng bởi ba nghệ sĩ; tuy nhiên trong những năm tháng nhóm hoạt động tích cực, albb được vận hành bởi Sue Hajdu và Motoko Uda</p></div>
 <blockquote><p>‘a little blah blah (albb) được hình thành từ cảm giác bế tắc, niềm đam mê, tầm nhìn, và đầu óc cởi mở đầy dân chủ của các thành viên. Là nghệ sĩ, chúng tôi cảm nhận được những nhu cầu và khoảng trống trong nền nghệ thuật thiếu sức sống và thương mại hoá một cách thái quá ở Việt Nam nói chung đầu những năm 2000. Các không gian, tổ chức, hay các nghệ sĩ đương thời không tạo ra được những loại chương trình mà albb mong muốn. Chúng tôi biết những gì mình muốn là có giá trị, đầy tính kích thích, và không khó để tổ chức. Thế nên, chúng tôi bắt tay vào biến những ước muốn đó thành hiện thực, trên đúng tinh thần một dự án do nghệ sĩ khởi xướng. Bên cạnh việc cung cấp các yếu tố nền tảng như chuỗi trò chuyện với nghệ sĩ hay phòng đọc nghệ thuật, dần dà các chương trình của albb bắt đầu tập trung vào những ‘vùng va chạm' - nơi các văn hoá, cộng đồng, và những trông đợi khác nhau có thể tương tác và giao thoa. Ví dụ như chúng tôi mang nghệ thuật tới nơi công cộng; tạo ra nghệ thuật ở những nơi kỳ quái và đầy bất ngờ; hay trong tương tác trực tiếp với công chúng thường ngày. Cách tiếp cận của chúng tôi luôn thực tế: về cơ bản, chúng tôi muốn “mọi thứ xảy ra&quot; và chúng tôi muốn “tự tay thực hiện chúng&quot;. Điều này đòi hỏi các cách tiếp cận có chiến lược và đầu óc tức thời, đầy thực tiễn và sáng tạo. Đồng thời, cách làm việc này cũng tạo cho chúng tôi một nguồn năng lượng dồi dào. Những giây phút đáng nhớ nhất với albb, là khi một sự kiện nào đó rối rắm nhưng tuyệt vời xuất hiện một cách tự nhiên, không cần phô trương. Ở đó, mọi người gặp gỡ và tương tác, và điều đó thay đổi cuộc đời họ, dù chỉ một chút ít. ‘</p><footer>Sue Hajdu</footer></blockquote></div></div>
-<div class="slide photo"><figure><div class="frame"><img src="../../assets/images/06-2.webp" width="1600" height="1068" alt="a little blah blah, ảnh 2" loading="lazy"></div><figcaption>Một vài nghệ sĩ, người tham gia, và khách mời của ‘Dự án Bảo Lộc' - một dự án kéo dài một tháng theo phong cách của albb, tập trung vào quá trình tương tác công cộng giữa Sài Gòn và Bảo Lộc, nơi chúng tôi cộng tác với một nhà mày cà phê để cùng sáng tác và triển lãm. 2007<br>(Ảnh cung cấp bởi albb)</figcaption></figure></div>
+<div class="slide photo"><figure><div class="hold" style="--ratio: 1.4981"><div class="frame"><img src="../../assets/images/06-2.webp" width="1600" height="1068" alt="a little blah blah, ảnh 2" loading="lazy"></div></div><figcaption>Một vài nghệ sĩ, người tham gia, và khách mời của ‘Dự án Bảo Lộc' - một dự án kéo dài một tháng theo phong cách của albb, tập trung vào quá trình tương tác công cộng giữa Sài Gòn và Bảo Lộc, nơi chúng tôi cộng tác với một nhà mày cà phê để cùng sáng tác và triển lãm. 2007<br>(Ảnh cung cấp bởi albb)</figcaption></figure></div>
 <div class="arrows"><button type="button" class="prev" aria-label="Trước"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="Tiếp"></button></div>
 </article>
 <nav class="siblings" aria-label="Nhóm nghệ sĩ"><a href="nha-san.html"><span>Nhóm trước</span>Nhà Sàn</a><a href="mogas-station.html"><span>Nhóm sau</span>Mogas Station</a></nav>
 </main>
-<script src="../../assets/search-vi.js?v=708b4aee" defer></script>
-<script src="../../assets/app.js?v=708b4aee" defer></script>
+<script src="../../assets/search-vi.js?v=9a5824cb" defer></script>
+<script src="../../assets/app.js?v=9a5824cb" defer></script>
 </body>
 </html>

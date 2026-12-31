@@ -30,6 +30,7 @@
   --dot: #c4483c;
   --cream: #efe9cb;
   --khaki: #b6b39e;
+  --rule: #d9d2c1;
   --side: 50px;
   --display: 'SOF Display', 'League Spartan', 'Arial Black', sans-serif;
 }
@@ -196,7 +197,7 @@ a.lead { display: block; }
 .with-logo .logo { width: 270px; height: auto; justify-self: center; }
 .prose h1 { color: var(--red); font-size: 34px; margin-bottom: 26px; }
 .prose p + p, .prose blockquote { margin-top: 1.3em; }
-.prose blockquote { margin-left: 0; margin-right: 0; padding-top: 1.3em; border-top: 2px solid var(--ink); }
+.prose blockquote { margin-left: 0; margin-right: 0; padding-top: 1.3em; border-top: 1px solid var(--rule); }
 .prose footer { margin-top: 1.3em; }
 .resource { padding-top: 40px; }
 .knot { width: 100%; height: auto; margin-bottom: 40px; }
@@ -206,7 +207,7 @@ a.lead { display: block; }
 .years { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 26px 0 10px; }
 .years a { color: var(--ink); text-decoration: none; padding: 4px 0; }
 .years a:hover { color: var(--red); text-decoration: underline; }
-.events section { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 30px; border-top: 1px solid #d9d2c1; padding: 24px 0 34px; scroll-margin-top: 10px; }
+.events section { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 30px; border-top: 1px solid var(--rule); padding: 24px 0 34px; scroll-margin-top: 10px; }
 .events h2 { font-size: 34px; line-height: 1; color: var(--red); position: sticky; top: 20px; align-self: start; }
 .event { display: grid; grid-template-columns: minmax(0, 660px) minmax(0, 280px); gap: 0 46px; justify-content: space-between; }
 .event + .event { margin-top: 1em; }
@@ -295,15 +296,25 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .group .siblings { padding-left: 0; padding-right: 0; }
   .panel { border: 2px solid var(--ink); }
   .close { position: absolute; right: 26px; top: 20px; z-index: 2; }
-  .js .panel { height: max(520px, calc(100vh - 260px)); }
+  /* The whole box fits in one window: it takes the height the menu and the group links leave, and long texts scroll inside it */
+  .js .group { height: 100vh; height: 100dvh; min-height: 480px; }
+  .js .group main { min-height: 0; }
+  .js .group .panel { flex: 1; min-height: 0; }
   .js .slide { display: none; height: 100%; }
   .js .slide.on { display: grid; }
   .slide { padding: 24px 104px 24px 34px; }
   .first { grid-template-columns: minmax(0, 4fr) minmax(0, 5fr); gap: 40px; }
   .js .slide figure { min-height: 0; height: 100%; display: flex; flex-direction: column; }
-  .js .slide .frame { min-height: 0; flex: 0 1 auto; }
-  .js .slide .frame img { height: 100%; object-fit: contain; object-position: left top; }
-  .js .photo .frame { flex: 1; }
+  /* .hold is the space the photo may take; the frame is the largest box of the photo's own shape inside it */
+  .js .slide .hold { min-height: 0; flex: 0 1 auto; aspect-ratio: var(--ratio); container-type: size; }
+  .js .slide .frame { width: min(100cqw, 100cqh * var(--ratio)); }
+  .js .slide figcaption { flex: none; }
+  .js .slide.on.first { grid-template-rows: minmax(0, 1fr); }
+  .js .first figure { grid-area: 1 / 1; }
+  .js .first .text { grid-area: 1 / 2; }
+  .more { grid-area: 1 / 2; align-self: end; z-index: 1; height: 58px; padding: 0; border: 0; background: linear-gradient(transparent, var(--paper) 55%); cursor: pointer; display: flex; align-items: flex-end; justify-content: center; }
+  .more::after { content: ''; border: 11px solid transparent; border-top: 12px solid var(--dot); border-bottom: 0; }
+  .more[hidden] { display: none; }
   .js .text { overflow-y: auto; height: 100%; padding-right: 24px; scrollbar-color: var(--ink) transparent; }
   .js .text::-webkit-scrollbar { width: 12px; }
   .js .text::-webkit-scrollbar-thumb { background: var(--ink); }
@@ -313,8 +324,22 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .js .panel .arrows { position: absolute; right: 18px; bottom: 18px; display: flex; align-items: center; gap: 8px; }
   .count { font-size: 13px; min-width: 26px; text-align: center; }
 }
+@media (min-width: 900px) and (max-height: 760px) {
+  .group .top { padding-top: 24px; }
+  .group main { padding-top: 14px; }
+  .group .siblings { padding: 8px 0 10px; }
+  .group .siblings span { display: inline; margin-right: 8px; }
+  .slide { padding-top: 18px; padding-bottom: 18px; }
+  /* All the projects in one window */
+  .list .top { padding-top: 24px; }
+  .list main { padding-top: 20px; padding-bottom: 14px; }
+  .entry { grid-template-columns: 120px 18px minmax(0, 1fr) 150px; padding-bottom: 18px; }
+  .entry h2 a::after { bottom: 18px; }
+  .entry .about p { line-height: 1.4; margin-top: 3px; }
+}
 
 @media (max-width: 899px) {
+  .more { display: none; }
   :root { --side: 20px; }
   .top { flex-direction: column-reverse; padding-top: 18px; gap: 18px; }
   .tools { width: 100%; }
@@ -399,25 +424,25 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Search groups or artists" placeholder="Search groups or artists" autocomplete="off" data-root="../" data-empty="No groups found.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../../vi/groups/san-art.html?v=708b4aee" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/san-art.html?v=708b4aee" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../../vi/groups/san-art.html?v=9a5824cb" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../../en/groups/san-art.html?v=9a5824cb" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
 <article class="panel" data-prev="hanoilink.html" data-next="om.html">
 <a class="close" href="../index.html" aria-label="Close, back to all groups" title="Close, back to all groups"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
 <p class="side" aria-hidden="true">Sàn Art</p>
-<div class="slide first"><figure><div class="frame"><img src="../../assets/images/13-1.webp" width="1600" height="1067" alt="Sàn Art, photo 1"></div><figcaption>Board members of Sàn Art in 2011: from left - Phunam, Đinh Q Lê, Matt Lucero, Zoe Butt and Tuấn Andrew Nguyễn<br>(Photograph courtesy of Sàn Art)</figcaption></figure>
+<div class="slide first"><figure><div class="hold" style="--ratio: 1.4995"><div class="frame"><img src="../../assets/images/13-1.webp" width="1600" height="1067" alt="Sàn Art, photo 1"></div></div><figcaption>Board members of Sàn Art in 2011: from left - Phunam, Đinh Q Lê, Matt Lucero, Zoe Butt and Tuấn Andrew Nguyễn<br>(Photograph courtesy of Sàn Art)</figcaption></figure>
 <div class="text" tabindex="0"><h1>Sàn Art</h1>
 <div class="facts"><p>Initially located in a shop-front on Ly Tu Trong Street, District 1; relocated in 2009 to a residential villa on 3 Me Linh Street, District Binh Thanh. Since 2017 based on Nam Ky Khoi Nghia, District 1 (top floor of Caphe Thu Bay), Ho Chi Minh City</p><p>Established 2007</p></div>
 <div class="info"><p><b>Members:</b> Co-founded by Đinh Q Lê, Tuấn Andrew Nguyễn, Tiffany Chung and Phunam. Subsequent members included Zoe Butt, Võ Quỳnh Hoa, Matt Lucero, Nhung Lê, Trần Minh Đức, Arlette Quỳnh-Anh Trần, Trà Bích Nguyễn, Dương Mạnh Hùng, Ngọc Nâu, Phương Nguyễn and Ngọc Asari. Sàn Art was also supported by an international Board of Directors, Advisory boards (for specific programs) and a steady rotation of incredible interns and volunteers</p></div>
 <blockquote><p>‘Sàn Art’s inception had been stirring in the mind of Đinh Q Lê for some time before he presented the idea of it to me in the early part of 2007. On top of being artists (not curators or art managers) and not having any experience running an art space, our biggest fear was that being Viet Kieu (of not being seen as having a tethered and long-lived relationship to this place) would be an obstacle that would keep us from having a truly shared experience with the community. We all (the founders) felt a deep need to build that community. It was to be about friends, making them and keeping them. Each conversation ended with a fervent conclusion that the only way was to operate in longevity. That became the commitment, if nothing else.</p><p>I remember the third exhibition, ‘The Fragile Frontier’, a show I curated for Sàn Art in 2007. It was really the spirit of friendship that the show built itself upon as I had just finished doing projects with the graffiti community in Saigon (which was fairly small back then). I invited those friends to participate in making work for the show, which included a performance from a fairly young rap group called SouthGanz, led by a graffiti artist and rapper named Wowy, another friend I’d work with throughout the following years. It was during their hip-hop performance, with the space packed both inside and out, that I remember being flushed with a feeling of immense excitement for what was to come.’</p><footer>Tuấn Andrew Nguyễn</footer></blockquote></div></div>
-<div class="slide photo"><figure><div class="frame"><img src="../../assets/images/13-2.webp" width="1600" height="921" alt="Sàn Art, photo 2" loading="lazy"></div><figcaption>Inaugural ‘Encounter’ lecture by Professor Ngô Bảo Châu at the University of Social Sciences and Humanities, Ho Chi Minh City; launching the discursive 3 year endeavor ‘Conscious Realities’ organized by Sàn Art, 2013.<br>(Photograph courtesy of Nguyen Thanh Tuan)</figcaption></figure></div>
-<div class="slide photo"><figure><div class="frame"><img src="../../assets/images/13-3.webp" width="960" height="675" alt="Sàn Art, photo 3" loading="lazy"></div><figcaption>Sàn Art Team members in 2015: (from left): Thục Anh, Lê Xuân Hồng Nhung, Zoe Butt, Nguyễn Bích Trà, Trần Minh Đức, Arlette Quỳnh Anh Trần, Ngọc Nâu, Phạm D. Quỳnh (green shirt is artist ƯuĐàm Trần Nguyễn)</figcaption></figure></div>
+<div class="slide photo"><figure><div class="hold" style="--ratio: 1.7372"><div class="frame"><img src="../../assets/images/13-2.webp" width="1600" height="921" alt="Sàn Art, photo 2" loading="lazy"></div></div><figcaption>Inaugural ‘Encounter’ lecture by Professor Ngô Bảo Châu at the University of Social Sciences and Humanities, Ho Chi Minh City; launching the discursive 3 year endeavor ‘Conscious Realities’ organized by Sàn Art, 2013.<br>(Photograph courtesy of Nguyen Thanh Tuan)</figcaption></figure></div>
+<div class="slide photo"><figure><div class="hold" style="--ratio: 1.4222"><div class="frame"><img src="../../assets/images/13-3.webp" width="960" height="675" alt="Sàn Art, photo 3" loading="lazy"></div></div><figcaption>Sàn Art Team members in 2015: (from left): Thục Anh, Lê Xuân Hồng Nhung, Zoe Butt, Nguyễn Bích Trà, Trần Minh Đức, Arlette Quỳnh Anh Trần, Ngọc Nâu, Phạm D. Quỳnh (green shirt is artist ƯuĐàm Trần Nguyễn)</figcaption></figure></div>
 <div class="arrows"><button type="button" class="prev" aria-label="Previous"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="Next"></button></div>
 </article>
 <nav class="siblings" aria-label="Artist groups"><a href="hanoilink.html"><span>Previous group</span>HanoiLink</a><a href="om.html"><span>Next group</span>OM</a></nav>
 </main>
-<script src="../../assets/search-en.js?v=708b4aee" defer></script>
-<script src="../../assets/app.js?v=708b4aee" defer></script>
+<script src="../../assets/search-en.js?v=9a5824cb" defer></script>
+<script src="../../assets/app.js?v=9a5824cb" defer></script>
 </body>
 </html>

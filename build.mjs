@@ -121,7 +121,7 @@ const labelled = (s) => {
 function group(g, i, lang) {
   const t = site[lang], L = t.labels, d = g[lang];
   const prev = groups[(i + groups.length - 1) % groups.length], next = groups[(i + 1) % groups.length];
-  const fig = (im, n, lead) => `<figure><div class="frame"><img src="../../assets/images/${im.file}.webp" width="${im.width}" height="${im.height}" alt="${esc(`${d.name}, ${L.photo.toLowerCase()} ${n + 1}`)}"${lead ? '' : ' loading="lazy"'}></div><figcaption>${caption(im.caption[lang])}${d.credit ? `<br>${esc(d.credit)}` : ''}</figcaption></figure>`;
+  const fig = (im, n, lead) => `<figure><div class="hold" style="--ratio: ${(im.width / im.height).toFixed(4)}"><div class="frame"><img src="../../assets/images/${im.file}.webp" width="${im.width}" height="${im.height}" alt="${esc(`${d.name}, ${L.photo.toLowerCase()} ${n + 1}`)}"${lead ? '' : ' loading="lazy"'}></div></div><figcaption>${caption(im.caption[lang])}${d.credit ? `<br>${esc(d.credit)}` : ''}</figcaption></figure>`;
   const quotes = d.quotes.map((q) => `<blockquote>${q.text.map((p) => `<p>${esc(p)}</p>`).join('')}<footer>${esc(q.author)}</footer></blockquote>`).join('');
   const body = `<article class="panel" data-prev="${prev.slug}.html" data-next="${next.slug}.html">
 <a class="close" href="../index.html" aria-label="${L.close}" title="${L.close}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>

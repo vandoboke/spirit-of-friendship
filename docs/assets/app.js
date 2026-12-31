@@ -42,6 +42,19 @@
       panel.classList.toggle('on-photo', at > 0);
       count.textContent = `${at + 1}/${slides.length}`;
     };
+    // A red arrow under a long text until its last line shows
+    const text = panel.querySelector('.text');
+    const more = document.createElement('button');
+    more.type = 'button';
+    more.className = 'more';
+    more.tabIndex = -1;
+    more.setAttribute('aria-hidden', 'true');
+    text.after(more);
+    const cue = () => { more.hidden = text.scrollTop + text.clientHeight > text.scrollHeight - 6; };
+    more.addEventListener('click', () => text.scrollBy({ top: text.clientHeight - 80, behavior: 'smooth' }));
+    text.addEventListener('scroll', cue, { passive: true });
+    new ResizeObserver(cue).observe(text);
+    document.fonts.ready.then(cue);
     panel.querySelector('.prev').addEventListener('click', () => go(at - 1));
     panel.querySelector('.next').addEventListener('click', () => go(at + 1));
     addEventListener('keydown', (e) => {
