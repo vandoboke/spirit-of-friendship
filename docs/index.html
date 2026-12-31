@@ -192,9 +192,21 @@ a.lead { display: block; }
 .years { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 26px 0 10px; }
 .years a { color: var(--ink); text-decoration: none; padding: 4px 0; }
 .years a:hover { color: var(--red); text-decoration: underline; }
-.events section { display: grid; grid-template-columns: 150px minmax(0, 760px); gap: 30px; border-top: 2px solid var(--ink); padding: 24px 0 34px; scroll-margin-top: 10px; }
+.events section { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 30px; border-top: 2px solid var(--ink); padding: 24px 0 34px; scroll-margin-top: 10px; }
 .events h2 { font-size: 34px; line-height: 1; color: var(--red); position: sticky; top: 20px; align-self: start; }
-.events p + p { margin-top: 1em; }
+.event { display: grid; grid-template-columns: minmax(0, 660px) minmax(0, 280px); gap: 0 46px; justify-content: space-between; }
+.event + .event { margin-top: 1em; }
+.event sup { font-size: 10.5px; line-height: 0; margin-left: 2px; }
+.event sup a, .notes .num { color: var(--red); text-decoration: none; }
+.notes { list-style: none; margin: 0; padding: 0; font-size: 12px; line-height: 1.45; }
+.notes li { display: grid; grid-template-columns: 22px minmax(0, 1fr); margin-top: 4px; }
+.notes span { overflow-wrap: anywhere; }
+.event sup a, .notes li { scroll-margin-top: 24px; }
+.notes li:target { background: #f4f1ea; }
+@media (max-width: 960px) {
+  .event { display: block; }
+  .notes { margin: 6px 0 0; }
+}
 .events p { overflow-wrap: anywhere; }
 .founded { background: var(--cream); padding: 14px; margin-top: 1.2em; }
 .founded ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 14px; margin-top: 10px; }

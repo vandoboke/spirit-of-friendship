@@ -8,6 +8,7 @@ const out = path.join(root, 'docs');
 const read = (p) => JSON.parse(fs.readFileSync(path.join(root, 'content', p), 'utf8'));
 const site = read('site.json');
 const timeline = read('timeline.json');
+const timelineLinks = read('timeline-links.json');
 const photos = read('photos.json');
 const mapDots = read('map.json');
 const groups = fs.readdirSync(path.join(root, 'content/groups')).filter((f) => f.endsWith('.json'))
@@ -198,10 +199,45 @@ function resource(lang) {
 <h1 class="vh">${t.menu.resource}</h1>
 <p>${esc(t.resourceIntro)}</p>
 <div class="essays">
-${t.essays.map((e) => `<section><h2>${esc(e.title)}</h2><p>${esc(e.author)}</p><p>${esc(e.text)}</p><p><a href="../assets/docs/${e.file}">${L.pdf}</a></p></section>`).join('\n')}
 <section><h2>${L.timeline}</h2><p>${esc(t.timelineText)}</p><p><a href="timeline.html">${L.viewTimeline}</a></p></section>
+${t.essays.map((e) => `<section><h2>${esc(e.title)}</h2><p>${esc(e.author)}</p><p>${esc(e.text)}</p><p><a href="../assets/docs/${e.file}">${L.pdf}</a></p></section>`).join('\n')}
 </div></article>`;
   return page({ lang, file: 'resource.html', title: t.menu.resource, active: 'resource', body });
+}
+
+// Timeline sources: a citation in brackets, or a bare address, becomes a numbered note beside its entry
+const CITATION = /https?:|[Tt]rang \d|\bp\. ?\d|\bpp\. ?\d|\bpg\. ?\d|ppg\.|[Ii]nterview|Phỏng vấn|Phòng vấn|cuộc trò chuyện|conversation between|‘Hai triển lãm|Nghị quyết số|Resolution|Decision Nr|Quyết định số|Radulovic, Veronika/;
+const ADDRESS = /(?:https?:\/\/|www\.)[^\s;]+?(?=[).,;]*(?:\s|;|$))/g;
+// Shows the article's title in place of its address; a title already in the text carries the link
+function sourceLinks(text, lang) {
+  const tags = [];
+  const tag = (l, t) => `\u0001${tags.push(`<a href="${esc(l.href)}" rel="noopener">${esc(t)}</a>`) - 1}\u0002`;
+  let out = text;
+  for (const u of text.match(ADDRESS) || []) {
+    const l = timelineLinks.find((x) => u.includes(x.match));
+    if (!l) throw new Error(`No title for ${u} in timeline-links.json`);
+    const t = l.title[lang] || l.title;
+    const rest = out.replace(u, '');
+    out = rest.includes(t) ? rest.replace(t, () => tag(l, t)) : out.replace(u, () => tag(l, t));
+  }
+  out = out.replace(/ +([;,.)])/g, '$1').replace(/\.;/g, ';').replace(/[:\s]+$/, '');
+  return esc(out).replace(/\u0001(\d+)\u0002/g, (_, i) => tags[i]);
+}
+function splitNotes(item) {
+  const notes = [];
+  let text = '', depth = 0, start = 0;
+  const mark = (note) => { notes.push(note.trim()); text = `${text.trimEnd()}\u0003`; };
+  for (let i = 0; i < item.length; i++) {
+    if (item[i] === '(' && !depth++) start = i;
+    else if (item[i] === ')' && depth && !--depth) {
+      const inner = item.slice(start + 1, i);
+      if (CITATION.test(inner)) mark(inner); else text += `(${inner})`;
+    } else if (!depth) text += item[i];
+  }
+  if (depth) throw new Error(`Unclosed bracket: ${item.slice(0, 80)}`);
+  const bare = text.match(/\s(https?:\/\/\S+)\s*$/);
+  if (bare) { text = text.slice(0, bare.index); mark(bare[1]); }
+  return { text: text.replace(/\u0003\./g, '.\u0003'), notes };
 }
 
 function timelinePage(lang) {
@@ -210,9 +246,22 @@ function timelinePage(lang) {
     const list = groups.filter((g) => g.year === y);
     return list.length ? `<div class="founded"><p>${L.founded}</p><ul>${list.map((g) => `<li><a href="groups/${g.slug}.html"><img src="../assets/images/${g.images[0].file}-t.webp" width="320" height="320" alt="" loading="lazy"><span>${esc(g[lang].name)}</span></a></li>`).join('')}</ul></div>` : '';
   };
+  let count = 0;
+  const entries = (items) => {
+    const list = [];
+    for (const e of items.map(splitNotes)) {
+      // An entry that is only a citation belongs to the entry before it
+      if (!e.text.replace(/[\u0003.\s]/g, '') && list.length) { list.at(-1).text += '\u0003'; list.at(-1).notes.push(...e.notes); } else list.push(e);
+    }
+    return list.map(({ text, notes }) => {
+      const first = count;
+      const body = sourceLinks(text, lang).replace(/\u0003/g, () => `<sup><a href="#note${++count}" id="ref${count}">${count}</a></sup>`);
+      return `<div class="event"><p>${body}</p>${notes.length ? `<ol class="notes" start="${first + 1}">${notes.map((n, i) => `<li id="note${first + i + 1}"><a class="num" href="#ref${first + i + 1}" aria-label="${L.backToText} ${first + i + 1}">${first + i + 1}</a><span>${sourceLinks(n, lang)}</span></li>`).join('')}</ol>` : ''}</div>`;
+    }).join('');
+  };
   const body = `<article class="timeline"><header><h1>${L.timeline}</h1><p>${esc(t.timelineText)} <a href="../assets/docs/${t.timelineFile}">${L.timelinePdf}</a></p></header>
 <nav class="years" aria-label="${L.years}">${years.map((y) => `<a href="#y${y.year}">${y.year}</a>`).join('')}</nav>
-<div class="events">${years.map((y) => `<section id="y${y.year}"><h2>${y.year}</h2><div>${y.items.map((s) => `<p>${autolink(s)}</p>`).join('')}${founded(y.year)}</div></section>`).join('\n')}</div></article>`;
+<div class="events">${years.map((y) => `<section id="y${y.year}"><h2>${y.year}</h2><div>${entries(y.items)}${founded(y.year)}</div></section>`).join('\n')}</div></article>`;
   return page({ lang, file: 'timeline.html', title: L.timeline, active: 'resource', body });
 }
 
