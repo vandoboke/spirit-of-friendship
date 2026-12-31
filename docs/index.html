@@ -216,7 +216,7 @@ a.lead { display: block; }
 .faces img { width: 100%; height: auto; margin-bottom: 6px; }
 /* A single group: its details stand beside the photo */
 .papers li { display: flex; justify-content: space-between; gap: 24px; padding: 8px 0; border-bottom: 1px solid var(--khaki); }
-.papers span { flex: none; }
+.papers span { max-width: 62%; text-align: right; }
 
 /* About, resource, timeline */
 .prose, .resource, .timeline { width: 100%; max-width: 1230px; margin: 0 auto; padding: 60px var(--side) 90px; }
@@ -439,7 +439,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .js .reel .arrows { display: none; }
   .sources a { display: inline-block; padding: 5px 0; }
   .papers li { display: block; }
-  .papers span { display: block; font-size: 14px; }
+  .papers span { display: block; max-width: none; text-align: left; font-size: 14px; }
   .prose, .resource, .timeline { padding-top: 30px; padding-bottom: 60px; }
   .with-logo { grid-template-columns: minmax(0, 1fr); gap: 26px; padding-left: var(--side); }
   .with-logo .logo { width: 190px; justify-self: start; }
