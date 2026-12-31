@@ -159,12 +159,12 @@ function projectPage(p, i, lang) {
   // A set longer than its row slides sideways
   const carousel = (key, name) => (photos[key].length > 4 ? `<div class="reel">${gallery(key, name)}<div class="arrows"><button type="button" class="prev" aria-label="${L.prevPhoto}"></button><button type="button" class="next" aria-label="${L.nextPhoto}"></button></div></div>` : gallery(key, name));
   const player = (url, title, still = frame(url)) => `<a class="play" href="${url}" data-video="${videoId(url)}" aria-label="${esc(`${L.play}: ${title}`)}">${still}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></a>`;
-  // Every program is a row: picture or video on the left, words on the right. The talks within one sit two by two below it, each named above its picture
+  // Every program is a row: picture or video on the left, words on the right. The talks within one sit two by two below it, each with its name and speakers above its picture
   const program = (v, talk) => {
     const media = v.url ? player(v.url, v.name, v.still ? shot(p.slug, v.still - 1, '').small : undefined) : `<span class="tile">${shot(v.photos, 0, v.name).small}</span>`;
-    const head = `<p class="time">${esc(v.when)}</p><h3>${esc(v.name)}</h3>`, about = `${v.people ? `<p>${esc(v.people)}</p>` : ''}${v.text ? `<p>${esc(v.text)}</p>` : ''}${v.photos ? carousel(v.photos, v.name) : ''}`;
-    if (talk === true) return `<li${v.id ? ` id="${v.id}"` : ''}><div>${head}</div>${media}<div>${about}</div></li>`;
-    const row = `<li${v.id ? ` id="${v.id}"` : ''}><div>${media}</div><div>${head}${about}</div></li>`;
+    const head = `<p class="time">${esc(v.when)}</p><h3>${esc(v.name)}</h3>`, people = v.people ? `<p class="people">${esc(v.people)}</p>` : '', about = `${v.text ? `<p>${esc(v.text)}</p>` : ''}${v.photos ? carousel(v.photos, v.name) : ''}`;
+    if (talk === true) return `<li${v.id ? ` id="${v.id}"` : ''}><div>${head}${people}</div>${media}<div>${about}</div></li>`;
+    const row = `<li${v.id ? ` id="${v.id}"` : ''}><div>${media}</div><div>${head}${people}${about}</div></li>`;
     return row + (v.talks ? `<li class="talks"><ol>${v.talks.map((k) => program(k, true)).join('')}</ol></li>` : '');
   };
   const poster = p.poster && `../../assets/images/projects/${p.poster.file}`;
@@ -203,7 +203,7 @@ function resource(lang) {
 <p>${esc(t.resourceIntro)}</p>
 <div class="essays">
 <section><h2>${L.timeline}</h2><p>${esc(t.timelineText)}</p><p><a href="timeline.html">${L.viewTimeline}</a></p></section>
-${t.essays.map((e) => `<section><h2>${esc(e.title)}</h2><p>${esc(e.author)}</p><p>${links(e.text)}</p><p>${e.url ? `<a href="${e.url}" rel="noopener">${L.readOnline}</a>` : `<a href="../assets/docs/${e.file}">${L.pdf}</a>`}</p></section>`).join('\n')}
+${t.essays.map((e) => `<section><h2>${esc(e.title)}</h2>${e.original ? `<p class="original" lang="en">${esc(e.original)}</p>` : ''}<p>${esc(e.author)}</p><p>${links(e.text)}</p><p>${e.url ? `<a href="${e.url}" rel="noopener">${L.readOnline}</a>` : `<a href="../assets/docs/${e.file}">${L.pdf}</a>`}</p></section>`).join('\n')}
 </div></article>`;
   return page({ lang, file: 'resource.html', title: t.menu.resource, active: 'resource', body });
 }
@@ -314,7 +314,7 @@ for (const lang of ['vi', 'en']) {
   urls.push(`${lang}/`, ...['about', 'projects', 'resource', 'timeline'].map((p) => `${lang}/${p}.html`), ...site[lang].projects.map((p) => `${lang}/projects/${p.slug}.html`), ...groups.map((g) => `${lang}/groups/${g.slug}.html`));
   const index = groups.map((g) => ({
     n: g[lang].name, u: `groups/${g.slug}.html`, i: `${g.year}, ${g.cities.map((c) => site[lang].cities[c]).join(' + ')}`,
-    k: [g.vi.name, g.en.name, g.vi.title, g.vi.location, ...g.vi.info, ...g.en.info, ...g[lang].quotes.map((q) => q.author)].join(' '),
+    k: [g.vi.name, g.en.name, g.vi.title, g.vi.location, ...g.vi.info, ...g.en.info, ...g[lang].quotes.map((q) => q.author), ...(g.cities.includes('hcmc') ? ['Thành phố Hồ Chí Minh, TP. HCM, TPHCM, HCMC, Ho Chi Minh City'] : [])].join(' '),
   }));
   write(`assets/search-${lang}.js`, `window.SOF_INDEX=${JSON.stringify(index)};\n`);
 }

@@ -150,7 +150,7 @@
     const tidy = (s) => ' ' + plain(s).replace(/[^a-z0-9]+/g, ' ');
     const index = window.SOF_INDEX.map((g) => ({ ...g, name: tidy(g.n), all: tidy(`${g.n} ${g.i} ${g.k}`) }));
     const run = () => {
-      const phrase = ' ' + plain(q.value).trim();
+      const phrase = ' ' + tidy(q.value).trim();
       const words = phrase.split(/\s+/).filter(Boolean);
       box.replaceChildren();
       box.hidden = !words.length;

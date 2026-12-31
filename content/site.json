@@ -17,7 +17,7 @@
     "cities": {
       "hanoi": "Hà Nội",
       "hue": "Huế",
-      "hcmc": "Thành phố Hồ Chí Minh"
+      "hcmc": "TP. Hồ Chí Minh"
     },
     "labels": {
       "established": "Thành lập",
@@ -103,9 +103,10 @@
         "file": "SOF_Valentine_VN.pdf"
       },
       {
-        "title": "Curating as (Expanded) Art History in Southeast Asia: Recent Independent Projects in Ho Chi Minh City, Luang Prabang, and Phnom Penh",
+        "title": "Giám tuyển như là lịch sử nghệ thuật (mở rộng) ở Đông Nam Á: Các dự án giám tuyển độc lập gần đây tại TP. Hồ Chí Minh, Luang Prabang và Phnom Penh",
+        "original": "Curating as (Expanded) Art History in Southeast Asia: Recent Independent Projects in Ho Chi Minh City, Luang Prabang, and Phnom Penh",
         "author": "Roger Nelson",
-        "text": "Bài nghiên cứu về ba dự án giám tuyển độc lập ở Thành phố Hồ Chí Minh, Luang Prabang và Phnom Penh, trong đó có ‘Tinh thần bằng hữu’. [Tạp chí ARTMargins, tập 9, số 2, 2020](https://doi.org/10.1162/artm_a_00262).",
+        "text": "Bài nghiên cứu về ba dự án giám tuyển độc lập ở TP. Hồ Chí Minh, Luang Prabang và Phnom Penh, trong đó có ‘Tinh thần bằng hữu’. [Tạp chí ARTMargins, tập 9, số 2, 2020](https://doi.org/10.1162/artm_a_00262).",
         "url": "https://www.academia.edu/43445912/Curating_as_Expanded_Art_History_in_Southeast_Asia_Recent_Independent_Projects_in_Ho_Chi_Minh_City_Luang_Prabang_and_Phnom_Penh"
       }
     ],
@@ -117,7 +118,7 @@
         "name": "Tinh thần bằng hữu",
         "about": "Triển lãm mở đầu dự án, giới thiệu hoạt động của các nhóm nghệ sĩ Việt Nam từ năm 1975.",
         "curators": "Zoe Butt, Bill Nguyễn, Lê Thiên Bảo",
-        "place": "The Factory, Thành phố Hồ Chí Minh",
+        "place": "The Factory, TP. Hồ Chí Minh",
         "dates": "29/09 – 26/11/2017",
         "slug": "spirit-of-friendship",
         "organisers": "Trung tâm Nghệ thuật Đương đại The Factory",
@@ -218,18 +219,18 @@
         "name": "Gang of Five Lạc bước tân kỳ",
         "about": "Triển lãm nhìn lại hơn ba thập kỷ sáng tác của năm hoạ sĩ, phối hợp cùng Art Vietnam (Hà Nội).",
         "curators": "Lê Thuận Uyên",
-        "place": "The Factory, Thành phố Hồ Chí Minh",
+        "place": "The Factory, TP. Hồ Chí Minh",
         "dates": "20/07 – 09/09/2018",
         "slug": "gang-of-five-chancing-modern",
         "groups": [
           "gang-of-five"
         ],
-        "organisers": "The Factory (Thành phố Hồ Chí Minh) và Art Vietnam (Hà Nội)",
+        "organisers": "The Factory (TP. Hồ Chí Minh) và Art Vietnam (Hà Nội)",
         "artists": "Hồng Việt Dũng, Hà Trí Hiếu, Đặng Xuân Hoà, Trần Lương, Phạm Quang Vinh",
         "text": [
           "Triển lãm khảo sát hơn ba thập kỷ sáng tác của năm hoạ sĩ Gang of Five, nhóm hình thành ở Hà Nội vào nửa sau thập niên 1980. Trong bối cảnh sau Đổi Mới, họ rời khỏi khuôn mẫu Hiện thực Xã hội chủ nghĩa để đi về phía trừu tượng và biểu hiện, với cái nhìn cá nhân về con người và đời thường.",
           "Gần bốn mươi bức tranh được trưng bày cùng tư liệu lịch sử: bài phê bình và phỏng vấn, ảnh, sổ cảm tưởng, hai phim tư liệu ngắn và một dòng thời gian về sự ra đời, phát triển và ngày gặp lại của nhóm.",
-          "Phiên bản đầu tiên diễn ra ở Hà Nội tháng 10/2017, khi năm người bạn làm việc cùng nhau trở lại sau khoảng hai mươi năm. Phiên bản ở Thành phố Hồ Chí Minh giới thiệu tranh từ những năm 1990 đến 2000, và là dự án thứ hai của chương trình Tinh thần bằng hữu."
+          "Phiên bản đầu tiên diễn ra ở Hà Nội tháng 10/2017, khi năm người bạn làm việc cùng nhau trở lại sau khoảng hai mươi năm. Phiên bản ở TP. Hồ Chí Minh giới thiệu tranh từ những năm 1990 đến 2000, và là dự án thứ hai của chương trình Tinh thần bằng hữu."
         ],
         "programs": [
           {
