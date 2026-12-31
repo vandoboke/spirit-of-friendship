@@ -1,6 +1,7 @@
 // Builds the static site: node build.mjs  ->  docs/
 import fs from 'node:fs';
 import path from 'node:path';
+import { createHash } from 'node:crypto';
 
 const root = import.meta.dirname;
 const out = path.join(root, 'docs');
@@ -11,6 +12,8 @@ const mapDots = read('map.json');
 const groups = fs.readdirSync(path.join(root, 'content/groups')).filter((f) => f.endsWith('.json'))
   .map((f) => read('groups/' + f)).sort((a, b) => a.order - b.order);
 
+// Version tag so browsers fetch new styles and scripts right after an update
+const version = createHash('sha1').update(['assets/style.css', 'assets/app.js', 'build.mjs'].map((f) => fs.readFileSync(path.join(root, f))).join('') + JSON.stringify([site, groups])).digest('hex').slice(0, 8);
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const links = (s) => esc(s).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a href="$2">$1</a>');
 const autolink = (s) => esc(s).replace(/https?:\/\/[^\s<]+?(?=[).,;]*(\s|$))/g, (u) => `<a href="${u}" rel="noopener">${u}</a>`);
@@ -41,7 +44,7 @@ ${image ? `<meta property="og:image" content="${site.baseUrl}/assets/images/${im
 <link rel="alternate" hreflang="${lang}" href="${url(lang)}">
 <link rel="alternate" hreflang="${other}" href="${url(other)}">
 <link rel="icon" href="${up}assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="${up}assets/style.css">
+<link rel="stylesheet" href="${up}assets/style.css?v=${version}">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body class="${cls}">
@@ -64,8 +67,8 @@ ${nav('groups', 'index.html')}
 <main id="main">
 ${body}
 </main>
-<script src="${up}assets/search-${lang}.js" defer></script>
-<script src="${up}assets/app.js" defer></script>
+<script src="${up}assets/search-${lang}.js?v=${version}" defer></script>
+<script src="${up}assets/app.js?v=${version}" defer></script>
 </body>
 </html>
 `;
@@ -169,7 +172,7 @@ const landing = `<!DOCTYPE html>
 <meta name="description" content="${esc(site.vi.description)}">
 <link rel="canonical" href="${site.baseUrl}/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=${version}">
 </head>
 <body class="landing">
 <main>
