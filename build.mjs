@@ -180,7 +180,7 @@ function projectPage(p, i, lang) {
 <section><h2>${L.install}</h2>${gallery(p.slug, p.name)}</section>
 ${p.programs ? `<section><h2>${L.programs}</h2><ol class="programs">${p.programs.map((v) => program(v)).join('')}</ol></section>` : ''}
 ${p.groups ? `<section><h2>${(p.groups.length === 1 && L.takingOne) || L.taking}</h2><ul class="faces${p.groups.length === 1 ? ' one' : ''}">${p.groups.map((s) => `<li><a href="../groups/${s}.html"><img src="../../assets/images/${bySlug(s).images[0].file}-t.webp" data-big="${big(bySlug(s).images[0])}" width="320" height="320" alt="" loading="lazy"><span>${esc(bySlug(s)[lang].name)}</span></a>${p.groups.length === 1 ? bySlug(s)[lang].info.map((x) => `<p>${esc(x)}</p>`).join('') : ''}</li>`).join('')}</ul></section>` : ''}
-${p.essays ? `<section><h2>${L.essays}</h2><ul class="papers">${t.essays.map((e) => `<li><a href="../../assets/docs/${e.file}">${esc(e.title)}</a><span>${esc(e.author)}</span></li>`).join('')}</ul></section>` : ''}
+${p.essays ? `<section><h2>${L.essays}</h2><ul class="papers">${t.essays.filter((e) => e.file).map((e) => `<li><a href="../../assets/docs/${e.file}">${esc(e.title)}</a><span>${esc(e.author)}</span></li>`).join('')}</ul></section>` : ''}
 <section class="sources"><h2>${L.source}</h2><ul>${p.sources.map((s) => `<li><a href="${s.url}" rel="noopener">${esc(s.name)}</a></li>`).join('')}</ul></section>
 </article>
 <dialog class="viewer" aria-label="${L.photo}"><img alt=""><button type="button" class="shut" aria-label="${L.closePhoto}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></button><div class="arrows"><button type="button" class="prev" aria-label="${L.prevPhoto}"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="${L.nextPhoto}"></button></div></dialog>`;
@@ -203,7 +203,7 @@ function resource(lang) {
 <p>${esc(t.resourceIntro)}</p>
 <div class="essays">
 <section><h2>${L.timeline}</h2><p>${esc(t.timelineText)}</p><p><a href="timeline.html">${L.viewTimeline}</a></p></section>
-${t.essays.map((e) => `<section><h2>${esc(e.title)}</h2><p>${esc(e.author)}</p><p>${esc(e.text)}</p><p><a href="../assets/docs/${e.file}">${L.pdf}</a></p></section>`).join('\n')}
+${t.essays.map((e) => `<section><h2>${esc(e.title)}</h2><p>${esc(e.author)}</p><p>${links(e.text)}</p><p>${e.url ? `<a href="${e.url}" rel="noopener">${L.readOnline}</a>` : `<a href="../assets/docs/${e.file}">${L.pdf}</a>`}</p></section>`).join('\n')}
 </div></article>`;
   return page({ lang, file: 'resource.html', title: t.menu.resource, active: 'resource', body });
 }
