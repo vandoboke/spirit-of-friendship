@@ -28,6 +28,8 @@ const by = (list, key) => Map.groupBy(list, key);
 const flagVi = '<svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg>';
 const flagEn = '<svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg>';
 
+const foot = '<footer class="foot"><p lang="en">© 2026 Spirit of Friendship</p></footer>';
+
 function page({ lang, file, title, active, body, cls = '', image, up = '../'}) {
   const t = site[lang];
   const other = lang === 'vi' ? 'en' : 'vi';
@@ -77,6 +79,7 @@ ${nav('projects', 'projects.html')}
 <main id="main">
 ${body}
 </main>
+${foot}
 <script src="${up}assets/search-${lang}.js?v=${version}" defer></script>
 <script src="${up}assets/app.js?v=${version}" defer></script>
 </body>
@@ -299,6 +302,7 @@ ${styles('')}
 <img src="assets/images/landing-2400.webp" srcset="assets/images/landing-1200.webp 1200w, assets/images/landing-2400.webp 2400w" sizes="(max-aspect-ratio: 1/1) 150vh, 100vw" width="2400" height="1600" fetchpriority="high" alt="Khai mạc triển lãm Tinh thần bằng hữu, 29/09/2017">
 <nav><a href="vi/index.html" lang="vi">Tiếng Việt</a><a href="en/index.html" lang="en">English</a></nav>
 </main>
+${foot}
 </body>
 </html>
 `;
