@@ -160,8 +160,9 @@ a.lead { display: block; }
 /* About, resource, timeline */
 .prose, .resource, .timeline { width: 100%; max-width: 1230px; margin: 0 auto; padding: 60px var(--side) 90px; }
 .prose { max-width: 960px; }
-.with-logo { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 60px; align-items: start; max-width: 1230px; }
-.with-logo .logo { width: 100%; height: auto; }
+/* The logo sits midway between the edge of the window and the text */
+.with-logo { display: grid; grid-template-columns: calc(max(0px, (100% + var(--side) - 1230px) / 2) + var(--side) + 330px) minmax(0, 800px); align-items: start; max-width: none; padding-left: 0; }
+.with-logo .logo { width: 270px; height: auto; justify-self: center; }
 .prose h1 { color: var(--red); font-size: 34px; margin-bottom: 26px; }
 .prose p + p, .prose blockquote { margin-top: 1.3em; }
 .prose blockquote { margin-left: 0; margin-right: 0; padding-top: 1.3em; border-top: 2px solid var(--ink); }
@@ -306,8 +307,8 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .papers li { display: block; }
   .papers span { display: block; font-size: 14px; }
   .prose, .resource, .timeline { padding-top: 30px; padding-bottom: 60px; }
-  .with-logo { grid-template-columns: minmax(0, 1fr); gap: 26px; }
-  .with-logo .logo { width: 190px; }
+  .with-logo { grid-template-columns: minmax(0, 1fr); gap: 26px; padding-left: var(--side); }
+  .with-logo .logo { width: 190px; justify-self: start; }
   .prose h1, .timeline h1, .text h1 { font-size: 28px; }
   .essays { grid-template-columns: 1fr; margin-top: 32px; gap: 28px; }
   .events section { grid-template-columns: 1fr; gap: 12px; }
@@ -339,7 +340,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Search groups or artists" placeholder="Search groups or artists" autocomplete="off" data-root="" data-empty="No groups found.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../vi/timeline.html?v=08c58664" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../en/timeline.html?v=08c58664" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../vi/timeline.html?v=a2da9375" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../en/timeline.html?v=a2da9375" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
@@ -388,7 +389,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <section id="y2016"><h2>2016</h2><div><p>April: ‘The Factory Contemporary Art Centre’ is founded by Vietnamese artist Ti-A in Ho Chi Minh City, the first purpose built space for contemporary art in the country.</p><p>September: ‘Open Doors: 30 Years of Fine Art after Doi Moi (1986-2016)’ exhibition takes place at Vietnam Fine Art Museum (Hanoi), organized by the Vietnamese Ministry of Culture, Sport and Tourism, featuring 50 artists from across the country, many of whom previously are not recognized by the Vietnamese government.</p><p>‘Salon Saigon’, a private art space, is founded in Ho Chi Minh City by collector/entrepreneur John Tuệ Nguyễn, and directed by artist Sandrine Llouquet, presenting contemporary creation and Vietnamese culture through art exhibitions, performances, screenings and educational programs.</p><p>‘Lạc Việt’, ‘Lý Thị’ and ‘Chọn' auction houses make their first moves in the local auction market of Vietnam, focusing on Vietnamese modern art. There are many dubious claims regarding their professional verification of authentic works of art. (See: <a href="http://www.sggp.org.vn/thị-trường-tranh-việt-mê-cung-thất-gia-462753.html" rel="noopener">http://www.sggp.org.vn/thị-trường-tranh-việt-mê-cung-thất-gia-462753.html</a> <a href="http://news.zing.vn/dau-gia-tranh-bui-xuan-phai-lai-xon-xao-that-gia-post765234.html" rel="noopener">http://news.zing.vn/dau-gia-tranh-bui-xuan-phai-lai-xon-xao-that-gia-post765234.html</a> <a href="http://www.tienphong.vn/van-nghe/lo-pho-cu-cua-bui-xuan-phai-la-gia-1170013.tpo" rel="noopener">http://www.tienphong.vn/van-nghe/lo-pho-cu-cua-bui-xuan-phai-la-gia-1170013.tpo</a>)</p><div class="founded"><p>Groups founded this year:</p><ul><li><a href="groups/chaosdowntown.html"><img src="../assets/images/25-1-t.webp" width="320" height="320" alt="" loading="lazy"><span>Chaosdowntown</span></a></li></ul></div></div></section>
 <section id="y2017"><h2>2017</h2><div><p>Family Life’ by Lê Phổ (born 1907) sold for US$1,172,080 at an auction held by the prestigious fine art auction house Sotheby's, smashing the previous record for a Vietnamese artwork of US$844,000 set by another work by Lê Phổ in 2014. However, Ngô Kim Khôi, a Paris-based art appraiser, ‘warned that Vietnamese artists will only get the credit they deserve if counterfeits are kept off the market. In 2016, for example, a painting supposedly by Bùi Xuân Phái sold for US$102,000 during a charity event in Saigon. The artwork was only discovered to be a fake after the fact. &quot;The true value of Vietnamese art will only be recognized if collectors, appraisers and those involved join hands in eradicating fakes.” (<a href="https://saigoneer.com/news/news-categories/9746-vietnamese-painting-sold-for-record-amount-at-hong-kong-auction" rel="noopener">https://saigoneer.com/news/news-categories/9746-vietnamese-painting-sold-for-record-amount-at-hong-kong-auction</a>)</p><p>‘Vincom Centre for Contemporary Art (VCCA)’ opens in Hanoi as the country’s largest space for art, occupying nearly 4,000m2 in the underground quarters of trade center and apartment compound Vincom Megamall.</p></div></section></div></article>
 </main>
-<script src="../assets/search-en.js?v=08c58664" defer></script>
-<script src="../assets/app.js?v=08c58664" defer></script>
+<script src="../assets/search-en.js?v=a2da9375" defer></script>
+<script src="../assets/app.js?v=a2da9375" defer></script>
 </body>
 </html>
