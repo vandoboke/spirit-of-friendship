@@ -225,6 +225,14 @@ a.lead { display: block; }
 .prose p + p, .prose blockquote { margin-top: 1.3em; }
 .prose blockquote { margin: 1.8em 0 0; padding: 22px 24px; background: var(--cream); }
 .prose footer { margin-top: 1.3em; }
+.credits { margin-top: 38px; padding-top: 18px; border-top: 1px solid var(--rule); font-size: 14.5px; line-height: 1.5; }
+.credits + .credits { margin-top: 28px; }
+.credits h2 { font-size: 18px; color: var(--red); margin: 0 0 12px; }
+.credits dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 22px; margin: 0; }
+.credits dt, .credits h3 { font: inherit; font-weight: 600; text-transform: none; letter-spacing: 0; }
+.credits dd, .credits h3, .credits ul { margin: 0; padding: 0; list-style: none; }
+.thanks { columns: 3; column-gap: 28px; }
+.thanks > div { break-inside: avoid; padding-bottom: 14px; }
 .resource { padding-top: 40px; }
 .knot { width: 100%; height: auto; margin-bottom: 40px; }
 .essays { display: grid; grid-template-columns: 1fr 1fr; gap: 34px 60px; margin-top: 44px; }
@@ -431,6 +439,9 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .prose, .resource, .timeline { padding-top: 30px; padding-bottom: 60px; }
   .with-logo { grid-template-columns: minmax(0, 1fr); gap: 26px; padding-left: var(--side); }
   .with-logo .logo { width: 190px; justify-self: start; }
+  .thanks { columns: 2; column-gap: 20px; }
+  .credits dl { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .credits dd + dt { margin-top: 8px; }
   .prose h1, .timeline h1, .text h1 { font-size: 28px; }
   .essays { grid-template-columns: 1fr; margin-top: 32px; gap: 28px; }
   .events section { grid-template-columns: 1fr; gap: 12px; }

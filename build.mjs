@@ -200,6 +200,8 @@ function about(lang) {
   const body = `<article class="prose with-logo"><img class="logo" src="../assets/logo.svg" width="420" height="420" alt="Spirit of Friendship, Tinh thần bằng hữu"><div><h1>${t.menu.about}</h1>
 ${t.about.map((p) => `<p>${links(p)}</p>`).join('\n')}
 ${t.aboutQuote.length ? `<blockquote>${t.aboutQuote.map((p) => `<p>${esc(p)}</p>`).join('')}<footer>${links(t.aboutSource)}</footer></blockquote>` : ''}
+<section class="credits"><h2>${t.credits.title}</h2><dl>${t.credits.rows.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl></section>
+<section class="credits"><h2>${t.thanks.title}</h2><div class="thanks">${t.thanks.groups.map(([k, names]) => `<div><h3>${esc(k)}</h3><ul>${names.map((n) => `<li>${esc(n)}</li>`).join('')}</ul></div>`).join('')}</div></section>
 </div></article>`;
   return page({ lang, file: 'about.html', title: t.menu.about, active: 'about', body });
 }

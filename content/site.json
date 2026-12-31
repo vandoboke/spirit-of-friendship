@@ -343,6 +343,108 @@
         "Hoạt động trong giai đoạn sau năm 1975.",
         "Hoạt động ít nhất hai năm."
       ]
+    },
+    "credits": {
+      "title": "Thực hiện dự án",
+      "rows": [
+        [
+          "Tổ chức",
+          "Trung tâm nghệ thuật đương đại The Factory"
+        ],
+        [
+          "Khởi xướng",
+          "Zoe Butt, Bill Nguyễn và Lê Thiên Bảo"
+        ],
+        [
+          "Với sự đóng góp của",
+          "Vân Đỗ và Lê Thuận Uyên"
+        ],
+        [
+          "Trang web và thiết kế",
+          "Nhật Q. Võ"
+        ]
+      ]
+    },
+    "thanks": {
+      "title": "Lời cảm ơn",
+      "groups": [
+        [
+          "Salon Natasha",
+          [
+            "Natasha Kraevskaia",
+            "Fabiola Buchele",
+            "Bonny Bombach"
+          ]
+        ],
+        [
+          "Zenei Gang of Five",
+          [
+            "Trang Vũ",
+            "Suzanne Lecht"
+          ]
+        ],
+        [
+          "OM",
+          [
+            "Võ Quỳnh Hoa"
+          ]
+        ],
+        [
+          "Gang of Five",
+          [
+            "Lê Thuận Uyên"
+          ]
+        ],
+        [
+          "Hanoi Doclab",
+          [
+            "Nguyen Trinh Thi"
+          ]
+        ],
+        [
+          "Hỗ trợ giám tuyển",
+          [
+            "Đỗ Tường Linh",
+            "Lee Weng Choy"
+          ]
+        ],
+        [
+          "Nghiên cứu",
+          [
+            "Boitran Huynh-Beattie"
+          ]
+        ],
+        [
+          "Niên biểu lịch sử",
+          [
+            "Bùi Kim Đĩnh",
+            "Trần Thị Huỳnh Nga (Blue Space)"
+          ]
+        ],
+        [
+          "Nhóm 10 Người",
+          [
+            "Đỗ Hoàng Tường",
+            "Nguyễn Tấn Cương",
+            "Nguyễn Trung Tín",
+            "Nguyễn Thanh Bình",
+            "Hứa Thanh Bình",
+            "Nguyễn Trung",
+            "Ca Lê Thắng",
+            "Vũ Hà Nam",
+            "Đào Minh Tri"
+          ]
+        ],
+        [
+          "Đặc biệt cảm ơn",
+          [
+            "Trần Mỹ Hà",
+            "Trâm Vũ",
+            "Hương Huỳnh",
+            "Nguyễn Thế Sơn"
+          ]
+        ]
+      ]
     }
   },
   "en": {
@@ -687,6 +789,108 @@
         "Focus on the visual arts",
         "Focus on post-1975",
         "Active for at least two years"
+      ]
+    },
+    "credits": {
+      "title": "Project credits",
+      "rows": [
+        [
+          "Organized by",
+          "The Factory Contemporary Arts Centre"
+        ],
+        [
+          "Conceived by",
+          "Zoe Butt, Bill Nguyễn and Lê Thiên Bảo"
+        ],
+        [
+          "With contributions from",
+          "Vân Đỗ and Lê Thuận Uyên"
+        ],
+        [
+          "Website and design",
+          "Nhật Q. Võ"
+        ]
+      ]
+    },
+    "thanks": {
+      "title": "Acknowledgements",
+      "groups": [
+        [
+          "Salon Natasha",
+          [
+            "Natasha Kraevskaia",
+            "Fabiola Buchele",
+            "Bonny Bombach"
+          ]
+        ],
+        [
+          "Zenei Gang of Five",
+          [
+            "Trang Vũ",
+            "Suzanne Lecht"
+          ]
+        ],
+        [
+          "OM",
+          [
+            "Võ Quỳnh Hoa"
+          ]
+        ],
+        [
+          "Gang of Five",
+          [
+            "Lê Thuận Uyên"
+          ]
+        ],
+        [
+          "Hanoi Doclab",
+          [
+            "Nguyen Trinh Thi"
+          ]
+        ],
+        [
+          "General curatorial assistance",
+          [
+            "Đỗ Tường Linh",
+            "Lee Weng Choy"
+          ]
+        ],
+        [
+          "Research",
+          [
+            "Boitran Huynh-Beattie"
+          ]
+        ],
+        [
+          "Historical timeline",
+          [
+            "Bùi Kim Đĩnh",
+            "Trần Thị Huỳnh Nga (Blue Space)"
+          ]
+        ],
+        [
+          "Group of 10",
+          [
+            "Đỗ Hoàng Tường",
+            "Nguyễn Tấn Cương",
+            "Nguyễn Trung Tín",
+            "Nguyễn Thanh Bình",
+            "Hứa Thanh Bình",
+            "Nguyễn Trung",
+            "Ca Lê Thắng",
+            "Vũ Hà Nam",
+            "Đào Minh Tri"
+          ]
+        ],
+        [
+          "Special thanks",
+          [
+            "Trần Mỹ Hà",
+            "Trâm Vũ",
+            "Hương Huỳnh",
+            "Nguyễn Thế Sơn"
+          ]
+        ]
       ]
     }
   }

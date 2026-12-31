@@ -228,6 +228,14 @@ a.lead { display: block; }
 .prose p + p, .prose blockquote { margin-top: 1.3em; }
 .prose blockquote { margin: 1.8em 0 0; padding: 22px 24px; background: var(--cream); }
 .prose footer { margin-top: 1.3em; }
+.credits { margin-top: 38px; padding-top: 18px; border-top: 1px solid var(--rule); font-size: 14.5px; line-height: 1.5; }
+.credits + .credits { margin-top: 28px; }
+.credits h2 { font-size: 18px; color: var(--red); margin: 0 0 12px; }
+.credits dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 22px; margin: 0; }
+.credits dt, .credits h3 { font: inherit; font-weight: 600; text-transform: none; letter-spacing: 0; }
+.credits dd, .credits h3, .credits ul { margin: 0; padding: 0; list-style: none; }
+.thanks { columns: 3; column-gap: 28px; }
+.thanks > div { break-inside: avoid; padding-bottom: 14px; }
 .resource { padding-top: 40px; }
 .knot { width: 100%; height: auto; margin-bottom: 40px; }
 .essays { display: grid; grid-template-columns: 1fr 1fr; gap: 34px 60px; margin-top: 44px; }
@@ -434,6 +442,9 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
   .prose, .resource, .timeline { padding-top: 30px; padding-bottom: 60px; }
   .with-logo { grid-template-columns: minmax(0, 1fr); gap: 26px; padding-left: var(--side); }
   .with-logo .logo { width: 190px; justify-self: start; }
+  .thanks { columns: 2; column-gap: 20px; }
+  .credits dl { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .credits dd + dt { margin-top: 8px; }
   .prose h1, .timeline h1, .text h1 { font-size: 28px; }
   .essays { grid-template-columns: 1fr; margin-top: 32px; gap: 28px; }
   .events section { grid-template-columns: 1fr; gap: 12px; }
@@ -472,7 +483,7 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <input type="search" id="q" aria-label="Search groups or artists" placeholder="Search groups or artists" autocomplete="off" data-root="" data-empty="No groups found.">
 <ul id="results" hidden></ul>
 </div>
-<div class="langs"><a href="../vi/about.html?v=70af6cec" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../en/about.html?v=70af6cec" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
+<div class="langs"><a href="../vi/about.html?v=b4502ca0" lang="vi" hreflang="vi" title="Tiếng Việt" aria-label="Tiếng Việt"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg></a><a href="../en/about.html?v=b4502ca0" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true"><svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg></a></div>
 </div>
 </header>
 <main id="main">
@@ -481,9 +492,11 @@ figcaption { font-size: 13px; line-height: 1.4; margin-top: 12px; }
 <p>As an online bilingual resource, it is also conceived as an ongoing program platform of <a href="https://factoryartscentre.com/language/en/home/">The Factory Contemporary Arts Centre</a> - whereby exhibitions, relevant projects and educational activities are created in order to recall and analyse Vietnam’s artistic history. This platform was initially launched with the ‘Spirit of Friendship’ exhibition at The Factory Contemporary Arts Centre in 2017, surveying artistic friendships post 1975, however as an ongoing program platform it seeks to dig deeper, looking also at pre-75 artistic communities.</p>
 <p>On this site, you will find artist-group biographical information, quotes from various artists, documentary imagery and video, related exhibition histories and projects, historical timeline (with relevant social milestones), critical essays and creative writing on this unique artistic landscape.</p>
 <blockquote><p>“‘Spirit of Friendship’ is by no means comprehensive, rather it is conceived as a research project desiring a deeper and broader exploration of Vietnam’s art history, so as to better understand from whence we come and from here, where and why do we move forward.</p><p>‘Spirit of Friendship’ celebrates the Vietnamese artistic community’s resilient ingenuity, which has sought innovative means of building audiences for art within a socio-political context that clandestinely monitors their public (and at times private), activity. This exhibition [and online platform] is marked by individual reflection of collective artistic labor and its supportive networks, in turn evidencing how these perspectives are propelled by, and operate in response to: the tension between internal and external social assumptions; between those who remained and those who fled; between honesty and (self)censorship; between ambition and earning a livelihood - these being but a few of the persistent dilemmas that continue to characterize Vietnam’s experimental art scene today.”</p><footer>Excerpt from the curatorial essay ‘Spirit of Friendship’ by Zoe Butt - <a href="../assets/docs/SOF_Essay_Friendship_EN.pdf">download here</a></footer></blockquote>
+<section class="credits"><h2>Project credits</h2><dl><dt>Organized by</dt><dd>The Factory Contemporary Arts Centre</dd><dt>Conceived by</dt><dd>Zoe Butt, Bill Nguyễn and Lê Thiên Bảo</dd><dt>With contributions from</dt><dd>Vân Đỗ and Lê Thuận Uyên</dd><dt>Website and design</dt><dd>Nhật Q. Võ</dd></dl></section>
+<section class="credits"><h2>Acknowledgements</h2><div class="thanks"><div><h3>Salon Natasha</h3><ul><li>Natasha Kraevskaia</li><li>Fabiola Buchele</li><li>Bonny Bombach</li></ul></div><div><h3>Zenei Gang of Five</h3><ul><li>Trang Vũ</li><li>Suzanne Lecht</li></ul></div><div><h3>OM</h3><ul><li>Võ Quỳnh Hoa</li></ul></div><div><h3>Gang of Five</h3><ul><li>Lê Thuận Uyên</li></ul></div><div><h3>Hanoi Doclab</h3><ul><li>Nguyen Trinh Thi</li></ul></div><div><h3>General curatorial assistance</h3><ul><li>Đỗ Tường Linh</li><li>Lee Weng Choy</li></ul></div><div><h3>Research</h3><ul><li>Boitran Huynh-Beattie</li></ul></div><div><h3>Historical timeline</h3><ul><li>Bùi Kim Đĩnh</li><li>Trần Thị Huỳnh Nga (Blue Space)</li></ul></div><div><h3>Group of 10</h3><ul><li>Đỗ Hoàng Tường</li><li>Nguyễn Tấn Cương</li><li>Nguyễn Trung Tín</li><li>Nguyễn Thanh Bình</li><li>Hứa Thanh Bình</li><li>Nguyễn Trung</li><li>Ca Lê Thắng</li><li>Vũ Hà Nam</li><li>Đào Minh Tri</li></ul></div><div><h3>Special thanks</h3><ul><li>Trần Mỹ Hà</li><li>Trâm Vũ</li><li>Hương Huỳnh</li><li>Nguyễn Thế Sơn</li></ul></div></div></section>
 </div></article>
 </main>
-<script src="../assets/search-en.js?v=70af6cec" defer></script>
-<script src="../assets/app.js?v=70af6cec" defer></script>
+<script src="../assets/search-en.js?v=b4502ca0" defer></script>
+<script src="../assets/app.js?v=b4502ca0" defer></script>
 </body>
 </html>
