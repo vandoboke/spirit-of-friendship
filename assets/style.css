@@ -118,7 +118,7 @@ img, svg { display: block; }
 .story { margin-top: 22px; }
 .story p + p { margin-top: .9em; }
 .sheet figure img { width: 100%; height: auto; }
-.work section { border-top: 2px solid var(--ink); margin-top: 40px; padding-top: 20px; }
+.work section { border-top: 1px solid var(--rule); margin-top: 40px; padding-top: 20px; }
 .work h2 { font-size: 18px; margin-bottom: 16px; }
 .programs h3 { font-size: 17px; color: var(--red); margin: 2px 0 6px; }
 .programs p { font-size: 14.500px; line-height: 1.5; }
