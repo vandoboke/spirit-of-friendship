@@ -61,7 +61,12 @@
       "prevPhoto": "Ảnh trước",
       "nextPhoto": "Ảnh sau",
       "closePhoto": "Đóng ảnh",
-      "sponsors": "Tài trợ"
+      "sponsors": "Tài trợ",
+      "opening": "Khai mạc",
+      "directors": "Giám đốc nghệ thuật",
+      "assistants": "Trợ lý giám tuyển",
+      "partners": "Phối hợp",
+      "thanks": "Cảm ơn"
     },
     "about": [
       "Được kiến tạo trên ‘tinh thần bằng hữu’, trang web song ngữ này mong muốn hoạt động như một kho lưu trữ mang tính lịch sử - biên khảo vẫn đang được tiếp diễn, nhằm ghi chép lại và vinh danh vai trò cũng như đóng góp của tình bạn giữa các nghệ sĩ như là chất dẫn đã và vẫn đang tiếp tục thúc đẩy sự phát triển của ngôn ngữ nghệ thuật thử nghiệm ở Việt Nam.",
@@ -338,7 +343,12 @@
           "width": 900,
           "height": 690
         },
-        "sourceTitle": "Nguồn"
+        "sourceTitle": "Nguồn",
+        "opening": "25/03/2021 (xem trước 08/03 – 25/03)",
+        "directors": "Wang Huangsheng, Hu Bin và Chen Xiaoyang",
+        "assistants": "Hu Chao và Claude Chan",
+        "partners": "Womanifesto và Trung tâm nghệ thuật đương đại The Factory",
+        "thanks": "Asia Art Archive"
       }
     ],
     "criteria": {
@@ -536,7 +546,12 @@
       "prevPhoto": "Previous photo",
       "nextPhoto": "Next photo",
       "closePhoto": "Close photo",
-      "sponsors": "Sponsored by"
+      "sponsors": "Sponsored by",
+      "opening": "Opening",
+      "directors": "Artistic directors",
+      "assistants": "Assistant curators",
+      "partners": "Collaboration",
+      "thanks": "Special thanks"
     },
     "about": [
       "This website is created in the ‘spirit of friendship’, endeavoring to be an ongoing historical archive documenting the role and contribution of artist friendships in furthering the development of experimental languages in Vietnam.",
@@ -813,7 +828,12 @@
           "width": 900,
           "height": 690
         },
-        "sourceTitle": "Sources"
+        "sourceTitle": "Sources",
+        "opening": "25 March 2021 (preview 8 – 25 March)",
+        "directors": "Wang Huangsheng, Hu Bin and Chen Xiaoyang",
+        "assistants": "Hu Chao and Claude Chan",
+        "partners": "Womanifesto and The Factory Contemporary Arts Centre",
+        "thanks": "Asia Art Archive"
       }
     ],
     "criteria": {

@@ -179,14 +179,14 @@ function projectPage(p, i, lang) {
   const story = (list) => `<div class="story">${list.map((s) => `<p${s.startsWith('**') ? ' class="sub"' : ''}>${esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*(.+?)\*/g, '<em>$1</em>')}</p>`).join('')}</div>`;
   // The text goes on from under the facts to under the picture: cut it where the two columns come out closest in height
   const lines = (list, chars) => list.reduce((n, s) => n + Math.ceil(s.length / chars) * 25 + 14, 0);
-  const facts = [p.dates, p.place, p.curators, p.artists, p.organisers, p.sponsors].filter(Boolean).reduce((n, s) => n + 10 + Math.ceil(s.length / 58) * 20, 0);
+  const facts = [p.dates, p.opening, p.place, p.directors, p.curators, p.assistants, p.artists, p.organisers, p.partners, p.thanks, p.sponsors].filter(Boolean).reduce((n, s) => n + 10 + Math.ceil(s.length / 58) * 20, 0);
   const picture = poster ? 400 * p.poster.height / p.poster.width : 255;
   const gap = (k) => Math.abs(facts + lines(p.text.slice(0, k), 62) - picture - lines(p.text.slice(k), 49));
   const cut = p.text.map((_, k) => k).slice(1).reduce((a, k) => (gap(k) < gap(a) ? k : a), 1);
   const body = `<article class="work">
 <a class="close" href="../projects.html?v=${version}" aria-label="${L.closeProject}" title="${L.closeProject}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></a>
 <header><p class="year">${p.year}</p><h1>${esc(p.name)}</h1></header>
-<div class="sheet"><div><dl>${row(L.date, p.dates + (p.hours ? `, ${p.hours}` : ''))}${row(L.place, p.place)}${row(p.curators?.includes(',') ? L.curators : L.curator, p.curators)}${row(L.artists, p.artists)}${row(L.organisers, p.organisers)}${row(L.sponsors, p.sponsors)}</dl>
+<div class="sheet"><div><dl${p.directors ? ' class="wide"' : ''}>${row(L.date, p.dates + (p.hours ? `, ${p.hours}` : ''))}${row(L.opening, p.opening)}${row(L.place, p.place)}${row(L.directors, p.directors)}${row(p.curators?.includes(',') ? L.curators : L.curator, p.curators)}${row(L.assistants, p.assistants)}${row(L.artists, p.artists)}${row(L.organisers, p.organisers)}${row(L.partners, p.partners)}${row(L.thanks, p.thanks)}${row(L.sponsors, p.sponsors)}</dl>
 ${story(p.text.slice(0, cut))}</div>
 <div><figure>${lead}</figure>
 ${story(p.text.slice(cut))}</div></div>
