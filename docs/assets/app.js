@@ -131,7 +131,7 @@
       let best = lo, least = Infinity;
       for (let k = Math.max(0, lo - 30); k <= Math.min(end, lo + 30); k += 1) {
         const off = Math.abs(cut(k)), split = b.textContent.startsWith(' ');
-        const score = off + (split && (short(a.lastElementChild) || short(b.firstElementChild)) ? 60 : 0);
+        const score = off + (split && (short(a.lastElementChild) || short(b.firstElementChild)) ? 60 : 0) + (a.lastElementChild.matches('.sub') ? 200 : 0);
         if (score <= least) { least = score; best = k; }
       }
       const rest = cut(best);

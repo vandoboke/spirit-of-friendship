@@ -176,7 +176,7 @@ function projectPage(p, i, lang) {
   const lead = poster
     ? `<a class="lead poster" href="${poster}"><img src="${poster}" width="${p.poster.width}" height="${p.poster.height}" alt="Poster: ${esc(p.name)}"></a>`
     : `<a class="lead" href="${shot(p.slug, 0, '').full}">${shot(p.slug, 0, `${p.name}, ${L.photo.toLowerCase()} 1`).big}</a>`;
-  const story = (list) => `<div class="story">${list.map((s) => `<p>${esc(s).replace(/\*(.+?)\*/g, '<em>$1</em>')}</p>`).join('')}</div>`;
+  const story = (list) => `<div class="story">${list.map((s) => `<p${s.startsWith('**') ? ' class="sub"' : ''}>${esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*(.+?)\*/g, '<em>$1</em>')}</p>`).join('')}</div>`;
   // The text goes on from under the facts to under the picture: cut it where the two columns come out closest in height
   const lines = (list, chars) => list.reduce((n, s) => n + Math.ceil(s.length / chars) * 25 + 14, 0);
   const facts = [p.dates, p.place, p.curators, p.artists, p.organisers, p.sponsors].filter(Boolean).reduce((n, s) => n + 10 + Math.ceil(s.length / 58) * 20, 0);
