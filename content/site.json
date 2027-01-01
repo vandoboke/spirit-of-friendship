@@ -325,15 +325,20 @@
         ],
         "sources": [
           {
-            "name": "Trang triển lãm",
+            "name": "Trang triển lãm, Trung tâm nghệ thuật đương đại The Factory",
             "url": "https://factoryartscentre.com/event/tinh-than-bang-huu-tai-trien-lam-tam-nien-xuyen-dong-nam-a-lan-thu-nhat/"
+          },
+          {
+            "name": "Trang chuỗi triển lãm nghiên cứu, Triển lãm tam niên Xuyên-Đông Nam Á lần thứ nhất",
+            "url": "https://trans-seatriennial.gzarts.edu.cn/info/1019/1102.htm"
           }
         ],
         "poster": {
           "file": "trans-southeast-asia-triennial-poster.jpg",
           "width": 900,
           "height": 690
-        }
+        },
+        "sourceTitle": "Nguồn"
       }
     ],
     "criteria": {
@@ -795,15 +800,20 @@
         ],
         "sources": [
           {
-            "name": "Exhibition page",
+            "name": "Exhibition page, The Factory Contemporary Arts Centre",
             "url": "https://factoryartscentre.com/language/en/event/spirit-of-friendship-at-the-first-trans-southeast-asia-triennial-research-exhibition-series/"
+          },
+          {
+            "name": "Research exhibition series page, The First Trans-Southeast Asia Triennial",
+            "url": "https://trans-seatriennial.gzarts.edu.cn/info/1019/1102.htm"
           }
         ],
         "poster": {
           "file": "trans-southeast-asia-triennial-poster.jpg",
           "width": 900,
           "height": 690
-        }
+        },
+        "sourceTitle": "Sources"
       }
     ],
     "criteria": {

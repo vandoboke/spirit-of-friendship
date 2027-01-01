@@ -28,7 +28,7 @@ const by = (list, key) => Map.groupBy(list, key);
 const flagVi = '<svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#c4483c" d="M0 0h25v25H0z"/><path fill="#f3b73f" d="m12.500 5 1.800 5.300h5.600l-4.500 3.300 1.700 5.400-4.600-3.300L7.900 19l1.700-5.400-4.500-3.300h5.600z"/></svg>';
 const flagEn = '<svg viewBox="0 0 25 25" aria-hidden="true"><path fill="#2e3092" d="M0 0h25v25H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 25 25M25 0 0 25"/><path stroke="#c4483c" stroke-width="1.500" d="m0 0 25 25M25 0 0 25"/><path stroke="#fff" stroke-width="7" d="M12.500 0v25M0 12.500h25"/><path stroke="#c4483c" stroke-width="4" d="M12.500 0v25M0 12.500h25"/></svg>';
 
-const foot = '<footer class="foot"><p lang="en">© 2026 Spirit of Friendship</p></footer>';
+const foot = '<footer class="foot"><p lang="en">© 2017–2026 Spirit of Friendship</p></footer>';
 
 function page({ lang, file, title, active, body, cls = '', image, up = '../'}) {
   const t = site[lang];
@@ -195,7 +195,7 @@ ${p.team ? `<p class="team"><b>${esc(p.team.title)}</b><br>${p.team.roles.map(([
 ${p.programs ? `<section><h2>${L.programs}</h2><ol class="programs">${p.programs.map((v) => program(v)).join('')}</ol></section>` : ''}
 ${p.groups ? `<section><h2>${(p.groups.length === 1 && L.takingOne) || L.taking}</h2><ul class="faces">${p.groups.map((s) => `<li><a href="../groups/${s}.html"><img src="../../assets/images/${bySlug(s).images[0].file}-t.webp" data-big="${big(bySlug(s).images[0])}" width="320" height="320" alt="" loading="lazy"><span>${esc(bySlug(s)[lang].name)}</span></a></li>`).join('')}</ul></section>` : ''}
 ${p.essays ? `<section><h2>${L.essays}</h2><ul class="papers">${t.essays.filter((e) => e.file).map((e) => `<li><a href="../../assets/docs/${e.file}">${esc(e.title)}</a><span>${esc(e.author)}</span></li>`).join('')}</ul></section>` : ''}
-<section class="sources"><h2>${L.source}</h2><ul>${p.sources.map((s) => `<li><a href="${s.url}" rel="noopener">${esc(s.name)}</a></li>`).join('')}</ul></section>
+<section class="sources"><h2>${p.sourceTitle || L.source}</h2><ul>${p.sources.map((s) => `<li><a href="${s.url}" rel="noopener">${esc(s.name)}</a></li>`).join('')}</ul></section>
 </article>
 <dialog class="viewer" aria-label="${L.photo}"><img alt=""><button type="button" class="shut" aria-label="${L.closePhoto}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 4 16 16M20 4 4 20"/></svg></button><div class="arrows"><button type="button" class="prev" aria-label="${L.prevPhoto}"></button><span class="count" aria-live="polite"></span><button type="button" class="next" aria-label="${L.nextPhoto}"></button></div></dialog>`;
   return page({ lang, file: `projects/${p.slug}.html`, title: p.name, active: 'projects', cls: 'project', body, image: `projects/${p.slug}-01`, up: '../../' });
